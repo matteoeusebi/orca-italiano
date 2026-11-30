@@ -743,6 +743,7 @@
     "chat": {
       "permissionsAgentsLink": "Impostazioni → Agenti",
       "permissionsTitle": "Autorizzazioni per le nuove chat",
+      "permissionsAgentList": "Autorizzazioni per le nuove chat, per agente",
       "permissionsDescription": "Solo per le nuove chat. I valori predefiniti per ogni agente sono in Impostazioni → Agenti.",
       "description": "Scegli l’aspetto e il comportamento delle chat.",
       "names": {
@@ -1704,6 +1705,8 @@
       "editMemory": "Modifica",
       "addMemoryPlaceholder": "Ricorda qualcosa di nuovo…",
       "memoryEmpty": "Ancora nessun fatto salvato.",
+      "memoryAlreadySaved": "Questo fatto è già in memoria.",
+      "memoryNoFact": "Scrivi prima qualche parola.",
       "saving": "Salvataggio…",
       "unsaved": "Non salvato",
       "saved": "Salvato",
@@ -1937,6 +1940,9 @@
     "browserUse": {
       "teamDisabled": "Browser Use è disattivato dal tuo team."
     },
+    "keepAwake": {
+      "teamDisabled": "Mantieni il computer attivo è disattivato dal tuo team."
+    },
     "artifacts": {
       "teamDisabled": "La condivisione degli artefatti è disattivata dal tuo team."
     },
@@ -2033,8 +2039,8 @@
       "move": {
         "title": "Spostare {{name}} in Orca?",
         "allTitle": "Spostare {{count}} server in Orca?",
-        "line": "Orca lo rimuove dalle impostazioni di {{agents}} e ne conserva un backup.",
-        "allLine": "Orca li rimuove dalle impostazioni di {{agents}} e ne conserva un backup.",
+        "line": "Orca usa una voce nuova o esistente nell’elenco dei server MCP di questo host. Prova a rimuovere le copie idonee dalle impostazioni di {{agents}}. Prima di rimuovere voci da un file di impostazioni, Orca ne fa un backup.",
+        "allLine": "Orca sposta i server uno alla volta e si ferma se uno non riesce. Per ogni server che raggiunge, usa una voce nuova o esistente nell’elenco dei server MCP di questo host e prova a rimuovere le copie idonee dalle impostazioni di {{agents}}. Prima di rimuovere voci da un file di impostazioni, Orca ne fa un backup.",
         "confirm": "Sposta"
       },
       "yours": "Tuoi",
@@ -2546,7 +2552,7 @@
             }
           },
           "availability": {
-            "web": "L’area di lavoro fluttuante gira sul tuo computer, quindi è disponibile solo nell’app desktop di Orca."
+            "desktopOnly": "Solo nell’app desktop."
           }
         }
       },
@@ -3306,8 +3312,7 @@
         "automationsTitle": "Automazioni",
         "automationsDescription": "Pianifica il lavoro degli agenti e scegli se mostrare Automazioni nella barra laterale.",
         "shareSkillsTitle": "Condividi skill",
-        "shareSkillsDescription": "Condividi le tue skill con un link non elencato. Chiunque lo abbia può installarle.",
-        "floatingWorkspaceWebDescription": "Schede globali di terminale e markdown."
+        "shareSkillsDescription": "Condividi le tue skill con un link non elencato. Chiunque lo abbia può installarle."
       },
       "useAppMenuPaste": {
         "pasteTooLarge": "Il testo da incollare è troppo lungo."
@@ -3893,16 +3898,13 @@
         "6ad2c1ab9c": "Nessun file modificato.",
         "filesUnavailable": "Impossibile caricare i file modificati.",
         "filesRetry": "Riprova",
-        "4d18310d55": "File modificati",
         "94d95cf1f7": "Controlli",
         "9e8d45700e": "Conversazione",
-        "dd5d9a4f17": "aggiornata {{value0}}",
         "71a3c0f9d2": "Avvia area di lavoro",
         "00b7b82329": "branch head",
         "c44b70352b": "branch base",
         "8ecda455a0": "Apri su GitHub",
         "1a2570e18e": "Avvia nuova area di lavoro",
-        "57c13a5aa4": "Altre azioni sull’area di lavoro della PR",
         "25690a3855": "Avvia area di lavoro dalla PR",
         "a459866967": "Riprendi l’area di lavoro collegata alla PR",
         "347034903a": "Copia link GitHub",
@@ -3945,7 +3947,6 @@
         "c057f2fcb0": "Impossibile aggiornare i controlli senza un percorso del repository.",
         "6591b1fa82": "Annulla",
         "7df8d5fc60": "Apri il riquadro di merge di GitHub",
-        "1939d0f663": "Pull request",
         "973ef2fac9": "Impossibile disattivare il merge automatico",
         "d31f4b508c": "Impossibile attivare il merge automatico",
         "0f5821b035": "Merge automatico disattivato",
@@ -3997,24 +3998,16 @@
         "dace0d1a9f": "Inserisci un revisore",
         "77d9388fb0": "sconosciuto",
         "c9e7094a7b": "Riprendi area di lavoro",
-        "3b6886b2ee": "Copiato",
         "35a0573f41": "Annotazione",
-        "a4541fd3db": "Correggi i controlli non superati",
         "c808db1dd1": "Correggi controlli",
         "c4c02ea23e": "Impossibile creare automaticamente un’area di lavoro per la correzione.",
         "f119e5f5ef": "Rispondi",
         "894cfd884b": "Pubblicazione…",
-        "9d5425918e": "Riapri PR",
         "96d013ed28": "Chiudi pull request",
-        "eca289e593": "Il merge richiede un repo locale registrato",
         "31a7b202f2": "Rispondi a @{{value0}}",
         "408e634fbb": "Rispondi in questo thread di revisione",
         "34b9f7c264": ":L{{value0}}",
         "5821aab360": "Impossibile pubblicare la risposta.",
-        "1378d79e83": "Affiancato",
-        "e5f4a24f78": "In linea",
-        "dd94111c18": "Comprimi tutto",
-        "eb722a5a8c": "Espandi tutto",
         "19628e058d": "Impossibile aggiungere il commento di revisione.",
         "56ec6eafb7": "Apri i dettagli della PR per vedere i revisori attuali.",
         "7f964a365a": "Rimuovi revisore",
@@ -4029,8 +4022,6 @@
         "closePullRequestFailed": "Impossibile chiudere la pull request",
         "reopenPullRequestFailed": "Impossibile riaprire la pull request",
         "diffLoadTimedOut": "Tempo scaduto durante il caricamento del diff.",
-        "filesViewed_one": "{{viewed}} / {{count}} file visto",
-        "filesViewed_other": "{{viewed}} / {{count}} file visti",
         "updatedRelativeTime": "aggiornata {{time}}",
         "resolvedThreadBy": "Thread di {{author}} risolto",
         "resolvedCommentBy": "Commento di {{author}} risolto",
@@ -4040,7 +4031,28 @@
           "commenter": "Autore di un commento",
           "participant": "Partecipante",
           "teamMember": "Membro del team"
-        }
+        },
+        "statusMergedInto": "Unita in {{base}}",
+        "statusChecksFailing_one": "{{count}} controllo non superato",
+        "statusChecksFailing_other": "{{count}} controlli non superati",
+        "statusNeedsLocalRepo": "Richiede un repo locale",
+        "readyForReview": "Pronta per la revisione",
+        "mergeOptions": "Opzioni di merge",
+        "moreActions": "Altre azioni",
+        "markedReady": "Pull request segnata come pronta",
+        "markReadyFailed": "Impossibile segnare come pronta",
+        "filesTab": "File",
+        "hideWhitespace": "Nascondi spazi vuoti",
+        "diffUnified": "Unificato",
+        "diffSplit": "Affiancato",
+        "filesViewedShort": "{{viewed}}/{{count}} visti",
+        "diffOptions": "Opzioni diff",
+        "wrapLines": "A capo automatico",
+        "eb722a5a8c": "Espandi tutto",
+        "dd94111c18": "Comprimi tutto",
+        "openFileOnGitHub": "Apri il file su GitHub",
+        "review": "Rivedi",
+        "reviewOnGitHub": "Rivedi su GitHub"
       },
       "QuickOpen": {
         "1dbd3f59ff": "Sposta",
@@ -6115,9 +6127,7 @@
                   "sessionsGroupedByWorkspace": "Le sessioni di terminale sono raggruppate per area di lavoro.",
                   "noTerminalSessions": "Ancora nessuna sessione di terminale.",
                   "ariaLabel": "Gestione risorse, {{sessions}}",
-                  "ariaLabelWithSpaceScan": "Gestione risorse, {{sessions}}, {{spaceScan}}",
-                  "appMemory": "Memoria dell’app Orca: {{memory}}",
-                  "appMemoryAndSessions": "Memoria dell’app Orca {{memory}} (i processi di Orca, non i terminali o le CLI degli agenti), {{sessions}}"
+                  "ariaLabelWithSpaceScan": "Gestione risorse, {{sessions}}, {{spaceScan}}"
                 }
               }
             }
@@ -6126,6 +6136,10 @@
             "active": "Attivo",
             "inactive": "Inattivo",
             "ariaLabel": "{{title}}, {{status}}",
+            "tooltipOn": "Mantieni il computer attivo: Attivo",
+            "tooltipAutoActive": "Mantieni il computer attivo: In corso",
+            "tooltipAutoIdle": "Mantieni il computer attivo: In attesa",
+            "tooltipOff": "Mantieni il computer attivo: Disattivato",
             "onDescription": "Mantieni questo computer sempre attivo",
             "autoDescription": "Resta attivo mentre un agente lavora",
             "offDescription": "Consenti la normale sospensione del sistema"
@@ -10828,7 +10842,7 @@
             "4355f18ac6": "memoria",
             "9c4d5f0894": "gestore",
             "c690a15849": "risorse",
-            "81ef5abc2f": "Mostra CPU, memoria, sessioni del terminale e utilizzo del disco dell’area di lavoro nella barra di stato.",
+            "81ef5abc2f": "Apri Gestione risorse dalla barra di stato per vedere CPU, memoria, sessioni del terminale e utilizzo del disco delle aree di lavoro.",
             "fe192b060e": "host",
             "f4997e0f8a": "connessione",
             "a278406ed5": "remoto",
@@ -10942,11 +10956,7 @@
             "c29089716e": "Utilizzo di Kimi",
             "96e32c1118": "Utilizzo di MiniMax",
             "e8d2710689": "Utilizzo di Muse",
-            "aff6e6afdf": "Font dell’IDE",
-            "statusBarMemory": {
-              "title": "Mostra la memoria nella barra di stato",
-              "description": "Mostra la memoria dell’app Orca accanto all’icona di Gestione risorse. Si aggiorna ogni 30 secondi mentre la finestra è attiva."
-            }
+            "aff6e6afdf": "Font dell’IDE"
           }
         },
         "auto": {
@@ -13200,8 +13210,6 @@
           "rcDescription": "Versioni candidate pubblicate prima di una versione stabile.",
           "hourlyLabel": "Orario",
           "hourlyDescription": "Build compilate ogni ora da main.",
-          "dailyLabel": "Giornaliero",
-          "dailyDescription": "Build compilate una volta al giorno da main.",
           "adhocLabel": "Ad hoc",
           "adhocDescription": "Build singole da un branch, per provare le modifiche prima del merge.",
           "devChannelPlatforms": "macOS e Windows",
@@ -14136,10 +14144,6 @@
             "653c105ecc": "Altre azioni sulla PR",
             "f316a8ca2b": "Nessun commento non risolto selezionato.",
             "d00ebdc402": "Risolvi con l’IA i commenti della {{value0}}",
-            "5eb2163b6b": "Rivedi il prompt prima di avviare un agente. Dopo la consegna del prompt, Orca risolve i thread selezionati sull’host e risponde ai commenti che non può risolvere.",
-            "f273f2271c": "Agente avviato. Risolti: {{value0}}, risposte: {{value1}}, saltati: {{value2}}, non riusciti: {{value3}}.{{value4}}",
-            "aa95b81a3a": "Agente avviato. Risolti: {{value0}}, risposte: {{value1}}, saltati: {{value2}}, non riusciti: {{value3}}.",
-            "495b2f8c4b": "Agente avviato, ma impossibile risolvere i commenti selezionati o rispondere.",
             "review": {
               "auto_retry": "Orca riproverà alle {{time}}.",
               "open_review": "Apri revisione",
@@ -14149,12 +14153,16 @@
               "pending": "Sincronizzazione…",
               "branch": "Sincronizza branch"
             },
-            "7e4b2a19c0": "Impossibile individuare la PR GitHub su cui rispondere.",
             "430f1a62d4": "Impossibile risolvere il thread selezionato sull’host.",
             "updateReactionFailed": "Impossibile aggiornare la reazione.",
             "gitlabMoreActions": "Altre azioni MR",
             "gitlabLinkAnother": "Collega un’altra MR",
-            "reviewUpdatedAt": "{{review}} aggiornata {{time}}"
+            "reviewUpdatedAt": "{{review}} aggiornata {{time}}",
+            "5c1e8f0a7d": "Rivedi il prompt prima di avviare un agente. Dopo la consegna del prompt, Orca risolve i thread selezionati sull’host.",
+            "3b7d0e95c2": "Agente avviato. Thread risolti: {{value0}}, non riusciti: {{value1}}.{{value2}}",
+            "9e41c7a6d8": "Agente avviato. Thread risolti: {{value0}}.",
+            "6f2a8d13b4": "Agente avviato.",
+            "d84c2f0e61": "Agente avviato, ma impossibile risolvere i thread selezionati."
           },
           "CreateHostedReviewComposer": {
             "741ff8a0d2": "Push e crea {{value0}}"
@@ -16237,8 +16245,7 @@
           "FloatingTerminalToggleButton": {
             "3b04b065b5": "Mostra area di lavoro fluttuante",
             "4cb418b991": "Mostra area di lavoro fluttuante, nuova attività",
-            "5785dd9148": "Riduci a icona l’area di lavoro fluttuante",
-            "bfe7809a70": "{{value0}} area di lavoro fluttuante ({{value1}})"
+            "5785dd9148": "Riduci a icona l’area di lavoro fluttuante"
           },
           "FloatingTerminalWindowControls": {
             "2f6054342c": "Riduci a icona",
@@ -18547,9 +18554,13 @@
           "failed": "L’azione sull’automazione non è stata completata."
         },
         "externalScope": {
-          "uncheckedHost": "Impossibile controllare i gestori di automazioni esterne su {{hostLabel}}.",
-          "uncheckedHostCount_other": "Impossibile controllare i gestori di automazioni esterne su {{count}} host.",
-          "uncheckedHostCount_one": "Impossibile controllare i gestori di automazioni esterne su {{count}} host."
+          "uncheckedHost": "Impossibile controllare {{host}}",
+          "retryUncheckedHosts": "Riprova",
+          "uncheckedHostActions": "Azioni dell’host",
+          "removeNamedUncheckedHost": "Rimuovi {{host}}…",
+          "removeUncheckedHost": "Rimuovi host…",
+          "uncheckedHostCount_one": "Impossibile controllare {{count}} host",
+          "uncheckedHostCount_other": "Impossibile controllare {{count}} host"
         },
         "enablement": {
           "paused": "In pausa"
@@ -19255,7 +19266,9 @@
           "deleteManyDescription_other": "{{count}} artefatti non saranno più disponibili ai loro link pubblici.",
           "deleteNamedFailed": "Impossibile eliminare “{{name}}”.",
           "deleteBatchStopped_one": "Impossibile eliminare “{{name}}”. {{count}} altro non è stato eliminato.",
-          "deleteBatchStopped_other": "Impossibile eliminare “{{name}}”. Altri {{count}} non sono stati eliminati."
+          "deleteBatchStopped_other": "Impossibile eliminare “{{name}}”. Altri {{count}} non sono stati eliminati.",
+          "deleted_one": "{{count}} artefatto eliminato",
+          "deleted_other": "{{count}} artefatti eliminati"
         },
         "copySuccess": "Link dell’artefatto copiato",
         "copyFailed": "Impossibile copiare il link dell’artefatto",
@@ -21091,7 +21104,8 @@
         "unavailable": "Nessuna anteprima per questa pagina."
       },
       "workers": {
-        "stopUnconfirmed": "Impossibile confermare che il worker si sia fermato."
+        "stopUnconfirmed": "Impossibile confermare che il worker si sia fermato.",
+        "stopHelperUnconfirmed": "Impossibile confermare che un helper di {{agent}} si sia fermato."
       },
       "connectorAsker": {
         "anApp": "Un’app",
@@ -21730,7 +21744,21 @@
         "workersKeepRunning": "I worker restano in esecuzione",
         "clearFailedWorkers": "Rimuovi worker non riusciti",
         "mixedCount": "{{workers}} · {{commands}}",
-        "mixedCountSpoken": "{{workers}}, {{commands}}"
+        "mixedCountSpoken": "{{workers}}, {{commands}}",
+        "elsewhereChip_one": "{{count}} altrove",
+        "elsewhereChip_other": "{{count}} altrove",
+        "elsewhereSpoken_one": "{{count}} worker in esecuzione in altre chat",
+        "elsewhereSpoken_other": "{{count}} worker in esecuzione in altre chat",
+        "elsewhereMoreSpoken_one": "{{count}} altro in esecuzione in altre chat",
+        "elsewhereMoreSpoken_other": "Altri {{count}} in esecuzione in altre chat",
+        "elsewhereRow_one": "{{chat}}, {{count}} in esecuzione, apre la chat",
+        "elsewhereRowStatic_one": "{{chat}}, {{count}} in esecuzione",
+        "elsewhereRow_other": "{{chat}}, {{count}} in esecuzione, apre la chat",
+        "elsewhereRowStatic_other": "{{chat}}, {{count}} in esecuzione",
+        "moreChats_one": "+{{count}} altra chat",
+        "moreChats_other": "+{{count}} altre chat",
+        "otherChats": "Altre chat",
+        "untitledChat": "Chat senza titolo"
       },
       "webhookSetup": {
         "heading": "Configura un webhook",
@@ -23912,7 +23940,6 @@
       "currentNotSaved": "Accesso agy attuale · non salvato",
       "noEmailNotSaved": "agy non ha fornito un’email · non salvato",
       "saveShort": "Salva",
-      "active": "Attivo",
       "chatTitle": "Chat Antigravity",
       "terminalTitle": "agy nel terminale",
       "terminalDescription": "Usa gli account salvati da agy. Il cambio vale per le nuove sessioni agy.",
@@ -24081,6 +24108,16 @@
       "cancel": "Annulla",
       "save": "Salva",
       "unsupportedHost": "Aggiorna Orca su {{host}} per cambiare questa impostazione lì."
+    },
+    "lastSignedInTooltip": "Ultimo accesso: {{value0}}",
+    "search": {
+      "placeholder": "Cerca account…",
+      "ariaLabel": "Cerca account",
+      "noMatches": "Nessun account corrisponde a “{{value0}}”",
+      "resultsStatus": "{{value0}} account su {{value1}}",
+      "matchCount": "{{value0}} di {{value1}}",
+      "clear": "Cancella ricerca",
+      "clearButton": "Cancella"
     }
   },
   "fileSearch": {
@@ -24813,6 +24850,8 @@
     },
     "resources": "Risorse",
     "ptys": "PTY",
+    "memory": "Memoria",
+    "trackedMemoryOfCapacity": "{{tracked}} monitorati su {{capacity}} di RAM fisica",
     "countUnavailable": "numero di terminali non disponibile",
     "openToObserve": "Apri Risorse per osservare le sessioni del terminale.",
     "refresh": "Aggiorna",
@@ -28218,14 +28257,21 @@
       "ask": {
         "notSentYet": "non ancora inviato",
         "recommended": "Consigliato",
-        "typeAnswer": "Scrivi la tua risposta",
+        "suggested": "Suggerito",
+        "other": "Altro…",
+        "yourAnswer": "La tua risposta…",
+        "otherLabel": "Altra risposta",
+        "otherToBox": "Shift+Invio risponde nella casella dei commenti, per allegare file",
+        "sendOther": "Invia risposta",
+        "answered": "Risposta data",
+        "answeredCount": "Risposte date: {{count}} di {{total}}",
+        "sentCount": "Inviate {{count}} di {{total}}",
+        "change": "Cambia",
         "replaced": "L’agente ha fatto una nuova domanda. Leggila, poi rispondi.",
         "replacedByNewer": "Sostituita da una domanda più recente",
         "skipped": "Saltata",
         "send": "Invia",
         "sending": "Invio…",
-        "sendSome": "Invia {{count}}/{{total}}",
-        "sendSomeLabel": "Invia {{count}} risposte su {{total}}",
         "changeAnswer": "{{question}}: {{answer}}. Cambia risposta",
         "heldImagesLimit": "Le tue risposte partono come un unico commento, che accetta fino a {{max}} immagini. Invia prima le risposte accumulate finora, o rimuovine alcune.",
         "heldSkillsLimit": "Le tue risposte partono come un unico commento, che accetta fino a {{max}} skill. Invia prima le risposte accumulate finora, o rimuovine alcune."
@@ -28262,7 +28308,9 @@
       "continuesTip": "Riprende automaticamente alle {{time}}",
       "hitTip": "{{agent}} ha raggiunto il limite di utilizzo · si azzera {{time}}",
       "continuesShort": "Riprende {{time}}",
-      "rowLine": "Limite di utilizzo · {{time}}",
+      "reachedTitle": "Limite di utilizzo raggiunto",
+      "resumesDetail": "Riprende {{time}}",
+      "resetsDetail": "Si azzera {{time}}",
       "hitShort": "Limite raggiunto",
       "stoppedCount": "{{count}} interrotti"
     },
