@@ -5845,23 +5845,16 @@
           "SkillUpdateStatusSegment": {
             "runningLabel": "Aggiornamento skill",
             "runningOne": "Aggiornamento di {{value0}}…",
-            "runningAria": "Aggiornamento delle skill in corso. Fai clic per aprire i dettagli.",
             "successLabel": "Skill aggiornate",
-            "successAria": "Skill aggiornate. Fai clic per aprire i dettagli.",
-            "attentionAria": "Alcuni aggiornamenti delle skill sono stati saltati. Fai clic per aprire i dettagli.",
-            "attentionLabel": "Le skill richiedono attenzione",
             "attentionTooltip": "Alcuni aggiornamenti delle skill sono stati saltati — fai clic per vedere i dettagli",
             "runningSkills_one": "Aggiornamento di {{count}} skill…",
             "runningSkills_other": "Aggiornamento di {{count}} skill…"
           },
           "UpdateStatusSegment": {
-            "5cd13105a3": "Aggiornamento non riuscito. Fai clic per espandere.",
             "2201df6987": "Aggiornamento non riuscito — fai clic per vedere i dettagli",
             "8533c12c3c": "Aggiornamento non riuscito",
-            "962404f68e": "Aggiornamento pronto per l’installazione. Fai clic per espandere.",
             "248ee5d8ef": "Download di Orca v{{value0}}… {{value1}}%",
             "57a29c3b0e": "Aggiornamento pronto",
-            "fd1d3b3a1d": "Download dell’aggiornamento, {{value0}} percento. Fai clic per espandere.",
             "9d13213a56": "Orca v{{value0}} pronto per l’installazione"
           },
           "WorkspaceSpaceCompactPanel": {
@@ -6170,29 +6163,15 @@
             "server_replaced_explanation": "Orca si connette all’host con un altro utente SSH, oppure il server dell’host è stato reinstallato. In Impostazioni › Server Orca remoti, apri il menu ⋯ di questo server e scegli Dimentica…, poi connetti l’host SSH per associarlo al server attuale."
           },
           "NativeChatResumeStatusSegment": {
-            "tooltip": "Apri gli agenti interrotti che puoi riprendere",
-            "failedTooltip": "Agenti che Orca non è riuscito a riprendere dopo il riavvio. Fai clic per i dettagli.",
-            "checkTooltip": "Agenti che Orca non è riuscito a riprendere, o di cui non ha potuto confermare la ripresa, dopo il riavvio. Fai clic per i dettagli.",
-            "resumingTooltip": "Ripristino degli agenti interrotti e richiesta di proseguire…",
             "resumingProgressLabel": "Ripresa agenti {{value0}}/{{value1}}",
-            "resumingProgressAria": "Ripresa agenti: {{value0}} di {{value1}} completati. Fai clic per aprire i dettagli.",
-            "resumedTooltip": "Agenti ripresi da Orca dopo il riavvio. Fai clic per vederli.",
             "chatsFailedLabel_one": "{{count}} agente non ripreso",
             "chatsFailedLabel_other": "{{count}} agenti non ripresi",
-            "chatsFailedAria_one": "{{count}} agente non ripreso. Fai clic per i dettagli.",
-            "chatsFailedAria_other": "{{count}} agenti non ripresi. Fai clic per i dettagli.",
             "resumedLabelCount_one": "{{count}} agente ripreso",
             "resumedLabelCount_other": "{{count}} agenti ripresi",
-            "resumedAriaCount_one": "{{count}} agente ripreso. Fai clic per vederlo.",
-            "resumedAriaCount_other": "{{count}} agenti ripresi. Fai clic per vederli.",
             "checkLabelCount_one": "{{count}} agente da controllare",
             "checkLabelCount_other": "{{count}} agenti da controllare",
-            "checkAriaCount_one": "{{count}} agente da controllare dopo la ripresa. Fai clic per i dettagli.",
-            "checkAriaCount_other": "{{count}} agenti da controllare dopo la ripresa. Fai clic per i dettagli.",
             "labelCount_one": "{{count}} agente da riprendere",
-            "labelCount_other": "{{count}} agenti da riprendere",
-            "ariaLabelCount_one": "{{count}} agente disponibile da riprendere",
-            "ariaLabelCount_other": "{{count}} agenti disponibili da riprendere"
+            "labelCount_other": "{{count}} agenti da riprendere"
           },
           "StatusBarUsageChangeNotices": {
             "compactTitle": "La visualizzazione dell’utilizzo ora è compatta",
@@ -6285,6 +6264,11 @@
           "UsageDisplayToggle": {
             "showRemaining": "Mostra utilizzo rimanente",
             "showUsed": "Mostra utilizzo consumato"
+          },
+          "AntigravityUsageNoticeRow": {
+            "notShownCompact": "Non mostrato",
+            "notShown": "Non mostrato, secondo le indicazioni di Google",
+            "why": "Per seguire le indicazioni di Google, Orca non legge la quota in tempo reale di Antigravity. Riceverai comunque un avviso quando la esaurisci."
           }
         }
       },
@@ -22149,6 +22133,10 @@
       }
     },
     "settings": {
+      "TerminalRendering": {
+        "boldBrightTitle": "Testo in grassetto nei colori brillanti",
+        "boldBrightDescription": "Mostra il testo in grassetto nella variante brillante degli otto colori ANSI di base. Disattiva per mantenerli nei colori normali."
+      },
       "TerminalInteraction": {
         "copyTrimsGutterDescription": "Rimuove il margine sinistro dietro cui viene disegnato l’output degli agenti, così il testo copiato non è rientrato. Viene rimosso solo il rientro comune a tutte le righe selezionate.",
         "copyOnSelectDescription": "Copia automaticamente negli appunti il testo che selezioni in un terminale o in una chat.",
@@ -22177,7 +22165,10 @@
           "bottom": "fondo",
           "scrollback": "scrollback",
           "snap": "aggancia",
-          "position": "posizione"
+          "position": "posizione",
+          "bold": "grassetto",
+          "bright": "brillante",
+          "ansi": "ansi"
         },
         "claudeCodeThemeSync": {
           "description": "Claude Code su questo computer usa i colori del terminale e segue i cambi di tema in tempo reale, anche fuori da Orca. Disattivando l’opzione ripristini il tema precedente di Claude Code. Se scegli un tema in Claude Code, la sincronizzazione si interrompe.",
@@ -23939,6 +23930,15 @@
       "currentLogin": "Accesso agy attuale",
       "currentNotSaved": "Accesso agy attuale · non salvato",
       "noEmailNotSaved": "agy non ha fornito un’email · non salvato",
+      "adcAuth": "AGY_ADC_AUTH è impostata, quindi agy e le chat usano gcloud · rimuovila per usare un account Google",
+      "adcAuthTerminal": "AGY_ADC_AUTH è impostata, quindi agy nel terminale usa gcloud · rimuovila per usare un account Google",
+      "adcTitle": "Credenziali gcloud",
+      "environment": "Ambiente",
+      "googleLogin": "Accesso Google",
+      "expired": "Scaduto",
+      "expiredUnused": "Scadute il {{date}} · non salvate",
+      "expiredOn": "Scaduto il {{date}}",
+      "signInAgain": "Accedi di nuovo",
       "saveShort": "Salva",
       "chatTitle": "Chat Antigravity",
       "terminalTitle": "agy nel terminale",
@@ -24412,9 +24412,7 @@
       "processId": "PID {{pid}}",
       "preparingTitle": "Preparazione dell’aggiornamento",
       "preparingSummary": "Verifica delle istanze di Orca in esecuzione prima del riavvio.",
-      "waitingAriaLabel": "Aggiornamento in attesa di altre istanze di Orca. Fai clic per espandere.",
-      "preparingLabel": "Preparazione aggiornamento",
-      "preparingAriaLabel": "Preparazione dell’aggiornamento. Fai clic per espandere."
+      "preparingLabel": "Preparazione aggiornamento"
     },
     "wslMoveInstallHeld": "Un progetto si sta spostando sul suo host WSL. Installa l’aggiornamento al termine dello spostamento.",
     "wslMoveUndoInstallHeld": "Un progetto sta tornando dal suo host WSL. Installa l’aggiornamento al termine dell’operazione.",
@@ -25985,6 +25983,7 @@
       "avatarHomeUnreadable": "Impossibile leggere l’immagine salvata. Sceglila di nuovo.",
       "folderNotOwned": "Impossibile verificare la cartella di questo bot.",
       "avatarInvalid": "Impossibile usare quell’immagine. Scegli un’immagine PNG o JPG.",
+      "avatarTooBusy": "Quell’immagine ha troppi dettagli per essere inviata. Provane una più semplice.",
       "unsavedDrafts": "La sua cartella ha modifiche non salvate nell’editor. Salvale o chiudile, poi elimina di nuovo."
     },
     "slack": {
@@ -28799,17 +28798,11 @@
     "copyCommand": "Copia",
     "manualHint": "Esegui in un terminale:",
     "noOutput": "Il comando non ha prodotto output.",
-    "heading_one": "{{count}} aggiornamento CLI disponibile",
-    "heading_other": "{{count}} aggiornamenti CLI disponibili",
     "updateAll": "Aggiorna tutto",
     "thisComputer": "Questo computer",
     "statusUpdating": "Aggiornamento delle CLI",
-    "statusUpdatingTooltip": "Aggiornamenti delle CLI degli agenti in corso",
-    "statusFailed": "Aggiornamento CLI non riuscito",
-    "statusFailedTooltip": "Apri per vedere cosa non ha funzionato",
     "statusCount_one": "{{count}} aggiornamento CLI",
     "statusCount_other": "{{count}} aggiornamenti CLI",
-    "statusTooltip": "Sono disponibili nuove versioni delle CLI degli agenti",
     "failedButton": "Aggiornamento non riuscito",
     "failedChip": "aggiornamento non riuscito",
     "failedChipLabel": "Aggiornamento non riuscito: vedi errore",
@@ -28832,7 +28825,13 @@
     "toastFailedCount_one": "{{count}} aggiornamento non riuscito",
     "toastFailedCount_other": "{{count}} aggiornamenti non riusciti",
     "toastClose": "Chiudi",
-    "queued": "In coda"
+    "queued": "In coda",
+    "sectionHeading": "CLI",
+    "failedStatus": "Non riuscito",
+    "cliOnHost": "{{cli}} su {{host}}",
+    "unreadAfterUpdate": "Impossibile leggere la versione di {{location}} dopo l’aggiornamento.",
+    "readsVersion": "Orca legge {{agent}} {{version}} da {{location}}.",
+    "readsBehindLatest": "Orca legge {{agent}} {{version}} da {{location}}; l’ultima versione è {{latest}}."
   },
   "backgroundWorkerPaused": {
     "title": "Alcune attività in background sono state messe in pausa dopo ripetuti arresti anomali",
@@ -28916,5 +28915,38 @@
     "itemNeedsYou": "Ti aspetta",
     "accessContextExpires": "Richiesta di accesso · {{source}} · Scade tra {{left}}",
     "toDo": "Da fare"
+  },
+  "statusBar": {
+    "attention": {
+      "agents": "Agenti",
+      "updates": "Aggiornamenti",
+      "resume": "Riprendi",
+      "resumeAll": "Riprendi tutti",
+      "retry": "Riprova",
+      "open": "Apri",
+      "orca": "Orca",
+      "servers": "Server",
+      "skills": "Skill",
+      "resumingProgress": "Ripresa {{done}}/{{total}}",
+      "updatesCount_one": "{{count}} aggiornamento",
+      "updatesCount_other": "{{count}} aggiornamenti",
+      "ariaWithMore": "{{headline}}, altri in attesa",
+      "popoverLabel": "Agenti e aggiornamenti",
+      "actionFor": "{{action}}, {{name}}",
+      "toCheck_one": "{{count}} da controllare",
+      "toCheck_other": "{{count}} da controllare",
+      "failed_one": "{{count}} non ripreso",
+      "failed_other": "{{count}} non ripresi",
+      "resumed_one": "{{count}} ripreso",
+      "resumed_other": "{{count}} ripresi",
+      "showAgents": "Mostra agenti",
+      "updatesNeedAttention_one": "{{count}} aggiornamento richiede attenzione",
+      "updatesNeedAttention_other": "{{count}} aggiornamenti richiedono attenzione",
+      "updatesWithAttention": "{{updates}}, {{attention}}",
+      "needAttention_one": "{{count}} richiede attenzione",
+      "needAttention_other": "{{count}} richiedono attenzione",
+      "busy": "Occupato",
+      "busyOn": "Occupato: {{names}}"
+    }
   }
 }
