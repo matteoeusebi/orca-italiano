@@ -20,8 +20,13 @@ render icon-light.svg "$tmp/icon-light.png" 512 512
 cp "$tmp/icon.png" ../icon-512.png
 cp "$tmp/icon-light.png" ../icon-light-512.png
 magick "$tmp/icon.png" -resize 256x256 ../icon.png
-render banner.svg ../banner.png 1280 640
-render cover.svg ../cover.png 1600 1000
+# Copertina e banner si aprono come pagina (non come <img>) per caricare lo screenshot.
+page() { # page file.svg out.png larghezza altezza
+  "$CHROME" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 \
+    --window-size="$3,$4" --screenshot="$PWD/$2" "file://$PWD/$1" >/dev/null 2>&1
+}
+page cover.svg ../cover.png 1600 1000
+page banner.svg ../banner.png 1280 640
 for f in ../icon.png ../icon-512.png ../icon-light-512.png ../banner.png ../cover.png; do
   magick "$f" -strip "$f"
 done

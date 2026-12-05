@@ -69,7 +69,9 @@ sh assets/src/render.sh
 | `assets/icon-512.png`, `assets/icon-light-512.png` | icona grande, versione scura e chiara |
 | `assets/cover.png` (1600×1000) | copertina della pagina del plugin in Orca |
 | `assets/banner.png` (1280×640) | testata del README e anteprima social di GitHub |
-| `assets/screenshot-lingua.png` | screenshot reale del menu Lingua |
+| `assets/screenshot-lingua.png` | screenshot reale del menu Lingua, usato nel README, nella copertina e nel banner |
+
+Per cambiare lo screenshot: sostituisci `assets/screenshot-lingua.png` con uno nuovo da 1600×1000 e lancia `sh assets/src/render.sh`. Se la parte da mostrare è in un altro punto, correggi il `viewBox` di `<svg id="screenshot">` in `assets/src/cover.svg` e `assets/src/banner.svg` (x, y, larghezza, altezza in pixel dello screenshot).
 
 ## Messaggi di commit
 

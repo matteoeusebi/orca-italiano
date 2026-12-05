@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Italiano per Orca: l’interfaccia di Orca tradotta in italiano, con un glossario unico e controlli automatici." width="100%">
+  <img src="assets/banner.png" alt="Orca, Pacchetto italiano: menu e impostazioni in italiano. Accanto, le impostazioni Aspetto di Orca con il menu Lingua su Italiano." width="100%">
 </p>
 
 <p align="center">
