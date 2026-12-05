@@ -1,0 +1,33 @@
+<!doctype html>
+<meta charset="utf-8">
+<!-- Bozza copertina. Render: Chrome headless a 1600x1000 (cover) o 1280x640 (banner, classe .banner sul body). -->
+<style>
+  html, body { margin: 0; }
+  body { width: 1600px; height: 1000px; background: #111113; font-family: Geist, Inter, -apple-system, "Helvetica Neue", sans-serif; color: #FAFAFA; display: flex; align-items: center; box-sizing: border-box; padding: 0 120px; gap: 96px; overflow: hidden; }
+  .left { flex: 1; }
+  .icon { width: 168px; height: 168px; display: block; }
+  h1 { font-size: 104px; font-weight: 600; letter-spacing: -3px; margin: 52px 0 0; line-height: 1; }
+  h2 { font-size: 64px; font-weight: 600; letter-spacing: -1.5px; margin: 14px 0 0; line-height: 1.1; }
+  .line { width: 84px; height: 6px; border-radius: 3px; background: #A8443B; margin: 48px 0 32px; }
+  p { font-size: 32px; color: #A1A1AA; margin: 0; }
+  .shot { width: 620px; border-radius: 16px; border: 2px solid #2E2E33; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+  .shot img { display: block; width: 100%; }
+  body.banner { width: 1280px; height: 640px; padding: 0 88px; gap: 64px; }
+  .banner .icon { width: 112px; height: 112px; }
+  .banner h1 { font-size: 72px; letter-spacing: -2px; margin-top: 32px; }
+  .banner h2 { font-size: 44px; margin-top: 8px; }
+  .banner .line { width: 64px; height: 5px; margin: 32px 0 22px; }
+  .banner p { font-size: 24px; }
+  .banner .shot { width: 500px; }
+</style>
+<body>
+  <div class="left">
+    <img class="icon" src="../varianti/5-orca-salto-it-rosso.svg" alt="">
+    <h1>Orca</h1>
+    <h2>Pacchetto italiano</h2>
+    <div class="line"></div>
+    <p>Menu e impostazioni in italiano.</p>
+  </div>
+  <div class="shot"><img src="screenshot-ritaglio.png" alt=""></div>
+  <script>if (location.hash === '#banner') document.body.className = 'banner';</script>
+</body>

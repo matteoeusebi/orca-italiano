@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Variante 5: orca in salto e «it» rosso spento</title>
+  <rect width="512" height="512" rx="112" fill="#F4F4F5"/>
+<g transform="translate(226 200) rotate(-26) scale(0.84) translate(-251 -227)">
+  <g fill="#18181B">
+    <path d="M70 274 C 110 302, 170 352, 262 354 C 372 356, 454 330, 464 282 C 472 240, 432 212, 380 208 C 300 200, 220 214, 160 240 C 120 256, 96 266, 70 274 Z"/>
+    <path d="M236 222 C 254 180, 252 134, 230 80 C 292 114, 320 170, 320 212 Z"/>
+    <path d="M84 278 C 64 248, 46 230, 22 222 C 36 246, 44 264, 46 278 C 44 292, 36 310, 22 334 C 46 326, 64 308, 84 284 Z"/>
+  </g>
+  <g fill="#F4F4F5">
+    <ellipse cx="380" cy="244" rx="34" ry="13" transform="rotate(-10 380 244)"/>
+    <path d="M300 344 C 350 330, 414 322, 460 298 C 448 332, 392 352, 330 354 Z"/>
+  </g>
+</g><g transform="translate(366 384) scale(0.52) translate(-263 -256)">
+  <g fill="none" stroke="#A8443B" stroke-width="58" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 232 V372"/><path d="M290 142 V316 Q290 372 346 372"/><path d="M244 232 H346"/>
+  </g>
+  <circle cx="180" cy="148" r="36" fill="#A8443B"/>
+</g>
+</svg>
