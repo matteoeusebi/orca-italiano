@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Variante 4: pinna sfaccettata</title>
+  <rect width="512" height="512" rx="112" fill="#18181B"/>
+  <path d="M178 96 L 236 260 L 146 352 Z" fill="#FAFAFA"/>
+  <path d="M178 96 L 330 230 L 236 260 Z" fill="#A1A1AA"/>
+  <path d="M236 260 L 330 230 L 368 352 L 146 352 Z" fill="#D4D4D8"/>
+  <rect x="96" y="376" width="320" height="28" rx="14" fill="#FAFAFA"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Variante 1: pinna di orca</title>
+  <rect width="512" height="512" rx="112" fill="#18181B"/>
+  <path d="M146 352 C 196 316, 212 214, 178 96 C 290 150, 356 244, 368 352 Z" fill="#FAFAFA"/>
+  <rect x="96" y="376" width="320" height="28" rx="14" fill="#FAFAFA"/>
+</svg>
