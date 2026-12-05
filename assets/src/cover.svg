@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <title>Italiano per Orca</title>
+  <defs>
+    <style>
+      .sans { font-family: Geist, Inter, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="1600" height="1000" fill="#111113"/>
+  <g transform="translate(120 268) scale(0.25)">
+    <rect width="512" height="512" rx="112" fill="#27272A"/>
+    <g transform="translate(-7 0)">
+      <g fill="none" stroke="#FAFAFA" stroke-width="58" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M180 232 V372"/><path d="M290 142 V316 Q290 372 346 372"/><path d="M244 232 H346"/>
+      </g>
+      <circle cx="180" cy="148" r="36" fill="#FAFAFA"/>
+    </g>
+  </g>
+  <text class="sans" x="120" y="500" font-size="84" font-weight="600" fill="#FAFAFA" letter-spacing="-2">Italiano per Orca</text>
+  <text class="sans" x="120" y="570" font-size="34" fill="#A1A1AA">L’interfaccia di Orca tradotta in italiano,</text>
+  <text class="sans" x="120" y="616" font-size="34" fill="#A1A1AA">con un glossario unico e controlli automatici.</text>
+  <text class="sans" letter-spacing="0.5" x="120" y="716" font-size="24" fill="#71717A">plugin di lingua · non ufficiale · MIT</text>
+  <g transform="translate(1040 270) scale(1.2)" class="sans">
+    <rect width="364" height="324" rx="18" fill="#1C1C1F" stroke="#2E2E33" stroke-width="2"/>
+    <text x="28" y="50" font-size="17" fill="#71717A">Lingua</text>
+    <line x1="0" y1="74" x2="364" y2="74" stroke="#2E2E33" stroke-width="2"/>
+    <text x="56" y="120" font-size="22" fill="#A1A1AA">English</text>
+    <text x="56" y="170" font-size="22" fill="#A1A1AA">Español</text>
+    <text x="56" y="220" font-size="22" fill="#A1A1AA">Deutsch</text>
+    <rect x="12" y="246" width="340" height="54" rx="10" fill="#2A2A2E"/>
+    <path d="M28 273 l7 7 l13 -15" fill="none" stroke="#FAFAFA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="56" y="281" font-size="22" font-weight="500" fill="#FAFAFA">Italiano</text>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Problemi di Orca (non di traduzione)
+    url: https://github.com/stablyai/orca/issues
+    about: Bug o richieste che riguardano Orca stesso vanno segnalati al progetto Orca.

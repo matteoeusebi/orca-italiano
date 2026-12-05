@@ -5,7 +5,7 @@
   "id": "italiano",
   "name": "Italiano",
   "version": "1.4.290",
-  "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.290. Pacchetto della community, non ufficiale.",
+  "description": "L’interfaccia di Orca in italiano: traduzione completa, glossario unico e controlli automatici. Allineata a Orca 1.4.290. Pacchetto della community, non ufficiale.",
   "author": {
     "name": "matteoeusebi",
     "url": "https://github.com/matteoeusebi"
@@ -27,6 +27,6 @@
   },
   "cover": {
     "path": "assets/cover.png",
-    "alt": "Le impostazioni di Orca in italiano: pagina Aspetto con il menu Lingua aperto e Italiano selezionato."
+    "alt": "Copertina: icona «it», titolo «Italiano per Orca» e il menu Lingua di Orca con Italiano selezionato."
   }
 }

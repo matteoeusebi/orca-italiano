@@ -1,0 +1,48 @@
+name: Traduzione da correggere
+description: Un testo di Orca in italiano è sbagliato, poco chiaro o incoerente.
+title: "Traduzione: "
+labels: ["traduzione"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie! Bastano pochi dati. Prima di inviare, guarda se la stessa parola è già decisa nel [glossario](https://github.com/matteoeusebi/orca-italiano/blob/main/GLOSSARIO.md).
+  - type: input
+    id: attuale
+    attributes:
+      label: Testo che vedi
+      description: Copialo così com’è.
+      placeholder: "Es. Elimina l’area di lavoro"
+    validations:
+      required: true
+  - type: input
+    id: dove
+    attributes:
+      label: Dove lo vedi
+      description: Schermata, menu, finestra o pulsante.
+      placeholder: "Es. Impostazioni → Aspetto, menu Lingua"
+    validations:
+      required: true
+  - type: input
+    id: proposta
+    attributes:
+      label: Come lo scriveresti
+      placeholder: "Es. Rimuovi l’area di lavoro"
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Perché
+      description: Facoltativo. Errore di senso, termine diverso dal glossario, testo troppo lungo, refuso…
+  - type: input
+    id: versione
+    attributes:
+      label: Versione di Orca
+      description: Facoltativo. La trovi nel menu Orca → About.
+      placeholder: "Es. 1.4.290"
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Facoltativo ma utile. Trascina qui l’immagine.
