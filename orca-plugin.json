@@ -4,8 +4,8 @@
   "execution": "data",
   "id": "italiano",
   "name": "Italiano",
-  "version": "1.4.291",
-  "description": "L’interfaccia di Orca in italiano: traduzione completa, glossario unico e controlli automatici. Allineata a Orca 1.4.291. Pacchetto della community, non ufficiale.",
+  "version": "1.4.293",
+  "description": "L’interfaccia di Orca in italiano: traduzione completa, glossario unico e controlli automatici. Allineata a Orca 1.4.293. Pacchetto della community, non ufficiale.",
   "author": {
     "name": "matteoeusebi",
     "url": "https://github.com/matteoeusebi"
