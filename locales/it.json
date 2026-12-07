@@ -1270,6 +1270,7 @@
       "modelListFallback": "Elenco integrato. Orca non è riuscito a ottenere un elenco di modelli da questo host.",
       "chatUnavailableOnWindows": "La chat di {{value0}} non è ancora disponibile su Windows, quindi {{value0}} si apre in un terminale su questo host. Le chat su un host macOS o Linux funzionano comunque.",
       "undetectedCommandHint": "Se la CLI di {{agent}} è installata fuori dal PATH, inserisci il percorso completo dell’eseguibile su questo host.",
+      "chatCommandTerminalOnly": "L’impostazione Comando vale solo quando {{agent}} si apre nella CLI. Le chat avviano {{agent}} con {{command}}.",
       "agentActions": "Azioni di {{agent}}",
       "showAgentDetails": "Mostra dettagli di {{agent}}",
       "hideAgentDetails": "Nascondi dettagli di {{agent}}",
@@ -1731,6 +1732,7 @@
         "hostMcp": "I tuoi server MCP",
         "hostMcpAndMore": "I tuoi server MCP, {{rest}}",
         "hostMcpOffForAgent": "Tutti i server dell’host sono disattivati per {{agent}}",
+        "hostMcpHostDefault": "Usa le impostazioni dell’area di lavoro dei server MCP di questo host",
         "hostMcpWorkspaceOnly": "I server dell’host sono limitati ad aree di lavoro specifiche",
         "hostMcpManage": "Gestisci"
       },
@@ -2372,10 +2374,7 @@
     "projects": {
       "showCheckouts": "Mostra i checkout di {{name}}",
       "scripts": "Script",
-      "addToAnotherHost": "Aggiungi a un altro host…",
-      "checkouts": "Checkout",
-      "cancelHostSetup": "Annulla il setup dell’host",
-      "removeCheckout": "Rimuovi checkout {{path}}"
+      "overviewDescription": "Scegli un progetto per configurarne repository, segreti, hook e valori predefiniti delle aree di lavoro."
     },
     "project": {
       "header": {
@@ -10354,47 +10353,22 @@
           "b0a0c14a1c": "Dettagli di visualizzazione del progetto per la barra laterale e le schede.",
           "ee5a290616": "Aperto come cartella. Le funzionalità Git non sono disponibili per questa area di lavoro.",
           "323debba71": "Tipo:",
-          "hostSetupStateReady": "Pronto",
-          "hostSetupStateNotSetUp": "Non configurato",
-          "hostSetupStateSettingUp": "Configurazione in corso",
-          "hostSetupStateError": "Errore",
-          "hostSetupStateUnsupported": "Non supportato",
-          "removeSetup": "Rimuovi",
           "hostSetupBlockedVersion": "La versione del server Orca non è compatibile",
           "hostSetupMissingCapability": "Aggiorna Orca su questo host per configurare i progetti",
-          "hostSetupConnectionRequired": "Connetti questo host prima di importare o clonare il progetto",
           "setupExistingFolderPathPlaceholder": "/percorso/del/progetto/sull/host",
           "cloneUrlPlaceholder": "URL del repository",
           "cloneDestinationPlaceholder": "/destinazione/sull/host",
           "setupKindGit": "Repo Git",
           "setupKindFolder": "Cartella",
           "settingUpHost": "Importazione...",
-          "addingProject": "Aggiunta...",
-          "setupHost": "Aggiungi progetto",
           "cloningHost": "Clonazione...",
           "cloneHost": "Clona",
-          "creatingPendingSetup": "Aggiunta...",
           "499a437335": "Identità",
           "hostSetupCheckingCapability": "Verifica delle funzionalità dell’host",
-          "addProjectHost": "Aggiungi progetto all’host",
-          "addProjectHostHelp": "Scegli dove questo progetto deve essere disponibile.",
-          "closeHostSetup": "Chiudi",
-          "setupHostLabel": "Host",
-          "browseFolder": "Sfoglia cartella",
-          "browseFolderHelp": "Usa un checkout o una cartella esistente su questo host.",
-          "otherWaysToAdd": "Altri modi per aggiungere",
           "cloneFromUrl": "Clona da URL",
-          "cloneFromUrlHelp": "Clona questo repository sull’host selezionato.",
-          "addPlannedHost": "Aggiungi host segnaposto",
-          "addPlannedHostHelp": "Memorizza questo host e completa l’aggiunta del progetto più tardi.",
           "existingFolder": "Cartella esistente",
-          "addPlannedHostToHost": "Aggiungi {{host}}",
-          "addPlannedHostConfirm": "Registra solo che il progetto deve essere disponibile su questo host. Potrai aggiungere la cartella o clonarlo più tardi.",
           "projectRuntimeDescription": "Scegli se questo progetto gira su Windows o su WSL.",
-          "hostStateDisconnected": "Disconnesso",
-          "hostStateUnknown": "Sconosciuto",
           "nestedHostLabel": "{{value0}} tramite {{value1}}",
-          "hostStateWorkspaceWindowClosed": "Finestra dell’area di lavoro chiusa",
           "externalWorktrees": "Worktree esterni",
           "externalWorktreesDescription": "Scegli per questo progetto se mostrare i worktree creati fuori da Orca.",
           "externalWorktreesInherited": "Impostazione globale in uso: {{value0}}",
@@ -11885,15 +11859,6 @@
               "notifications": "notifiche",
               "agents": "agenti",
               "bots": "bot"
-            },
-            "rustTerminalHost": {
-              "title": "Host terminale Rust",
-              "description": "Esegue i nuovi terminali tramite l’host PTY nativo in Rust invece di node-pty. Vale per i terminali avviati dopo la modifica; quelli esistenti restano in esecuzione.",
-              "rust": "rust",
-              "terminal": "terminale",
-              "pty": "pty",
-              "host": "host",
-              "shell": "shell"
             }
           }
         },
@@ -14714,12 +14679,15 @@
           "keyStored": "Chiave API salvata",
           "keyStoredHelp": "Salvata in locale e inviata solo a api.deepseek.com per i controlli del saldo. Ha la priorità su DEEPSEEK_API_KEY.",
           "keyStoredOnHostHelp": "Salvata su {{host}} e inviata da lì solo a api.deepseek.com per i controlli del saldo. Ha la priorità su DEEPSEEK_API_KEY.",
+          "keyStoredOnHostHelpNoName": "Salvata sul server remoto e inviata da lì solo a api.deepseek.com per i controlli del saldo. Ha la priorità su DEEPSEEK_API_KEY.",
           "usingEnv": "In uso DEEPSEEK_API_KEY dall’ambiente",
           "usingEnvHelp": "Orca legge DEEPSEEK_API_KEY dall’ambiente di questo computer. Salva una chiave sotto per sostituirla.",
           "usingEnvOnHostHelp": "Orca legge DEEPSEEK_API_KEY dall’ambiente di {{host}}. Salva una chiave sotto per sostituirla.",
+          "usingEnvOnHostHelpNoName": "Orca legge DEEPSEEK_API_KEY dall’ambiente del server remoto. Salva una chiave sotto per sostituirla.",
           "notConfigured": "Nessuna chiave API DeepSeek collegata",
           "notConfiguredHelp": "Salva una chiave API DeepSeek qui sotto, oppure imposta DEEPSEEK_API_KEY nel tuo ambiente.",
           "notConfiguredOnHostHelp": "Salva una chiave API DeepSeek qui sotto, oppure imposta DEEPSEEK_API_KEY su {{host}}.",
+          "notConfiguredOnHostHelpNoName": "Salva una chiave API DeepSeek qui sotto, oppure imposta DEEPSEEK_API_KEY sul server remoto.",
           "refreshBalance": "Aggiorna saldo",
           "hostOnly": "Cambia la chiave API DeepSeek nell’app desktop sul computer su cui gira Orca.",
           "keyTitle": "Chiave API",
@@ -20775,7 +20743,8 @@
         "thenSendAgain": "Poi invia di nuovo il messaggio.",
         "runCommandWhenDone": "Esegui /{{command}} quando ha finito.",
         "commandAfterAnswer": "Rispondi alla domanda o alla richiesta di approvazione dell’agente, poi esegui /{{command}}.",
-        "attachmentsExpired": "Allegati scaduti: {{names}}."
+        "attachmentsExpired": "Allegati scaduti: {{names}}.",
+        "permissionCheckUnavailable": "{{agent}} non è riuscito a controllare i permessi degli strumenti. Alcune azioni non sono state eseguite. Puoi continuare in questa chat."
       },
       "writeNotice": {
         "notDoneReadHistory": "Impossibile caricare la cronologia di questa chat.",
@@ -20939,6 +20908,7 @@
         "permissionNextMessage": "{{mode}} vale dal tuo prossimo messaggio. Interrompi questa risposta per applicarlo subito.",
         "permissionOwnNextMessage": "Le impostazioni di {{agent}} valgono dal tuo prossimo messaggio. Interrompi questa risposta per applicarle subito.",
         "modelFallback": "Claude ha cambiato modello: {{from}} → {{to}}.",
+        "codexModelRerouted": "Codex ha cambiato modello: {{from}} → {{to}}.",
         "forkedFrom": "Fork da",
         "forkedFromUnknown": "Fork creato da un’altra chat",
         "antigravityOutdated": "La tua CLI di Antigravity è precedente alla 1.5.15. Un subagente in background può essere interrotto quando questa chat diventa inattiva e un comando in background completato potrebbe non comparire fino al tuo prossimo messaggio. Esegui \"agy update\", poi avvia una nuova chat.",
@@ -20993,6 +20963,9 @@
         "skillScopePersonal": "Personale",
         "skillScopeBuiltIn": "Integrata",
         "skillScopePlugin": "Plugin",
+        "mcpSkillConnecting": "Connessione… le sue skill compaiono quando è pronto.",
+        "mcpSkillNeedsSignIn": "Richiede l’accesso. Accedi da /mcp per usare le sue skill.",
+        "mcpSkillSignInNotShared": "La chat non può cercare skill su questo server: l’accesso è custodito da Claude Code.",
         "localAttachmentUnsupported": "Gli allegati locali non sono disponibili per le sessioni remote.",
         "attachFailed": "Impossibile allegare {{files}}.",
         "attachFailedBecause": "Impossibile allegare {{files}}. {{reason}}",
@@ -21206,6 +21179,7 @@
         "working": "Al lavoro…",
         "stopping": "Interruzione…",
         "waitingFor": "In attesa di {{agent}}…",
+        "sendingTo": "Invio a {{agent}}…",
         "queueAfterStop": "Metti in coda un messaggio da eseguire dopo l’interruzione",
         "sendAfterStop": "Invia un messaggio da eseguire dopo l’interruzione",
         "thinking": "Ragionamento",
@@ -22723,7 +22697,10 @@
         },
         "chatRename": {
           "empty": "Il nome della chat non può essere vuoto",
-          "failed": "Impossibile rinominare questa chat"
+          "failed": "Impossibile rinominare questa chat",
+          "hostUnreachable": "Orca non è riuscito a confermare che l’host di questa chat possa salvare i nomi. Riprova quando è connesso.",
+          "windowOnly": "Rinominata solo in questa finestra",
+          "windowOnlyUnavailable": "Il salvataggio dei nomi delle chat non è disponibile su questo host o le versioni di Orca sono incompatibili, quindi le altre finestre e gli altri dispositivi mantengono il vecchio nome."
         }
       }
     },
@@ -23381,6 +23358,10 @@
       },
       "advanced": {
         "localOnlyNotice": "Impostazioni di compatibilità di basso livello per la risoluzione dei problemi. Queste impostazioni sono salvate su questo computer, non su {{host}}."
+      },
+      "mobile": {
+        "localOnlyNotice": "Controlla terminali e agenti dal telefono. Queste impostazioni valgono per questo computer, non per {{host}}.",
+        "pairingLocalOnlyNotice": "Questo codice QR è per questo computer, non per {{host}}."
       },
       "repositoryHooks": {
         "availableEnvVars": "Variabili d’ambiente disponibili"
@@ -27014,6 +26995,13 @@
       "hostReconnecting": "Riconnessione…",
       "hostUpdateAction": "Aggiorna",
       "namePlaceholder": "Dai un nome al bot",
+      "linkProject": "Collega a un progetto",
+      "removeProject": "Rimuovi progetto",
+      "searchProjects": "Cerca progetti…",
+      "noProjectsMatch": "Nessun progetto corrispondente",
+      "projectStandalone": "Nessuno (autonomo)",
+      "addProject": "Aggiungi progetto…",
+      "manageProjects": "Gestisci progetti",
       "picture": "Immagine",
       "previousPicture": "Immagine precedente",
       "nextPicture": "Immagine successiva",
@@ -27414,7 +27402,6 @@
       },
       "allRepositoriesShort": "tutti i repository",
       "pill": {
-        "on": "<name/> è su GitHub",
         "saved": "GitHub ha salvato le modifiche",
         "addedRepositories_one": "Aggiunto {{count}} repository",
         "addedRepositories_other": "Aggiunti {{count}} repository",
@@ -28916,6 +28903,22 @@
     "panel": {
       "idle": "Inattivo",
       "more": "Altro",
+      "projectRepoCount": "{{count}} repo",
+      "linkedProjectSubtitle": "Contesto del progetto collegato",
+      "contextRepos": "Repository",
+      "contextNoRepos": "Progetto autonomo (ancora nessun repo)",
+      "contextEnvVars": "Variabili d’ambiente",
+      "contextEnvCount": "{{count}} ereditate",
+      "contextNone": "Nessuno",
+      "contextSecrets": "Segreti del progetto",
+      "contextSecretsGranted": "{{granted}} di {{total}} concessi",
+      "contextSkills": "Skill del progetto",
+      "contextSkillsLinked": "Collegate",
+      "contextInstructions": "Istruzioni",
+      "contextMcp": "Server MCP del progetto",
+      "contextEnabled": "Attivo",
+      "manageInBotSettings": "Gestisci nelle impostazioni del bot",
+      "openProjectSettings": "Apri impostazioni progetto",
       "needYou_one": "{{count}} richiede il tuo intervento",
       "needYou_other": "{{count}} richiedono il tuo intervento",
       "showNeedYou_one": "Mostra pannello · {{count}} richiede il tuo intervento",
