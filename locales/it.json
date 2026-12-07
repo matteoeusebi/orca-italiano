@@ -13518,7 +13518,7 @@
         },
         "MobilePairingSetupSection": {
           "title": "Associa un telefono",
-          "overview": "Genera un codice QR, poi scansionalo in Orca Mobile da Pair Desktop.",
+          "overview": "Genera un codice QR, poi scansionalo in Orca Mobile da Associa desktop.",
           "step1Title": "Connessione",
           "step2Title": "Indirizzo di questo computer",
           "step2LocalDescription": "Il telefono deve poter raggiungere questo indirizzo tramite Tailscale o Wi‑Fi.",
