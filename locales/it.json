@@ -25,7 +25,8 @@
     "opencode": {
       "updateRequired": "Con questa versione OpenCode non può avviarsi in sicurezza con un modello scelto. Aggiorna OpenCode a una versione supportata, oppure non scegliere il modello.",
       "invalidConfig": "OpenCode non è riuscito ad applicare questo modello alla configurazione di avvio. Controlla la configurazione di avvio di OpenCode e riprova, oppure non scegliere il modello.",
-      "unsupportedLaunch": "OpenCode non può applicare questo modello a questo avvio. Apri un nuovo terminale locale con argomenti di avvio supportati, oppure non scegliere il modello."
+      "unsupportedLaunch": "OpenCode non può applicare questo modello a questo avvio. Apri un nuovo terminale locale con argomenti di avvio supportati, oppure non scegliere il modello.",
+      "notFound": "Impossibile trovare OpenCode. Installa OpenCode oppure imposta in Impostazioni il comando OpenCode con il suo percorso completo, oppure ometti la scelta del modello."
     }
   },
   "csv": {
@@ -611,6 +612,7 @@
       "clearNotes": "Cancella note",
       "resetZoom": "Reimposta zoom",
       "resetViewport": "Reimposta dimensioni viewport",
+      "stopFitWidth": "Smetti di adattare alla larghezza",
       "findOnPage": "Trova nella pagina",
       "profile": "Profilo",
       "annotateModeWithShortcut": "Annota, cattura o disegna ({{value0}})",
@@ -742,8 +744,6 @@
       "title": "Importa dal tuo browser",
       "subtitle": "Scegli i dati da portare nel browser integrato",
       "fromLabel": "Da",
-      "closeBrowserHint": "Chiudi completamente {{browser}} prima di importare",
-      "sshDestinationHint": "I cookie vengono importati in {{host}}; password, cronologia ed estensioni vengono salvate su questo dispositivo.",
       "noBrowsers": "Nessun browser supportato trovato su questo dispositivo.",
       "detectingBrowsers": "Ricerca dei browser installati…",
       "chromiumOnly": "Solo browser Chromium",
@@ -766,8 +766,8 @@
       "actionShort": "Importa",
       "completeSubtitle": "Riepilogo per {{browser}}",
       "completeSubtitleGeneric": "Controlla qui sotto i risultati dell’importazione",
-      "remoteCookiesOnlyHint": "I cookie vengono importati in {{host}}. Password, cronologia ed estensioni valgono solo per i profili locali.",
       "localProfilesOnly": "Solo profili locali",
+      "cookiesHost": "Importa in {{host}}",
       "status": {
         "success": "Importato",
         "warning": "Importato con avvisi",
@@ -1259,7 +1259,6 @@
       "localSaveFailedAgent": "Impossibile salvare le impostazioni di {{agent}}. Riprova.",
       "permissionFromArgs": "{{agent}} impostato su {{mode}} nei terminali e nelle nuove chat.",
       "permissionFromArgsTerminals": "{{agent}} impostato su {{mode}} nei terminali.",
-      "permissionOwnShort": "Impostazioni proprie",
       "permissionWithoutAuto": "Agenti senza Approva per me",
       "permissionMixed": "Miste",
       "choiceChipRemove": "Rimuovi {{flag}}",
@@ -1561,7 +1560,18 @@
       "inlineBlameKeywordBlame": "blame",
       "inlineBlameKeywordGit": "git",
       "inlineBlameKeywordAuthor": "autore",
-      "inlineBlameKeywordAnnotation": "annotazione"
+      "inlineBlameKeywordAnnotation": "annotazione",
+      "defaultWorktreeHost": {
+        "title": "Host predefinito per i nuovi worktree",
+        "description": "Preselezionato in Esegui su quando crei un worktree, se il progetto è configurato lì.",
+        "automatic": "Automatico",
+        "automaticDetail": "Segui l’area di lavoro attiva",
+        "keywordHost": "host predefinito",
+        "keywordRemote": "host remoto",
+        "keywordRunOn": "esegui su",
+        "keywordSsh": "ssh",
+        "keywordServer": "server"
+      }
     },
     "openInApp": {
       "preset": {
@@ -1604,7 +1614,7 @@
       "fileChangedOnDisk": "{{file}} è cambiato sul disco.",
       "pictureCurrent": "Immagine attuale",
       "agent": "Agente",
-      "agentModelDescription": "Usato per le conversazioni e le automazioni del bot. Un nuovo modello vale per le nuove conversazioni; la chat principale mantiene quello attuale.",
+      "agentModelDescription": "Usato per le conversazioni e le automazioni dei bot. Le modifiche al modello e alle opzioni si applicano alle Home Chat esistenti al messaggio successivo.",
       "permissions": "Autorizzazioni",
       "permissionsDescription": "L’autorizzazione iniziale per le nuove sessioni. Per tutto il resto viene chiesto nella sessione.",
       "active": "Attivo",
@@ -1666,16 +1676,9 @@
       "title": "Bot",
       "description": "Il tuo collega IA con un nome, una memoria e delle automazioni.",
       "slackConnected": "Connesso",
-      "permissionDefaultShort": "Predefinito",
-      "permissionDefaultTooltip": "Da Impostazioni → Agenti",
-      "permissionDefaultTooltipOnHost": "Da Impostazioni → Agenti su {{host}}",
-      "permissionDefaultTooltipFallback": "Da Impostazioni → Agenti. {{agent}} non ha {{configured}}, quindi si avvia in {{mode}}.",
-      "permissionDefaultTooltipFallbackOnHost": "Da Impostazioni → Agenti su {{host}}. {{agent}} non ha {{configured}}, quindi si avvia in {{mode}}.",
       "permissionOwnDescription": "Usa le impostazioni di autorizzazione di {{agent}}",
       "permissionPinned": "{{name}} si avvia sempre in {{mode}}",
       "permissionReset": "Ripristina il predefinito",
-      "permissionHostOffline": "{{host}} offline",
-      "permissionUnknown": "Sconosciuto",
       "permissionHostUnreadable": "Predefinito: impossibile leggere {{host}} al momento · Da {{link}}",
       "permissionHostUnreadableOnHost": "Predefinito: impossibile leggere {{host}} al momento · Da {{link}} su {{host}}",
       "enable": "Attiva i bot",
@@ -3330,6 +3333,7 @@
         "ports": {
           "serverPortForward": {
             "updateServer": "Impossibile inoltrare la porta {{port}} da {{host}}. Aggiorna Orca su {{host}} e riprova.",
+            "unavailableInWeb": "Impossibile inoltrare la porta {{port}} da {{host}}. L’inoltro delle porte non è disponibile nel client web.",
             "failed": "Impossibile inoltrare la porta {{port}} da {{host}}. Controlla la connessione e riprova.",
             "forwarded": "Porta {{port}} inoltrata da {{host}}",
             "opened": "{{address}} aperto nel browser predefinito.",
@@ -18744,6 +18748,7 @@
             "appearanceMatchOrca": "Come Orca",
             "appearanceLight": "Chiaro",
             "appearanceDark": "Scuro",
+            "fitWidth": "Adatta alla larghezza",
             "zoomPercent": "Zoom {{value0}}%"
           },
           "GrabConfirmationSheet": {
@@ -20679,6 +20684,10 @@
         "codexManagedNotSignedIn": "Accesso a questo account Codex non eseguito. Accedi di nuovo nelle impostazioni Account Codex.",
         "antigravityNotSignedIn": "Accesso ad Antigravity non eseguito. Accedi da Impostazioni → Account → Antigravity. Poi invia di nuovo il messaggio.",
         "antigravitySystemNotSignedIn": "Accesso ad Antigravity non eseguito. Accedi eseguendo `agy` sul computer su cui è in esecuzione questa chat, poi invia di nuovo il messaggio.",
+        "antigravityAccountTypeUnsupported": "Antigravity non supporta il tipo di account selezionato. Aggiorna Antigravity o cambia il tipo di account in Impostazioni.",
+        "antigravityCloudProjectMissing": "Google Agent Platform richiede un progetto Google Cloud. Esegui `gcloud config set project <id>` oppure inseriscine uno in Impostazioni.",
+        "antigravityApiKeyUnreadable": "Su questo computer non è possibile leggere la chiave API Gemini salvata per Antigravity. Salvala di nuovo in Impostazioni → Account → Antigravity.",
+        "antigravityApiKeyMissing": "Nessuna chiave API Gemini salvata per Antigravity e GEMINI_API_KEY non è impostata. Aggiungi una chiave in Impostazioni → Account → Antigravity.",
         "cliMissing": "{{agent}} non è stato trovato sul computer su cui è in esecuzione questa chat. Installalo oppure controlla il suo Comando in Impostazioni → Agenti.",
         "cliMissingInWslDistro": "{{agent}} non è installato nella distribuzione WSL {{distro}}. Installalo in {{distro}} oppure controlla il suo Comando in Impostazioni → Agenti.",
         "signInFirst": "Esegui prima l’accesso.",
@@ -23460,8 +23469,23 @@
         "localOnlyNotice": "Impostazioni di compatibilità di basso livello per la risoluzione dei problemi. Queste impostazioni sono salvate su questo computer, non su {{host}}."
       },
       "mobile": {
-        "localOnlyNotice": "Controlla terminali e agenti dal telefono. Queste impostazioni valgono per questo computer, non per {{host}}.",
-        "pairingLocalOnlyNotice": "Questo codice QR è per questo computer, non per {{host}}."
+        "remoteHostDescription": "Controlla i terminali e gli agenti su {{host}} dal telefono.",
+        "remote": {
+          "title": "Associa un telefono a {{host}}",
+          "overview": "Il telefono si connette direttamente a {{host}}.",
+          "offline": "{{host}} è offline. Riconnetti {{host}} per associare un telefono.",
+          "updateRequired": "Aggiorna Orca su {{host}} per associare un telefono da qui.",
+          "terminalFallback": "Nel frattempo, esegui questo in un terminale su {{host}}:",
+          "pathGroup": "Come il telefono raggiunge {{host}}",
+          "relayDescription": "Il telefono può usare la rete cellulare o qualsiasi Wi‑Fi. Usa l’account Orca di {{host}}.",
+          "localDescription": "Il telefono deve essere sulla stessa rete o su Tailscale come {{host}}.",
+          "relaySignedOutTitle": "{{host}} deve accedere a Orca per usare Relay.",
+          "signInWaiting": "Approva l’accesso nel browser. Codice di conferma: {{code}}",
+          "signInHost": "Accedi a Orca da {{host}}",
+          "relayNotEntitled": "Orca Relay non è incluso nell’account Orca a cui {{host}} ha eseguito l’accesso.",
+          "useRelay": "Usa Relay",
+          "relayOnlyNote": "Solo Relay: {{host}} è in ascolto solo su se stesso, quindi il telefono si connette tramite Orca Relay."
+        }
       },
       "repositoryHooks": {
         "availableEnvVars": "Variabili d’ambiente disponibili"
@@ -23923,6 +23947,7 @@
       "fileDuplicateFailed": "Impossibile duplicare '{{name}}'.",
       "fileCreateFailed": "Impossibile creare '{{name}}'.",
       "undoCreateKeptContent": "'{{name}}' contiene contenuti aggiunti dopo la creazione, quindi Annulla l’ha mantenuto.",
+      "redoDeleteKeptChanges": "'{{name}}' è cambiato dopo che Annulla l’ha ripristinato, quindi Ripristina l’ha mantenuto.",
       "fileMoveFailed": "Impossibile spostare '{{name}}'.",
       "fileRenameFailed": "Impossibile rinominare '{{name}}'.",
       "worktreeCreateFailed": "Impossibile creare il worktree.",
@@ -24946,6 +24971,7 @@
       "full": "Radice del repository",
       "back": "Torna a {{path}}",
       "retry": "Riprova",
+      "startingDistro": "Avvio di {{distro}}…",
       "sparseStatus": "Sparse checkout",
       "scopeDetails": "Informazioni sull’ambito dello sparse checkout",
       "scopeExplanation": "Il selettore di cartelle cambia ciò che vedi, non i file in checkout. Radice del repository include la radice in checkout e i file delle cartelle superiori.",
@@ -25865,7 +25891,10 @@
   "wslMove": {
     "entry": {
       "hostRow": "Sposta progetti da questa distribuzione…",
-      "projectMenu": "Sposta sull’host {{distro}}…"
+      "projectMenu": "Sposta sull’host {{distro}}…",
+      "hostRowOffer_one": "{{count}} progetto apre i file di questa distribuzione da Windows.",
+      "hostRowOffer_other": "{{count}} progetti aprono i file di questa distribuzione da Windows.",
+      "hostRowOfferMove": "Sposta i progetti…"
     },
     "blockers": {
       "title": "Prima di poter spostare questi progetti",
@@ -25883,6 +25912,7 @@
       "windowsGitTooOld": "Aggiorna Git for Windows alla versione 2.31 o successiva (ha la {{version}}), poi scegli di nuovo Ripara.",
       "blockedTitle": "La riparazione non ha modificato nulla",
       "blockedMissing": "{{path}} (la sua cartella non c’è più)",
+      "blockedUnreadable": "{{path}} (Orca non riesce ad accedere alla sua cartella)",
       "blockedOutOfReach": "{{path}} (questo Git non riesce a raggiungerlo)",
       "blockedOtherRepo": "{{path}} (la sua cartella ora contiene il worktree di un altro repository)",
       "blockedWindowsGit": "Tutti i worktree devono essere riparabili, e questi non lo sono: {{list}}. Per quelli la cui cartella non c’è più, esegui git worktree remove --force seguito dal percorso, nel progetto con Git for Windows; per gli altri, controlla lì git worktree list. Poi scegli di nuovo Ripara.",
@@ -26059,7 +26089,7 @@
       "titleOne": "Sposta 1 progetto sull’host {{distro}}",
       "titleMany": "Sposta {{n}} progetti sull’host {{distro}}",
       "why": "Git e i terminali diventano più veloci e affidabili.",
-      "waits": "Se qualcosa è ancora in esecuzione in questi progetti, lo spostamento aspetta. Orca non lo interrompe per te.",
+      "waits": "I progetti con attività in corso non possono essere spostati finché non terminano. Orca non le interromperà per te.",
       "move": "Sposta…",
       "notNow": "Non ora",
       "dontAskAgain": "Non chiedere più",
@@ -26822,6 +26852,7 @@
       "agent": "Agente",
       "agentInChat": "L’agente di questa chat",
       "agentInChatHelp": "Un’esecuzione in una chat continua sull’agente di quella chat.",
+      "sessionInChat": "Continua la chat",
       "agentSameAsBot": "Uguale a {{name}}"
     },
     "botEvents": {
@@ -29468,7 +29499,6 @@
       "computerOnHostFoot": "I suoi connettori, strumenti e file si trovano su {{host}}. Le impostazioni di tutti i bot di {{host}} sono in Impostazioni › Bot.",
       "computerFoot": "I suoi connettori, strumenti e file si trovano su questo computer.",
       "pairedServer": "Server associato · esegue chat, strumenti e automazioni di questo bot",
-      "thisComputerDetail": "Questo computer",
       "orcaAccount": "Account Orca",
       "folder": "Cartella",
       "copyPath": "Copia percorso",
@@ -29681,7 +29711,32 @@
         "cancel": "Annulla",
         "done": "Completato",
         "more": "Altro",
-        "select": "Seleziona {{title}}"
+        "select": "Seleziona {{title}}",
+        "waitingOn": {
+          "ciChecks": "controlli CI",
+          "githubActionsBuild": "build di GitHub Actions",
+          "deploy": "deploy",
+          "prMerge": "merge della PR",
+          "prClose": "chiusura della PR",
+          "prReview": "revisione della PR",
+          "githubReply": "risposta su GitHub",
+          "prUpdate": "aggiornamento della PR",
+          "githubIssue": "issue su GitHub",
+          "securityAlert": "avviso di sicurezza",
+          "githubEvent": "evento GitHub",
+          "slackReply": "risposta su Slack",
+          "slackReaction": "reazione su Slack",
+          "linearIssue": "issue su Linear",
+          "email": "email",
+          "calendarEvent": "evento del calendario",
+          "webhook": "webhook",
+          "event": "evento",
+          "automation": "automazione"
+        },
+        "waitingOnReminder": "In attesa di un promemoria",
+        "waitingOnUntil": "In attesa di {{what}} · fino a {{when}}",
+        "waitingOnReminderAt": "In attesa di un promemoria · {{when}}",
+        "waitingOnEvent": "In attesa di {{what}}"
       },
       "selected": "{{count}} selezionati",
       "stale": {
@@ -29755,6 +29810,9 @@
         "sendOther": "Invia risposta",
         "answered": "Risposta data",
         "answeredCount": "Risposte date: {{count}} di {{total}}",
+        "answeredSkippedCount": "{{count}} con risposta, {{skipped}} saltate",
+        "skip": "Salta",
+        "skipQuestion": "Salta questa domanda",
         "change": "Cambia",
         "replaced": "L’agente ha fatto una nuova domanda. Leggila, poi rispondi.",
         "replacedByNewer": "Sostituita da una domanda più recente",
@@ -30577,6 +30635,9 @@
       "needAttention_other": "{{count}} richiedono attenzione",
       "busy": "Occupato",
       "busyOn": "Occupato: {{names}}"
+    },
+    "plugins": {
+      "unavailableOnPage": "Non disponibile in questa pagina"
     }
   },
   "files": {
