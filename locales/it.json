@@ -23,6 +23,7 @@
     "terminalPreparationFailed": "Impossibile aprire un terminale per {{value0}}. Controlla la connessione dell’area di lavoro e le impostazioni dell’agente, poi riprova.",
     "terminalPromptFailed": "Orca ha aperto un terminale per {{value0}}, ma non è riuscito a passargli il tuo prompt. Invia il prompt in quel terminale.",
     "opencode": {
+      "versionUnreadable": "Orca non è riuscito a leggere la versione di OpenCode. Esegui il comando OpenCode configurato con --version per controllarne l’output, oppure ometti la scelta del modello.",
       "updateRequired": "Con questa versione OpenCode non può avviarsi in sicurezza con un modello scelto. Aggiorna OpenCode a una versione supportata, oppure non scegliere il modello.",
       "invalidConfig": "OpenCode non è riuscito ad applicare questo modello alla configurazione di avvio. Controlla la configurazione di avvio di OpenCode e riprova, oppure non scegliere il modello.",
       "unsupportedLaunch": "OpenCode non può applicare questo modello a questo avvio. Apri un nuovo terminale locale con argomenti di avvio supportati, oppure non scegliere il modello.",
@@ -1902,7 +1903,8 @@
         "linkDiscord": "Collega Discord",
         "notInstalled": "Non installato"
       },
-      "noDiscordBots": "Ancora nessun bot su Discord"
+      "noDiscordBots": "Ancora nessun bot su Discord",
+      "noTelegramBots": "Ancora nessun bot su Telegram"
     },
     "windowMaterial": {
       "description": "Cosa si vede dietro i terminali traslucidi. Richiede il riavvio.",
@@ -2619,6 +2621,42 @@
       "upgradeBannerTitle": "Passa a progetto multi-repo",
       "upgradeBannerDescription": "Converti questo gruppo di cartelle in un unico progetto multi-repo con worktree coordinati e controllo del codice sorgente unificato. Hook e aree di lavoro personalizzati vengono mantenuti.",
       "upgradeButton": "Passa a progetto multi-repo"
+    },
+    "experimental": {
+      "bunAotRuntime": {
+        "title": "Runtime Bun AOT",
+        "description": "Scarica su richiesta un runtime nativo compilato in anticipo per gli helper in background (daemon, scanner, backend), per ridurre memoria e tempi di avvio.",
+        "copy": "Scarica su richiesta un runtime helper Bun AOT compilato (~88 MB) ed esegue gli helper in background di Orca in modo nativo, per ridurre l’uso di RAM e la latenza di avvio. Richiede un riavvio; disattivalo quando vuoi per tornare al runtime Electron standard.",
+        "active": "Attivo in questa sessione.",
+        "toggleLabel": "Attiva/disattiva il runtime Bun AOT",
+        "restartBanner": "Riavvia Orca per applicare il cambio di runtime.",
+        "restarting": "Riavvio…",
+        "restartNow": "Riavvia ora",
+        "dialog": {
+          "disableTitle": "Riavvia per ripristinare il runtime standard",
+          "readyTitle": "Runtime Bun AOT pronto",
+          "downloadTitle": "Download del runtime Bun AOT",
+          "disableDesc": "Al riavvio Orca tornerà al runtime helper Electron standard.",
+          "readyDesc": "Riavvia Orca per avviare gli helper in background con il runtime Bun AOT compilato.",
+          "downloadDesc": "Download del binario helper Bun AOT nativo per il tuo computer. Puoi annullare quando vuoi per restare sul runtime standard."
+        },
+        "verifying": "Verifica del checksum…",
+        "stalled": "Download bloccato: nessun dato ricevuto da {{seconds}} s.",
+        "failed": "Download non riuscito.",
+        "downloading": "Download…",
+        "stalledHint": "Il download non sta più avanzando. Puoi riprovare oppure annullare ora e continuare a usare il runtime standard.",
+        "later": "Riavvia più tardi",
+        "escapeHatch": "Annulla e usa il runtime standard",
+        "retry": "Riprova il download",
+        "kw": {
+          "bun": "bun",
+          "aot": "aot",
+          "runtime": "runtime",
+          "memory": "memoria",
+          "performance": "prestazioni",
+          "startup": "avvio"
+        }
+      }
     }
   },
   "menu": {
@@ -6104,6 +6142,8 @@
             "8dea9b5cdf": "Nessun agente attivo",
             "terminalListNeedsServerUpdate": "Aggiorna Orca su questo server per elencare gli agenti da terminale",
             "terminalListFailed": "Impossibile elencare gli agenti da terminale per quest’area di lavoro",
+            "terminalListWslStopped": "Questa distribuzione WSL è ferma. Apri un terminale per avviarla ed elencarne gli agenti.",
+            "agentListWslStopped": "Questa distribuzione WSL è ferma. I suoi agenti vengono elencati quando è in esecuzione.",
             "hostChecking": "Verifica di questo host…",
             "chatNotInstalled": "Non installato",
             "chatInstallRequired": "Installazione necessaria",
@@ -6710,7 +6750,8 @@
               }
             },
             "rateLimitResetsAvailable_one": "{{count}} reset disponibile",
-            "rateLimitResetsAvailable_other": "{{count}} reset disponibili"
+            "rateLimitResetsAvailable_other": "{{count}} reset disponibili",
+            "remoteOwnerManagedByDesktop": "Gli account di {{server}} sono gestiti dal suo desktop host."
           },
           "SshTargetStatusRow": {
             "sshHost": "Host SSH"
@@ -14119,6 +14160,7 @@
             "update": "Aggiorna",
             "rollback": "Torna alla versione precedente",
             "recover": "Recupera",
+            "updating": "Aggiornamento…",
             "cancelStop": "Annulla interruzione",
             "confirmStop": "Interrompi e rimuovi server",
             "keep": "Lascia in esecuzione",
@@ -14782,6 +14824,18 @@
           "staleUsage": "Ultimo utilizzo noto. L’ultimo aggiornamento non è riuscito: {{reason}}",
           "usageLabel": "Utilizzo",
           "noAllowance": "Copilot non ha indicato alcun credito IA per questo account."
+        },
+        "RemoteCliUsageAccountsSection": {
+          "signedInOnHost": "Accesso effettuato su {{server}}",
+          "grokSubtitle": "Mostra l’utilizzo di Grok CLI riportato da {{server}}.",
+          "cursorSubtitle": "Mostra l’utilizzo del piano Cursor riportato da {{server}}.",
+          "copilotSubtitle": "Mostra l’utilizzo dei crediti IA di GitHub Copilot riportato da {{server}}.",
+          "grokSignedOut": "Accesso a Grok CLI non effettuato su {{server}}",
+          "grokSignedOutHelp": "Esegui grok login su {{server}}, poi fai clic su Aggiorna utilizzo qui.",
+          "cursorSignedOut": "Nessun accesso a Cursor trovato su {{server}}",
+          "cursorSignedOutHelp": "Accedi con Cursor IDE oppure esegui cursor-agent login su {{server}}, poi fai clic su Aggiorna utilizzo qui.",
+          "copilotSignedOut": "Nessun accesso a GitHub Copilot CLI trovato su {{server}}",
+          "copilotSignedOutHelp": "Esegui copilot login su {{server}}, poi fai clic su Aggiorna utilizzo qui."
         }
       },
       "right": {
@@ -20674,6 +20728,7 @@
         "sendAgainToTryOnceMore": "Invia di nuovo il messaggio per fare un altro tentativo.",
         "couldNotStart": "Impossibile avviare {{agent}}.",
         "couldNotRestart": "Impossibile riavviare {{agent}}.",
+        "mcpServerFailed": "Il server MCP {{server}} non è riuscito a connettersi. Riconnettilo oppure rimuovilo.",
         "cliTooOld": "La CLI di {{agent}} su {{host}} è alla versione {{installedVersion}}. Le chat richiedono la {{minimumVersion}} o successiva.",
         "startTimedOut": "{{agent}} ha impiegato troppo tempo ad avviarsi (nessuna risposta a {{method}} dopo {{seconds}} s).",
         "startTimedOutKeepsHappening": "Se continua a succedere, il computer su cui è in esecuzione questa chat potrebbe essere sovraccarico.",
@@ -20934,6 +20989,8 @@
         "otherDevice": "un altro dispositivo"
       },
       "notices": {
+        "automaticSwitchMoved": "Passato a {{account}}",
+        "automaticSwitchOnwardMoved": "{{from}} non ha effettuato l’accesso. Passato a {{to}}",
         "contextCleared": "Contesto cancellato",
         "compaction": "Contesto compattato",
         "idleCompaction": "Contesto compattato durante l’inattività",
@@ -21271,7 +21328,8 @@
         "serverBusyRetryingInAttempts": "Server occupato · nuovo tentativo tra {{duration}} ({{attempt}}/{{maxAttempts}})",
         "serverBusyRetryingIn": "Server occupato · nuovo tentativo tra {{duration}}",
         "serverBusyRetryingAttempts": "Server occupato · nuovo tentativo ({{attempt}}/{{maxAttempts}})",
-        "serverBusyRetrying": "Server occupato · nuovo tentativo"
+        "serverBusyRetrying": "Server occupato · nuovo tentativo",
+        "switchingAccounts": "{{agent}} ha raggiunto il limite di utilizzo · cambio account…"
       },
       "backgroundTasks": {
         "monitoring": "Monitoraggio delle attività in background",
@@ -22748,7 +22806,36 @@
         "closeTooLarge": "Troppo grande per disegnarci note.",
         "goneNotAdded": "Le note su {{name}} non sono state aggiunte.",
         "closeAdds": "Aggiunte al tuo messaggio quando chiudi",
-        "closeAndAdd": "Chiudi e aggiungi le note al messaggio"
+        "closeAndAdd": "Chiudi e aggiungi le note al messaggio",
+        "captureFailed": "Impossibile catturare questo fotogramma. Fissa di nuovo per riprovare.",
+        "openInEditor": "Apri nell’editor",
+        "videoUnavailable": "Impossibile riprodurre questo video qui.",
+        "videoLoading": "Caricamento video…",
+        "pause": "Pausa",
+        "play": "Riproduci",
+        "seek": "Posizione",
+        "speed": "Velocità di riproduzione {{speed}}×",
+        "noLength": "Le note richiedono un video di durata nota.",
+        "videoControls": "Controlli video",
+        "videoNotLocal": "Le note sui fotogrammi video funzionano per i video nelle aree di lavoro su questo computer, non su host SSH o server associati.",
+        "zoomWhileAnnotating": "Le note si applicano all’intero fotogramma",
+        "seekValue": "{{time}} di {{duration}}",
+        "movedToFrame": "Fotogramma a {{time}}.",
+        "captureUnreadable": "Impossibile leggere il video in questo momento.",
+        "closeBusy": "Sto aggiungendo altre note. Chiudi di nuovo tra un attimo.",
+        "addingNotes": "Aggiunta delle note al messaggio…",
+        "seekValueNoted": "{{position}}, fotogramma con nota",
+        "smallFrame": "Allarga la finestra per un fotogramma più nitido.",
+        "captureFull": "Nessuno spazio per un altro fotogramma. Chiudi per aggiungere queste note, poi riapri il video per aggiungerne altre.",
+        "captureCovered": "Qualcosa copre il fotogramma. Spostalo, poi fissa di nuovo.",
+        "capturing": "Cattura del fotogramma…",
+        "notSeekable": "Le note richiedono un video in cui ci si possa spostare.",
+        "videoNeedsDesktop": "Le note sui fotogrammi video funzionano nell’app desktop.",
+        "videoAttached": "Le note sui fotogrammi non sono disponibili per i video allegati.",
+        "openInEditorAddsNotes": "Apri nell’editor e aggiungi le note al messaggio",
+        "copyNotes": "Copia note",
+        "notesCopied": "Note copiate. Scarta chiude senza aggiungerle al messaggio.",
+        "notesCopyFailed": "Impossibile copiare le note."
       },
       "media": {
         "remoteImageCopied": "URL copiato",
@@ -23198,7 +23285,17 @@
           "position": "posizione",
           "bold": "grassetto",
           "bright": "brillante",
-          "ansi": "ansi"
+          "ansi": "ansi",
+          "predictive": "predittivo",
+          "localEcho": "eco locale",
+          "echo": "eco",
+          "remote": "remoto",
+          "ssh": "ssh",
+          "latency": "latenza",
+          "lag": "lag",
+          "underline": "sottolineato",
+          "dim": "attenuato",
+          "style": "stile"
         },
         "claudeCodeThemeSync": {
           "description": "Claude Code su questo computer usa i colori del terminale e segue i cambi di tema in tempo reale, anche fuori da Orca. Disattivando l’opzione ripristini il tema precedente di Claude Code. Se scegli un tema in Claude Code, la sincronizzazione si interrompe.",
@@ -23713,7 +23810,9 @@
         "server": {
           "sectionDescription": "L’account Orca con cui gira {{host}}, per Slack, GitHub, Linear e i webhook dei suoi bot.",
           "unread": "Impossibile leggere l’account Orca di {{host}}. Aggiorna o riconnetti {{host}}.",
-          "signInThere": "Esegui `orca auth login` su {{host}} per farlo accedere."
+          "signInThere": "Esegui `orca auth login` su {{host}} per farlo accedere.",
+          "wslConnecting": "Connessione a {{host}}…",
+          "wslNotConnected": "Connetti {{host}} in Impostazioni → Server Orca remoti per vedere o accedere al suo account Orca."
         }
       },
       "hostScope": {
@@ -23729,6 +23828,44 @@
         "serverDescription": "Temi del terminale usati da {{host}} per i telefoni e i terminali headless.",
         "serverLoadFailed": "Impossibile caricare i temi del terminale da {{host}}.",
         "retry": "Riprova"
+      },
+      "wslHosts": {
+        "account": {
+          "signedOutHeading": "Disconnesso da Orca",
+          "expiredHeading": "Accesso scaduto",
+          "signedOutDetail": "Necessario per l’accesso diretto dal telefono.",
+          "updateFirst": "Aggiorna Orca per accedere e usare l’accesso diretto dal telefono.",
+          "cantSave": "Impossibile salvare l’accesso: {{reason}}",
+          "confirmCode": "Conferma <userCode>{{code}}</userCode> nel browser.",
+          "signIn": "Accedi",
+          "signInAgain": "Accedi di nuovo",
+          "mobileGroupHeader": "Accedi agli host WSL per l’accesso diretto dal telefono.",
+          "mobileSignedOutShort": "Disconnesso",
+          "mobileExpiredShort": "Accesso scaduto",
+          "mobileUpdateFirstShort": "Aggiorna prima Orca",
+          "mobileSingleSignedOut": "non ha effettuato l’accesso, necessario per l’accesso diretto dal telefono.",
+          "mobileSingleExpired": "accesso scaduto, necessario per l’accesso diretto dal telefono.",
+          "mobileSingleUpdateFirst": "richiede un aggiornamento di Orca per l’accesso diretto dal telefono.",
+          "mobileSingleCantSave": "impossibile salvare l’accesso: {{reason}}"
+        }
+      },
+      "TerminalPredictiveEcho": {
+        "allRemoteHosts": "Tutti gli host remoti",
+        "modeOffDescription": "Disattivato. Ogni tasto attende l’eco dell’host remoto.",
+        "modeAlwaysDescription": "Prevedi sempre la digitazione nei terminali remoti, una volta che il prompt conferma l’eco. Password e schermate con cursore nascosto restano nascoste.",
+        "modeAutoDescription": "Prevede la digitazione in automatico nei terminali remoti ad alta latenza e resta disattivata sui collegamenti veloci. Password e finestre modali restano nascoste.",
+        "title": "Eco locale predittivo remoto",
+        "searchDescription": "Mostra subito i caratteri digitati nei terminali SSH e runtime remoti ad alta latenza, prima che l’host li restituisca.",
+        "applyTo": "Applica a",
+        "reset": "Reimposta",
+        "modeAuto": "Auto",
+        "modeAlways": "Sempre",
+        "modeOff": "Disattivato",
+        "styleTitle": "Stile del testo previsto",
+        "styleDescription": "Come appaiono nei terminali remoti i caratteri digitati non ancora confermati, finché l’host non li conferma.",
+        "styleUnderline": "Sottolineato",
+        "styleDim": "Attenuato",
+        "styleNone": "Nessuno"
       }
     },
     "agentChildRow": {
@@ -24042,6 +24179,10 @@
         "hostUnreachable": "Impossibile leggere l’accesso a Jira da {{host}}. Al suo posto non viene mostrato nulla da questo computer."
       },
       "statusUnavailable": "Non disponibile"
+    },
+    "paneResize": {
+      "resizeSplit": "Ridimensiona divisione",
+      "resizeSidebar": "Ridimensiona barra laterale"
     }
   },
   "dashboardPopout": {
@@ -26110,6 +26251,16 @@
       "dismiss": "Ignora",
       "wsl1": "{{distro}} usa WSL 1, che non può eseguire un host Orca. Convertila con {{command}}, poi sposta i progetti sul suo host, oppure rimuovili da Orca.",
       "checkAgain": "Ricontrolla"
+    },
+    "offline": {
+      "title": "Offline: aperto da Windows in {{distro}}",
+      "why": "Orca non apre più i progetti WSL da Windows. Sposta questo progetto sull’host {{distro}} per continuare a usarlo, oppure rimuovilo da Orca. I tuoi file restano dove sono.",
+      "folderWhy": "Orca non apre più le cartelle WSL da Windows. Sposta queste aree di lavoro di cartelle sull’host {{distro}} per continuare a usarle, oppure rimuovile da Orca. I tuoi file restano dove sono.",
+      "wsl1": "{{distro}} usa WSL 1, che non può eseguire un host Orca. Convertila con {{command}}, poi sposta questo progetto sul suo host, oppure rimuovilo da Orca.",
+      "copyCommand": "Copia {{command}}",
+      "move": "Sposta sull’host {{distro}}…",
+      "remove": "Rimuovi da Orca…",
+      "refusal": "I progetti in {{distro}} aperti da Windows sono offline. Spostali sull’host {{distro}}, oppure rimuovili da Orca."
     }
   },
   "onboarding": {
@@ -26431,9 +26582,11 @@
     "saveFailed": "Impossibile salvare la tua scelta. Riprova.",
     "notNow": "Non ora",
     "global": {
-      "title": "Rendi Windows il runtime predefinito",
-      "why": "I nuovi progetti vengono eseguiti in WSL per impostazione predefinita. Orca sta per terminare il supporto all’esecuzione degli agenti in WSL per i progetti sulle unità di Windows, quindi i nuovi progetti dovrebbero essere eseguiti su Windows, dove gli agenti potrebbero richiederti di accedere di nuovo. I progetti che ora usano WSL lo mantengono, insieme agli accessi degli agenti, finché non scegli per ciascuno.",
+      "title": "Esegui su Windows i nuovi progetti su unità Windows",
+      "why": "I nuovi progetti che aggiungi su un’unità Windows (come C:\\) vengono eseguiti in WSL per impostazione predefinita. Orca sta terminando il supporto a questa modalità, quindi Usa Windows fa eseguire su Windows i nuovi progetti su unità Windows, dove gli agenti potrebbero chiederti di accedere di nuovo.",
+      "unaffected": "I progetti esistenti mantengono il runtime che usano ora. I progetti dentro WSL (\\\\wsl.localhost) non sono interessati.",
       "useWindows": "Usa Windows",
+      "dontAskAgain": "Non chiedere più",
       "movedWorkspace": "Gli agenti nell’area di lavoro di {{name}} in {{from}} si avvieranno con la configurazione di {{to}}; i suoi terminali continuano ad avviarsi in {{from}}.",
       "movedWorkspaceFix": "Se non è ciò che vuoi, imposta prima il progetto su Windows o sulla sua distribuzione in Impostazioni."
     },
@@ -26452,6 +26605,11 @@
       "wslFolder": "Una parte di {{name}} si trova dentro {{distro}}, quindi non può passare a Windows per intero. Clona in {{distro}} il suo repository sull’unità di Windows, oppure rimuovi prima la cartella WSL dal progetto.",
       "repairOneWay": "La riparazione non si può annullare: quelle aree di lavoro funzioneranno poi solo con Git for Windows."
     }
+  },
+  "wslHostWindowsDriveFolder": {
+    "choice": "Mantieni su {{drive}}, esegui gli agenti in {{distro}}",
+    "updateHost": "Aggiorna Orca in {{distro}} per eseguire lì gli agenti su una cartella di un’unità Windows.",
+    "warning": "Solo per agenti e terminali. Controllo del codice sorgente, worktree e branch restano nella voce Windows. Le modifiche fatte da Windows compaiono dopo l’aggiornamento. Ricerca e Apertura rapida possono essere lente o andare in timeout su cartelle grandi. Il git eseguito direttamente dagli agenti lì può segnalare false modifiche ai fine riga ed essere lento."
   },
   "wslDriveUnc": {
     "label": "Posizione",
@@ -26761,6 +26919,7 @@
       "agentInterrupted": "L’agente è stato interrotto prima di completare questa esecuzione.",
       "watchTimedOut": "Orca ha smesso di monitorare questa esecuzione dopo 6 h senza un segnale di completamento.",
       "wslDistroStopped": "La distribuzione WSL {{distro}} è arrestata, quindi questa esecuzione pianificata non l’ha avviata. Avvia la distribuzione o usa Esegui ora; le esecuzioni successive procedono mentre è attiva.",
+      "wslBridgeOffline": "I progetti in {{distro}} aperti da Windows sono offline. Spostali sull’host {{distro}}, oppure rimuovili da Orca.",
       "projectSetupState": {
         "notSetUp": "Il progetto non è configurato sull’host di automazione selezionato.",
         "settingUp": "Il progetto è ancora in fase di configurazione sull’host di automazione selezionato.",
@@ -26813,6 +26972,7 @@
       "listSkipped": "Setup saltato",
       "listSkippedTitle": "L’ultima esecuzione ha saltato il setup perché i comandi di setup in orca.yaml del suo branch sono cambiati. Esaminali dal menu delle azioni."
     },
+    "once": "Una volta",
     "botTarget": {
       "chat": "Chat di {{name}}",
       "runsIn": "Esecuzione in",
@@ -27544,7 +27704,8 @@
       "add": "Aggiungi",
       "needYou_one": "{{count}} richiede il tuo intervento",
       "needYou_other": "{{count}} richiedono il tuo intervento",
-      "addAnotherServer": "Aggiungi un altro server"
+      "addAnotherServer": "Aggiungi un altro server",
+      "telegram": "Chatta con il bot da gruppi Telegram, argomenti dei forum e messaggi diretti."
     },
     "files": {
       "tab": "File"
@@ -29118,7 +29279,8 @@
         "zapier": "Esegui azioni nelle app che hai configurato in Zapier",
         "granola": "Cerca note e trascrizioni delle riunioni",
         "intercom": "Cerca conversazioni, contatti e articoli",
-        "discord": "Canali, thread e messaggi diretti"
+        "discord": "Canali, thread e messaggi diretti",
+        "telegram": "Gruppi, argomenti e messaggi diretti"
       },
       "mcp": {
         "adding": "Aggiunta di {{app}}…",
@@ -29295,7 +29457,6 @@
       "updateServer": "Aggiorna Orca sul server per accedere alle app",
       "updateHostShort": "Aggiorna Orca su {{host}}",
       "updateServerShort": "Aggiorna Orca sul server",
-      "keyMissing": "Chiave salvata mancante",
       "enterKey": "Inserisci chiave"
     },
     "handToBot": {
@@ -29384,7 +29545,11 @@
         "updateFirst": "Aggiorna Orca su {{host}}, poi fallo accedere da qui.",
         "unconfigured": "Orca su {{host}} è stato compilato senza l’accesso a Orca Cloud. Installa lì la build di rilascio di Orca per farlo accedere.",
         "unread": "Impossibile leggere l’accesso Orca di {{host}}.",
-        "readAgain": "Riprova"
+        "readAgain": "Riprova",
+        "waitingFirstSystemBrowser": "Accedi nel browser con l’account Orca che {{host}} deve usare. Controlla che la pagina mostri {{code}}.",
+        "waitingSystemBrowser": "Approva nel browser. Controlla che la pagina mostri {{code}}.",
+        "otherSite": "Il server ha inviato un link di accesso per un altro sito, quindi non è stato aperto.",
+        "openBrowserFailed": "Impossibile aprire il browser. Riprova."
       },
       "notice": {
         "notReachingHost": "Slack, Linear e GitHub non raggiungono i bot su {{host}}.",
@@ -30066,7 +30231,7 @@
     "sharingPage": {
       "teammates": "Colleghi",
       "add": "Aggiungi",
-      "copyLink": "Copia link",
+      "copyLink": "Condividi una copia",
       "createCopyLink": "Crea link per la copia",
       "anyoneCanCopy": "Chiunque abbia il link può farne una copia",
       "linkActions": "Azioni del link",
@@ -30136,6 +30301,46 @@
         "serverDefaultLabel": "Il tuo predefinito in {{server}}",
         "linkFromApp": "Collega Discord da Orca su un computer associato a {{host}}.",
         "unlinked": "Aggiungi Discord da Connettori o da Impostazioni › Account › Account collegati per collegare il tuo account."
+      }
+    },
+    "telegram": {
+      "card": {
+        "thisComputer": "questo computer",
+        "checkPrivacyFailed": "Impossibile verificare la modalità privacy di Telegram.",
+        "retryFailed": "Impossibile riavviare il polling di Telegram.",
+        "diagnosticsFailed": "Impossibile esportare la diagnostica.",
+        "diagnosticsCopied": "Diagnostica copiata negli appunti",
+        "removeTitle": "Rimuovere {{handle}}?",
+        "removeNote": "La rimozione ferma i nuovi lavori da Telegram e cancella il suo token da {{host}}. Non elimina {{handle}} su Telegram.",
+        "removeConfirm": "Rimuovi",
+        "removeFailed": "Impossibile rimuovere il bot Telegram.",
+        "howToAsk": "Scrivi un messaggio diretto a <code>{{handle}}</code>, oppure menzionalo in un gruppo o in un argomento di forum. Rispondi ai suoi messaggi per continuare.",
+        "check": "Verifica",
+        "privacyStrip": "La privacy dei gruppi è attiva. Per i gruppi, disattivala in <code>@BotFather</code> (<code>/setprivacy</code>) oppure rendi {{name}} amministratore del gruppo.",
+        "retry": "Riprova",
+        "conflictDetail": "Un’altra app o un altro computer sta eseguendo il polling di {{handle}}. Ferma l’altra connessione, poi riprova.",
+        "reconnect": "Riconnetti",
+        "tokenRejectedDetail": "Telegram ha rifiutato il token di {{handle}}. Riconnetti per continuare.",
+        "exportDiagnostics": "Esporta diagnostica",
+        "removeAction": "Rimuovi {{handle}}…",
+        "listensLocal": "Resta in ascolto finché {{host}} è attivo.",
+        "listensServer": "Resta in ascolto finché {{host}} è in esecuzione.",
+        "installedBy": "installato da {{owner}}",
+        "disconnected": "Disconnesso",
+        "conflict": "Conflitto di polling",
+        "tokenRejected": "Token rifiutato",
+        "privacyOn": "La privacy dei gruppi è attiva",
+        "finishSetup": "Completa la configurazione",
+        "waitingForPairCode": "In attesa del codice di associazione"
+      },
+      "whoCanAsk": {
+        "loadFailed": "Impossibile caricare le persone da Telegram. Riprova.",
+        "search": "Cerca persone su Telegram",
+        "heading": "Persone su Telegram",
+        "noMatch": "Nessuna persona corrisponde a “{{query}}”",
+        "noMatchDetail": "Le persone che {{name}} ha visto su Telegram compaiono qui. Chiedi loro di scrivere prima un messaggio in un gruppo condiviso o in privato.",
+        "outsiders": "Chiunque altro riceve una risposta cortese che gli chiede di rivolgersi a te.",
+        "notYet": "Riconnetti Telegram per aggiungere persone."
       }
     }
   },
