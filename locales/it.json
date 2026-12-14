@@ -31543,7 +31543,7 @@
     "cliMan": "Aggiornamento di {{product}}",
     "details": "Dettagli",
     "dl": "Download {{p}}%",
-    "orcaFail": "Orca: errore",
+    "orcaFail": "Aggiornamento non riuscito",
     "prep": "Preparazione…",
     "prog": "Aggiornamento {{c}}/{{n}}…",
     "ready": "Orca è pronto",
