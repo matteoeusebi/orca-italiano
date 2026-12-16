@@ -4114,7 +4114,6 @@
       "projectHostSetupOptions": {
         "locationNotSet": "Posizione del progetto non impostata",
         "hostLocalGitProject": "Nessun remote Git corrispondente per questo progetto",
-        "hostLocalFolderProject": "I progetti cartella non possono collegarsi ad altri host",
         "pendingNotSetUp": "Progetto registrato su questo host ma non configurato",
         "pendingSettingUp": "Setup del progetto in corso",
         "pendingError": "Il setup del progetto richiede attenzione",
@@ -4428,7 +4427,7 @@
         "linearTitle": "Linear",
         "linearDescription": "Come funziona Linear in Orca: checklist di configurazione, skill per l’agente ed esempi di prompt.",
         "pluginsTitle": "Plugin",
-        "pluginsDescription": "Installa e gestisci i plugin di Orca (Alpha).",
+        "pluginsDescription": "Installa e gestisci i plugin di Orca.",
         "tasksDescription": "Connetti i provider, installa la skill di Linear e scegli cosa compare in Attività.",
         "artifactsTitle": "Artefatti",
         "artifactsDescription": "Condividi file HTML e Markdown con il tuo team e gestisci i loro link pubblici.",
@@ -5471,6 +5470,9 @@
         "closeAsCompleted": "Chiudi come completata",
         "closeAsNotPlanned": "Chiudi come non pianificata",
         "closeAsDuplicate": "Chiudi come duplicata",
+        "issueStateCompleted": "Completata",
+        "issueStateNotPlanned": "Non pianificata",
+        "issueStateDuplicate": "Duplicata",
         "duplicateIssueMissing": "Inserisci il numero di una issue di questo repository.",
         "duplicateIssueNotInteger": "Usa un numero di issue intero.",
         "duplicateIssueNotPositive": "Usa un numero di issue positivo.",
@@ -5507,6 +5509,8 @@
         "linearModeHasWorktree": "Con area di lavoro",
         "linearModeHasWorktreeTooltip": "Ticket Linear collegati a un’area di lavoro Orca",
         "linearEmptyHasWorktree": "Nessun ticket Linear è ancora collegato a un’area di lavoro Orca. Inizia a lavorare da una issue Linear per vederla qui.",
+        "linearDueDate": "Scadenza {{date}}",
+        "linearOverdue": "In ritardo · {{date}}",
         "linearOpenAttachedWorkspace": "Apri l’area di lavoro collegata a {{value0}}",
         "linearWorktreesColumn": "Aree di lavoro",
         "jiraBoardEmptyColumn": "Nessuna issue",
@@ -5924,7 +5928,6 @@
                 "c377a4f06a": "Search",
                 "c392c749a6": "API REST",
                 "bb227706a6": "REST",
-                "budget_scope_prefix": "Ambito della quota",
                 "remainingOfLimitResetsIn": "{{remaining}} di {{limit}} rimanenti · si azzera tra {{reset}}"
               }
             }
@@ -6752,7 +6755,9 @@
                   "097a982ee0": "Caricamento file...",
                   "90eb94dc48": "Inserisci un URL http:// o https://.",
                   "queryTooLarge": "Il testo di ricerca è troppo lungo.",
-                  "absolutePathRemoteBlocked": "I percorsi assoluti richiedono un’area di lavoro locale."
+                  "absolutePathRemoteBlocked": "I percorsi assoluti richiedono un’area di lavoro locale.",
+                  "checkingDomain": "Verifica del dominio...",
+                  "domainLookupFailed": "Impossibile verificare il dominio. Inserisci un URL http:// o https://."
                 }
               },
               "menu": {
@@ -13689,8 +13694,6 @@
               "cards": {
                 "c90f2ef419": "Ricontrolla",
                 "dd3529015d": "Disconnetti {{value0}}",
-                "8b2408a8e5": "Jira è connesso per questo runtime. Ricontrolla se l’elenco dei siti connessi sembra non aggiornato.",
-                "8c20e76308": "Ogni sito Jira connesso ha un token salvato dal runtime attivo.",
                 "c24e56c532": "Prova",
                 "3e7c10d286": "Verifica...",
                 "a2c0015fb8": "Verificato",
@@ -13698,16 +13701,11 @@
                 "60996beda6": "Aggiungi sito Jira",
                 "7ca5ffffdb": "Sfoglia e crea issue di Jira Cloud e inizia a lavorarci.",
                 "a1093a06c7": "Verifica dell’accesso a Jira prima di mostrare le azioni di configurazione.",
-                "cef18762a2": "Aggiungi l’accesso con una chiave API personale dalle impostazioni di Linear. Le chiavi con accesso completo vedono tutti i team raggiungibili dal proprietario della chiave.",
-                "6224fe9d34": "Ogni area di lavoro Linear connessa ha una chiave salvata dal runtime attivo. Le chiavi con accesso completo coprono tutti i team accessibili al proprietario; le chiavi limitate si possono sostituire in qualsiasi momento.",
                 "1a12e33fe5": "Aggiungi accesso a Linear",
                 "622c224082": "Aggiungi accesso all’area di lavoro",
                 "eae4a9f16b": "Aggiungi l’accesso a Linear per sfogliare e collegare le issue.",
                 "fe9231215b": "Verifica dell’accesso a Linear prima di mostrare le azioni di configurazione.",
                 "disconnect_all": "Disconnetti",
-                "account_scope_prefix": "Ambito dell’account",
-                "2d60ec7921": "Connetti un sito Jira Cloud con un token API, o un Jira self-hosted con un token di accesso personale oppure nome utente e password. Le credenziali vengono inviate al runtime remoto selezionato e salvate lì con la cifratura supportata dal runtime.",
-                "977e360b71": "Connetti un sito Jira Cloud con un token API, o un Jira self-hosted con un token di accesso personale oppure nome utente e password. Le credenziali vengono salvate in locale e cifrate quando l’archiviazione del runtime locale lo supporta.",
                 "statusConnected": "Connesso",
                 "statusNotConnected": "Non connesso",
                 "linearTokenName": "Il tuo token API di Linear",
@@ -13774,12 +13772,8 @@
         },
         "providerAccountScope": {
           "remoteServer": "Server remoto: {{value0}}",
-          "remoteServerRateLimit": "Il budget API di {{value0}} viene letto dalla CLI su questo server remoto. Scegli un altro host nel menu Host in cima alle Impostazioni per vederne il budget.",
-          "localRateLimit": "Il budget API di {{value0}} viene letto dalla CLI su questo client desktop. Scegli un server nel menu Host in cima alle Impostazioni per vederne il budget.",
           "remoteServerCredentialsDefaultHost": "Le credenziali e le verifiche dell’account di questo provider appartengono a questo server remoto. Per usare un altro host, cambia l’host predefinito in Impostazioni > Server Orca remoti.",
-          "localCredentialsDefaultHost": "Le credenziali e le verifiche dell’account di questo provider appartengono a questo client desktop. Per usare un server, cambia l’host predefinito in Impostazioni > Server Orca remoti.",
-          "remoteServerIntegration": "Questo account è salvato su questo server remoto e le modifiche si fanno lì. Scegli un altro host nel menu Host in cima alle Impostazioni.",
-          "localIntegration": "Questo account è salvato su questo client desktop. Scegli un server nel menu Host in cima alle Impostazioni per vederne l’account."
+          "localCredentialsDefaultHost": "Le credenziali e le verifiche dell’account di questo provider appartengono a questo client desktop. Per usare un server, cambia l’host predefinito in Impostazioni > Server Orca remoti."
         },
         "settingOwnership": {
           "clientDefault": "Predefinito del client",
@@ -14056,10 +14050,8 @@
                   "installed": "Installata",
                   "notInstalled": "Non installata",
                   "recheck": "Ricontrolla",
-                  "description": "Consenti agli agenti di leggere e modificare le attività di Linear. La configurazione guidata completa (connessione + skill + visibilità) è in Impostazioni → Origini delle attività.",
                   "copyFailed": "Impossibile copiare il comando.",
                   "copyCommand": "Copia comando",
-                  "installedDescription": "Skill dell’agente installata. Per aggiornarla, esegui:",
                   "copiedCommand": "Comando copiato."
                 }
               },
@@ -14298,7 +14290,7 @@
         "plugins": {
           "search": {
             "title": "Plugin",
-            "description": "Installa e gestisci i plugin di Orca (Alpha).",
+            "description": "Installa e gestisci i plugin di Orca.",
             "install": "installa plugin",
             "permissions": "permessi dei plugin",
             "logs": "log dei plugin",
@@ -15285,7 +15277,9 @@
           "resultCount": "{{value0}} plugin corrispondono",
           "resultCountOne": "1 plugin corrisponde",
           "allInstalledTitle": "Tutti i plugin del catalogo sono installati",
-          "showInstalled": "Mostra plugin installati"
+          "showInstalled": "Mostra plugin installati",
+          "results": "Risultati",
+          "allPlugins": "Tutti i plugin"
         },
         "PluginDetailPage": {
           "back": "Plugin",
@@ -16426,7 +16420,14 @@
             "aiVaultSessionHistory": "Agenti",
             "folderWorkspaces": "Worktree collegati",
             "parentPrChecks": "Controlli PR",
-            "creatingWorkspace": "Disponibile quando l’area di lavoro è pronta"
+            "creatingWorkspace": "Disponibile quando l’area di lavoro è pronta",
+            "explorer": "Esplora risorse",
+            "sourceControl": "Controllo del codice sorgente",
+            "checks": "Controlli",
+            "ports": "Porte",
+            "vault": "Vault IA",
+            "workspaces": "Aree di lavoro",
+            "prChecks": "Controlli PR"
           },
           "right": {
             "panel": {
@@ -17682,7 +17683,6 @@
                 "14e144f7a7": "Budget API di GitLab",
                 "0a891e8935": "API REST",
                 "953f7c6062": "Questo host GitLab non ha restituito le intestazioni dei limiti di richieste.",
-                "budget_scope_prefix": "Ambito del budget",
                 "resetUnknown": "sconosciuto",
                 "remainingOfLimit": "{{remaining}} rimanenti su {{limit}}, si azzera tra {{reset}}"
               }
@@ -19125,7 +19125,10 @@
           },
           "diffCommentZoneCard": {
             "noteAlreadySent": "Nota già inviata"
-          }
+          },
+          "displacedFailedSubmit": "Impossibile salvare il commento alla riga {{line}}",
+          "restoreDraft": "Ripristina",
+          "discardDraft": "Scarta"
         }
       },
       "dictation": {
@@ -20707,10 +20710,6 @@
           "updates": "Aggiornamenti",
           "clearSearch": "Cancella ricerca",
           "notInstalled": "Non installati"
-        },
-        "PluginListGroup": {
-          "showAll": "Mostra altri {{value0}}",
-          "showAllTotal": "Mostra tutti i {{value0}} plugin"
         }
       },
       "terminalPane": {
@@ -20748,6 +20747,7 @@
       "BrowserPane": {
         "streamConnectionLost": "Connessione al server remoto persa.",
         "streamConnectionUnreachable": "Impossibile raggiungere il server remoto.",
+        "streamBrowserConnectionLost": "Connessione al browser remoto persa.",
         "streamBrowserUnavailable": "Il browser remoto non è disponibile. Controllane la configurazione sul server.",
         "streamRestartFailed": "Impossibile riavviare lo stream del browser remoto.",
         "streamCapabilityUnsupported": "Il runtime selezionato non supporta lo streaming del browser remoto."
@@ -21128,13 +21128,24 @@
         "PluginCatalogHighlights": {
           "justNow": "adesso",
           "added": "Aggiunto {{value0}}",
-          "featured": "In evidenza",
-          "featuredDetail": "i più installati, uno per categoria",
-          "newlyAdded": "Aggiunti di recente",
-          "newlyAddedDetail": "in tutti i tuoi cataloghi"
+          "seeAll": "Mostra tutto",
+          "popular": "Popolari",
+          "topThemes": "Temi principali",
+          "seeAllLabel": "Mostra tutto: {{value0}}",
+          "popularDetail": "gli strumenti più installati",
+          "topThemesDetail": "temi e icone",
+          "newThisWeek": "Novità della settimana"
         },
         "PluginsPage": {
           "close": "Chiudi plugin"
+        },
+        "PluginBrowseAll": {
+          "sortLabel": "Ordina plugin",
+          "sortPopular": "Più installati",
+          "sortNewest": "Più recenti",
+          "sortName": "Nome",
+          "showMore": "Mostra altri · {{value0}} rimanenti",
+          "showEverything": "Tutti i plugin"
         }
       },
       "task-page": {
@@ -21979,6 +21990,11 @@
         "retryUpload": "Riprova il caricamento",
         "uploadFailed": "Caricamento non riuscito",
         "uploadStalled": "Caricamento bloccato — controlla la connessione e riprova",
+        "uploadTooLarge": "{{name}} è troppo grande (max {{limit}})",
+        "uploadMissing": "Impossibile trovare {{name}}",
+        "uploadUnreadable": "Impossibile leggere {{name}}",
+        "uploadOldHost": "{{host}} non può ricevere file. Aggiorna Orca su quell’host.",
+        "uploadMoreNotAttached": "Altri {{count}} file non sono stati allegati",
         "uploadingLabel": "Caricamento",
         "waitingForUpload": "In attesa della fine del caricamento…",
         "pasteSaving": "Salvataggio del testo incollato…",
@@ -22625,8 +22641,6 @@
         "openRun": "Apri esecuzione",
         "notRead": "{{name}} non l’ha ancora letto. Verrà inviato con il tuo prossimo messaggio.",
         "read": "{{name}} l’ha letto con il tuo prossimo messaggio.",
-        "sentWithOne": "Inviato con 1 risultato di automazione",
-        "sentWithMany": "Inviato con {{count}} risultati di automazione",
         "cleared": "Arrivato prima che la chat venisse svuotata. Non verrà inviato a {{name}}."
       },
       "slashCommandDescriptions": {
@@ -22925,9 +22939,7 @@
         "copyFailed": "Impossibile copiare",
         "copyIdentity": "Copia {{value0}}",
         "detachedCommit": "Commit {{head}} (non un branch)",
-        "mainCheckout": "Checkout principale",
-        "turnWorking": "Attendi che finisca il turno di questa chat.",
-        "worktree": "Worktree"
+        "turnWorking": "Attendi che finisca il turno di questa chat."
       },
       "creationChatNotOpened": "Il worktree è pronto, ma è stato impossibile aprire la chat. Riprova per aprirla con il tuo messaggio.",
       "fork": {
@@ -23011,12 +23023,12 @@
         "recover": "Controlla creazione"
       },
       "usage": {
-        "description": "Mostra l’utilizzo dell’account Codex di questa chat",
-        "loading": "Caricamento utilizzo di Codex…",
-        "failed": "Impossibile caricare l’utilizzo di Codex. Riprova.",
+        "description": "Mostra account e utilizzo per questa chat",
+        "loading": "Caricamento dell’utilizzo di {{provider}}…",
+        "failed": "Impossibile caricare l’utilizzo di {{provider}}.",
         "codexVersion": "Questa versione di Codex non segnala l’utilizzo. Aggiorna Codex.",
         "apiKeyAuth": "L’utilizzo di Codex non è disponibile con una chiave API. Accedi a Codex con un account ChatGPT per vedere l’utilizzo.",
-        "title": "Utilizzo di Codex",
+        "title": "Utilizzo di {{provider}}",
         "account": "Account usato da questa chat",
         "retry": "Riprova",
         "resetFailed": "Impossibile reimpostare i limiti di Codex. Riprova.",
@@ -23027,7 +23039,14 @@
           "nothingToReset": "Al momento non c’è nulla da reimpostare.",
           "noCredit": "Su questo account non restano crediti di reset di Codex.",
           "alreadyRedeemed": "Quel credito di reset è già stato usato."
-        }
+        },
+        "claudeAccount": "Account Claude",
+        "googleAccount": "Account Google salvato",
+        "customAuth": "Chiave API o endpoint personalizzato",
+        "geminiKey": "Chiave API Gemini",
+        "signedOut": "Accesso non eseguito",
+        "unknown": "Account non disponibile",
+        "noQuota": "La quota non è disponibile per questo account."
       },
       "mcpApp": {
         "loading": "Caricamento dell’app {{server}}",
@@ -23540,7 +23559,7 @@
       },
       "needsYou": {
         "tag": "Ti aspetta",
-        "open": "Apri"
+        "answered": "Risposto"
       },
       "botFold": {
         "count": "{{count}} aggiornamenti",
@@ -24734,6 +24753,21 @@
         "agent": {
           "folderBody": "Si apre quando questa area di lavoro viene creata."
         }
+      },
+      "appRail": {
+        "activity": {
+          "title": "Sappi quando gli agenti ti aspettano",
+          "body": "Domande, esecuzioni completate e richieste dei bot arrivano in un’unica casella. Un punto blu indica che qualcosa è in attesa."
+        },
+        "pages": {
+          "title": "Ogni pagina a portata di clic",
+          "body": "Attività, Automazioni, Skill e altro ora stanno nella barra delle app. Usa ••• per scegliere cosa mostrare."
+        },
+        "hide": {
+          "title": "Serve spazio? Mettila da parte",
+          "body": "Usa la linguetta sul bordo della barra per attivare o disattivare la scomparsa automatica. Dopo il tour, punta al bordo sinistro della finestra per mostrare la barra nascosta.",
+          "action": "Fine"
+        }
       }
     },
     "tabGroup": {
@@ -24854,13 +24888,11 @@
     "integrations": {
       "linear": {
         "disconnectFailed": "Impossibile disconnettere Linear.",
-        "updateHostToChange": "Aggiorna Orca su {{host}} per cambiarne l’accesso a Linear da qui.",
-        "hostUnreachable": "Impossibile leggere l’accesso a Linear da {{host}}. Al suo posto non viene mostrato nulla da questo computer."
+        "updateHostToChange": "Aggiorna Orca su {{host}} per cambiarne l’accesso a Linear da qui."
       },
       "jira": {
         "disconnectFailed": "Impossibile disconnettere Jira.",
-        "updateHostToChange": "Aggiorna Orca su {{host}} per cambiarne l’accesso a Jira da qui.",
-        "hostUnreachable": "Impossibile leggere l’accesso a Jira da {{host}}. Al suo posto non viene mostrato nulla da questo computer."
+        "updateHostToChange": "Aggiorna Orca su {{host}} per cambiarne l’accesso a Jira da qui."
       },
       "bitbucket": {
         "updateHostToChange": "Aggiorna Orca su {{host}} per cambiare da qui le credenziali Bitbucket.",
@@ -26036,7 +26068,6 @@
       "switched": "Passato a {{account}}",
       "switchedDescription": "Le nuove chat lo usano da subito. Le chat con un turno in corso cambiano al prossimo messaggio.",
       "switchFailedToast": "Aggiornamento dell’account Antigravity non riuscito.",
-      "authMethod": "Accedi con",
       "personal": "Account Google",
       "enterprise": "Gemini Enterprise",
       "gcpProject": "Progetto Google Cloud",
@@ -26091,8 +26122,6 @@
       "description": "Le chat e agy nel terminale condividono gli account Google di agy. Le chat possono invece accedere con una chiave API di Gemini o con gcloud.",
       "descriptionWindows": "Le chat e agy nel terminale condividono gli account Google di agy. Il cambio vale per le credenziali predefinite di agy sull’host. Le chat possono invece accedere con una chiave API di Gemini o con gcloud.",
       "signInGoogle": "Accedi con Google",
-      "addAccount": "Aggiungi account",
-      "addAccountInApp": "Accedi a un altro account Google. Restano salvati entrambi qui, per passare dall’uno all’altro.",
       "chatCancelSignIn": "Annulla accesso",
       "chatCopied": "Copiato",
       "chatCopySignInLink": "Copia il link di accesso",
@@ -26145,7 +26174,6 @@
       "terminalAccountFallbackDescription": "Impossibile usare {{selected}}: {{reason}}",
       "errors": {
         "accountsLoadFailed": "Impossibile caricare gli account Antigravity.",
-        "incompleteAuthConfig": "Le impostazioni dell’account Antigravity sono incomplete. Scegli un tipo di account e inserisci un progetto e una località Google Cloud per Gemini Enterprise.",
         "missingGcpFields": "Inserisci un progetto e una località Google Cloud."
       },
       "addWsl": "Accedi con agy nel terminale WSL per aggiungere un account.",
@@ -26153,7 +26181,14 @@
       "addAdc": "Questo host usa gcloud. Rimuovi AGY_ADC_AUTH per aggiungere un account Google.",
       "addInstall": "Installa la CLI agy su questo host per aggiungere un account.",
       "addExpired": "Prima accedi di nuovo all’account scaduto.",
-      "addCheck": "Verifica disponibilità dell’accesso Antigravity…"
+      "addCheck": "Verifica disponibilità dell’accesso Antigravity…",
+      "replaceKeyMenu": "Sostituisci chiave…",
+      "editSettingsMenu": "Modifica impostazioni…",
+      "useGoogleInstead": "Usa invece l’account Google",
+      "chatsUseKey": "Le nuove chat usano questa chiave",
+      "chatsUseLogin": "Le nuove chat usano questo accesso",
+      "terminalUses": "agy nel terminale usa questo account",
+      "chatsUseActive": "Le nuove chat usano l’account attivo"
     },
     "claude": {
       "added": "Account aggiunto. Selezionalo per usarlo con il prossimo Claude che avvii.",
@@ -28181,6 +28216,14 @@
       "missingOnServer": "Il dispositivo salvato non è più su {{host}}. Scegli un altro dispositivo.",
       "firstUseOnServer": "Scegli il tuo primo dispositivo. Orca ricorderà le selezioni riuscite su {{host}}."
     },
+    "clipboard": {
+      "label": "Copia da Android a questo computer",
+      "description": "Il testo che copi su un dispositivo Android aperto in Orca finisce negli appunti di questo computer. Android mostra il suo avviso degli appunti a ogni copia. L’attivazione vale per i dispositivi aperti da quel momento in poi.",
+      "searchDescription": "Metti negli appunti di questo computer il testo copiato su un dispositivo Android.",
+      "keywordClipboard": "appunti",
+      "keywordCopy": "copia",
+      "keywordAndroid": "android"
+    },
     "errors": {
       "disabled": "L’emulatore mobile è disattivato nelle Impostazioni.",
       "notAvailable": "L’emulatore mobile non è disponibile.",
@@ -28417,6 +28460,7 @@
       "purposeLabel": "Identità",
       "purposePlaceholder": "Chi è e cosa fa",
       "upload": "Carica",
+      "usePicture": "Usa",
       "pasteHint": "Incolla un’immagine con {{shortcut}}",
       "changePicture": "Cambia immagine",
       "validation": {
@@ -28526,7 +28570,8 @@
       "mentionLine": "Menziona <code>@{{name}}</code> in un canale o in un messaggio diretto.",
       "connect": {
         "linked": "Slack collegato."
-      }
+      },
+      "setupTitle": "Configura Slack"
     },
     "whoCanAsk": {
       "searching": "Ricerca…",
@@ -28638,7 +28683,8 @@
       "needYou_other": "{{count}} richiedono il tuo intervento",
       "addAnotherServer": "Aggiungi un altro server",
       "telegram": "Chatta con il bot da gruppi Telegram, argomenti dei forum e messaggi diretti.",
-      "lark": "Chatta con il bot da gruppi e messaggi diretti di Feishu o Lark."
+      "lark": "Chatta con il bot da gruppi e messaggi diretti di Feishu o Lark.",
+      "title": "Connettori"
     },
     "files": {
       "tab": "File"
@@ -30929,8 +30975,6 @@
         "otherLabel": "Altra risposta",
         "otherToBox": "Shift+Invio risponde nella casella dei commenti, per allegare file",
         "sendOther": "Invia risposta",
-        "navigateTip": "Naviga",
-        "gotIt": "Ho capito",
         "answered": "Risposta data",
         "answeredCount": "Risposte date: {{count}} di {{total}}",
         "answeredSkippedCount": "{{count}} con risposta, {{skipped}} saltate",
@@ -31211,7 +31255,8 @@
       "shareButton": "Condividi",
       "viewing": "Stai vedendo l’area di lavoro di {{name}}",
       "back": "Indietro",
-      "backTip": "Indietro (Esc)"
+      "backTip": "Indietro (Esc)",
+      "title": "Persone"
     },
     "offline": "Offline",
     "windowMenu": {
@@ -31331,7 +31376,8 @@
         "noMatchDetail": "Le persone che {{name}} ha visto su Telegram compaiono qui. Chiedi loro di scrivere prima un messaggio in un gruppo condiviso o in privato.",
         "outsiders": "Chiunque altro riceve una risposta cortese che gli chiede di rivolgersi a te.",
         "notYet": "Riconnetti Telegram per aggiungere persone."
-      }
+      },
+      "setupTitle": "Configura Telegram"
     },
     "lark": {
       "service": {
@@ -31389,15 +31435,9 @@
       "description": "Chatta tramite iMessage su un Mac."
     },
     "homeAgentSwitch": {
-      "continuesOn": "Questa Home Chat continua con {model}, usando l’account {{agent}} di questo computer",
-      "changes": "Cosa cambia",
-      "default": "Diventa il predefinito del bot per automazioni, nuovi thread Slack, Ricognizione, Manutenzione della memoria e nuove chat parallele",
-      "staysSame": "Cosa resta uguale",
-      "kept": "Questa conversazione, memoria, skill, strumenti ed elementi",
-      "others": "Le altre chat e i thread Slack mantengono il loro agente",
       "title": "Passare {{name}} a {{agent}}?",
       "action": "Passa a {{agent}}",
-      "continuesOnRemote": "Questa Home Chat continua con {model}, usando l’account {{agent}} del suo computer"
+      "body": "Questa chat, le nuove chat e le automazioni useranno {{agent}}. Le altre chat e i thread Slack non cambiano."
     },
     "chatAgentSwitch": {
       "thisChatOnly": "Solo questa chat",
@@ -31822,7 +31862,33 @@
     "activityNew": "Nuova attività",
     "autoHide": "Rail a scomparsa",
     "keepOpen": "Mantieni il rail aperto",
-    "hide": "Nascondi rail"
+    "hide": "Nascondi rail",
+    "intro": {
+      "notNow": "Non ora",
+      "eyebrow": "Novità in Orca",
+      "title": "Ecco la barra delle app",
+      "body": "Ogni pagina a portata di clic e una casella Attività che ti avvisa appena un agente ti aspetta.",
+      "preview": "Guardala in anteprima",
+      "heroActivity": "Attività",
+      "heroNeedYou": "2 ti aspettano",
+      "heroRow1Title": "Claude ti aspetta",
+      "heroRow1Detail": "Approvi il piano di migrazione?",
+      "heroRow2Title": "Bot di rilascio",
+      "heroRow2Detail": "Scegli un revisore per la PR",
+      "heroRow3Title": "Codex ha finito",
+      "heroRow3Detail": "Tutti i 42 test superati",
+      "previewRegion": "Anteprima della barra delle app",
+      "previewTitle": "Stai vedendo l’anteprima della barra delle app",
+      "previewBody": "Tienila per salvare le tue scelte sulla barra.",
+      "goBack": "Torna indietro",
+      "keep": "Tienila",
+      "keepFailed": "Impossibile salvare la barra delle app. Riprova.",
+      "keptTitle": "La barra delle app e il Centro attività sono attivi",
+      "keptDescription": "Puoi modificarli o disattivarli quando vuoi in Impostazioni › Sperimentale.",
+      "openSettings": "Apri Impostazioni",
+      "declinedTitle": "La barra delle app resta disattivata",
+      "declinedDescription": "Puoi attivare la barra delle app quando vuoi in Impostazioni › Sperimentale."
+    }
   },
   "chats": {
     "delete": {
@@ -32193,5 +32259,9 @@
       "hostAsleep": "{{host}} è in sospensione. Questi inoltri tornano a funzionare quando viene riattivato: apri un terminale su di esso per riattivarlo.",
       "hostNeedsUpdate": "{{host}} richiede un aggiornamento su {{machine}} prima che questi inoltri funzionino."
     }
+  },
+  "rightSidebar": {
+    "loadingNamedPanel": "Caricamento di {{panel}}…",
+    "loadingPanel": "Caricamento pannello…"
   }
 }
