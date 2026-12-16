@@ -16425,7 +16425,7 @@
             "sourceControl": "Controllo del codice sorgente",
             "checks": "Controlli",
             "ports": "Porte",
-            "vault": "Vault IA",
+            "vault": "AI Vault",
             "workspaces": "Aree di lavoro",
             "prChecks": "Controlli PR"
           },

@@ -193,6 +193,7 @@ Decisi una volta, valgono ovunque.
 | rich editor / rich mode | editor avanzato / modalità avanzata |
 | pet | mascotte |
 | worker, fork, preset, sparse checkout, Git Graph, Vault | invariati |
+| AI Vault | AI Vault |
 | steer / Steer | indirizzare / Indirizza |
 | side chat | chat parallela |
 | goal | obiettivo |
