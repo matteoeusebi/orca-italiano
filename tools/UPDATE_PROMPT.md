@@ -34,7 +34,20 @@ asking questions; if something blocks you, stop and report it.
 7. `python3 tools/packtool.py bump NEW`.
 8. Commit only `locales/it.json` and `orca-plugin.json`:
    `git commit -m "feat: align to Orca NEW"` with a body giving the number of new, changed and
-   removed strings. Then `git tag -a vNEW -m vNEW`, `git push origin main`, `git push origin vNEW`.
+   removed strings.
+   Push the candidate commit to a temporary branch so GitHub Actions runs the required `check`
+   workflow on that exact commit before `main` moves:
+   `git push origin HEAD:refs/heads/align/vNEW`.
+   Wait for the GitHub Actions `check` run on `SHA=$(git rev-parse HEAD)` to finish green
+   (`gh run list --commit "$SHA" --workflow check.yml --json databaseId,status,conclusion` and
+   `gh run watch <id> --exit-status`).
+   If the GitHub check fails, delete the temporary remote branch
+   (`git push origin --delete align/vNEW`), reset local `main` (`git reset --hard origin/main`),
+   publish nothing, and report what failed.
+   Once the GitHub check is green, promote that exact commit to `main`, create and push the tag,
+   and clean up the temporary branch:
+   `git push origin main`, `git tag -a vNEW -m vNEW`, `git push origin vNEW`,
+   `git push origin --delete align/vNEW`.
 9. Final message, in Italian, three lines at most: versions, how many strings were translated,
    and anything a human should look at (unclear strings, warnings left in place).
 
