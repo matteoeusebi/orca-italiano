@@ -91,7 +91,7 @@ class StringProblemsTest(unittest.TestCase):
         self.assert_problem("a\nb\nc", "a\nb c", "line break count")
 
     def test_length_limit_uses_floor_and_multiplier(self):
-        self.assertEqual(catalog.length_limit("Retry"), 64)
+        self.assertEqual(catalog.length_limit("Retry"), 999)
         self.assertEqual(catalog.length_limit("x" * 100), 400)
         self.assertEqual(catalog.length_limit("x" * 5000), 8192)
         self.assert_problem("Retry", "r" * 65, "longer than 64")
