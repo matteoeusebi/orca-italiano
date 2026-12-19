@@ -87,7 +87,9 @@
       "copyTooLarge": "Le celle selezionate sono troppo grandi per una copia sicura.",
       "pasteExceedsTable": "Il contenuto incollato supera la tabella. Aggiungi prima righe o colonne.",
       "pasteTooManyCells": "Seleziona meno celle da incollare in una volta."
-    }
+    },
+    "sortedAscending": "{{column}}, ordine crescente",
+    "sortedDescending": "{{column}}, ordine decrescente"
   },
   "osDocumentOpen": {
     "failed": "Impossibile aprire il file."
@@ -847,8 +849,14 @@
       },
       "cookieWarning": {
         "undecryptable": "Impossibile decifrare {{count}} cookie. Prova a chiudere il browser o a importare un file di cookie.",
+        "undecryptable_one": "Impossibile decifrare {{count}} cookie. Prova a chiudere il browser o a importare un file di cookie.",
+        "undecryptable_other": "Impossibile decifrare {{count}} cookie. Prova a chiudere il browser o a importare un file di cookie.",
         "partitionSkipped": "{{count}} cookie avevano partizioni del sito illeggibili.",
-        "writeRejected": "Impossibile scrivere {{count}} cookie nella sessione."
+        "partitionSkipped_one": "{{count}} cookie aveva una partizione del sito illeggibile.",
+        "partitionSkipped_other": "{{count}} cookie avevano partizioni del sito illeggibili.",
+        "writeRejected": "Impossibile scrivere {{count}} cookie nella sessione.",
+        "writeRejected_one": "Impossibile scrivere {{count}} cookie nella sessione.",
+        "writeRejected_other": "Impossibile scrivere {{count}} cookie nella sessione."
       },
       "actionShort": "Importa",
       "completeSubtitle": "Riepilogo per {{browser}}",
@@ -863,9 +871,17 @@
       "canceled": "Importazione annullata.",
       "closeBrowserFirst": "Assicurati che {{browser}} sia chiuso del tutto",
       "cookiesAppBound": "Impossibile decifrare {{count}} cookie: usano una crittografia legata all’app.",
+      "cookiesAppBound_one": "Impossibile decifrare {{count}} cookie: usa una crittografia legata all’app.",
+      "cookiesAppBound_other": "Impossibile decifrare {{count}} cookie: usano una crittografia legata all’app.",
       "cookiesKeyringUnavailable": "Impossibile decifrare {{count}} cookie: il portachiavi di sistema non era disponibile.",
+      "cookiesKeyringUnavailable_one": "Impossibile decifrare {{count}} cookie: il portachiavi di sistema non era disponibile.",
+      "cookiesKeyringUnavailable_other": "Impossibile decifrare {{count}} cookie: il portachiavi di sistema non era disponibile.",
       "cookiesPartitionSkipped": "{{count}} cookie avevano partizioni del sito illeggibili e sono stati saltati.",
+      "cookiesPartitionSkipped_one": "{{count}} cookie è stato saltato perché la sua partizione del sito era illeggibile.",
+      "cookiesPartitionSkipped_other": "{{count}} cookie sono stati saltati perché le loro partizioni del sito erano illeggibili.",
       "cookiesUndecryptable": "Impossibile decifrare {{count}} cookie. Assicurati che il browser sia chiuso del tutto.",
+      "cookiesUndecryptable_one": "Impossibile decifrare {{count}} cookie. Assicurati che il browser sia chiuso del tutto.",
+      "cookiesUndecryptable_other": "Impossibile decifrare {{count}} cookie. Assicurati che il browser sia chiuso del tutto.",
       "extensions": {
         "cantImportFromBrowser": "Le estensioni non si possono importare da {{browser}}.",
         "couldNotReadList": "Impossibile leggere l’elenco delle estensioni di {{browser}}.",
@@ -883,6 +899,8 @@
       "passwordsFailed": "Impossibile importare le password.",
       "passwordsFailedShort": "Impossibile importare le password",
       "passwordsUndecryptableCsvHint": "Impossibile decifrare {{count}} password salvate. Esporta un CSV da {{browser}} per importarle.",
+      "passwordsUndecryptableCsvHint_one": "Impossibile decifrare {{count}} password salvata. Esporta un CSV da {{browser}} per importarla.",
+      "passwordsUndecryptableCsvHint_other": "Impossibile decifrare {{count}} password salvate. Esporta un CSV da {{browser}} per importarle.",
       "passwordsUnsupportedBrowser": "Le password non si possono importare direttamente da {{browser}}.",
       "sites": {
         "label": "Siti",
@@ -2092,7 +2110,10 @@
         "ownNone": "Ancora nessuna skill propria.",
         "ownShort": "Skill proprie",
         "showMore": "Mostra altre {{count}}",
-        "notLoaded": "Nessun agente la carica"
+        "notLoaded": "Nessun agente la carica",
+        "searchList": "Cerca skill",
+        "noSkillsMatch": "Nessuna skill corrispondente",
+        "showLess": "Mostra meno"
       },
       "tidyUp": {
         "readChats_one": "letta {{count}} chat",
@@ -2478,11 +2499,11 @@
     "artifacts": {
       "teamDisabled": "La condivisione degli artefatti è disattivata dal tuo team.",
       "hostReadFailed": "Impossibile caricare da {{host}} le impostazioni di pubblicazione degli artefatti.",
-      "hostUnsupported": "La pubblicazione degli artefatti non è disponibile su {{host}}."
+      "hostUnsupported": "{{host}} richiede una versione più recente di Orca per pubblicare artefatti. Aggiorna Orca su {{host}}."
     },
     "shareSkills": {
       "hostReadFailed": "Impossibile caricare da {{host}} le impostazioni di pubblicazione delle skill.",
-      "hostUnsupported": "La pubblicazione delle skill non è disponibile su {{host}}."
+      "hostUnsupported": "{{host}} richiede una versione più recente di Orca per condividere skill. Aggiorna Orca su {{host}}."
     },
     "navigation": {
       "browse": "Sfoglia le impostazioni",
@@ -2721,7 +2742,6 @@
         "hide": "Nascondi",
         "details": "Dettagli",
         "copyDetails": "Copia dettagli",
-        "copied": "Copiato",
         "copyFailed": "Impossibile copiare i dettagli.",
         "downloadingPercent": "Download {{percent}}",
         "browserBlockGuidance": "Termina il processo del browser (PID {{pids}}), poi riprova. Il suo server continua a funzionare.",
@@ -2980,19 +3000,17 @@
       "bunAotRuntime": {
         "title": "Runtime Bun AOT",
         "description": "Scarica un runtime nativo per un avvio più rapido e un minore uso di memoria.",
-        "copy": "Esegui gli helper in background sul runtime nativo Bun AOT per un avvio più rapido e un minore uso di memoria. Disattiva per tornare a Electron; questo interruttore sperimentale verrà nascosto dopo il riavvio.",
+        "copy": "Scarica Bun AOT (~88 MB) per avviare più in fretta i processi ausiliari in background e usare meno memoria. Riavvia per applicare la modifica. Disattiva per tornare a Electron.",
         "active": "Attivo in questa sessione.",
         "toggleLabel": "Attiva/disattiva il runtime Bun AOT",
         "restartBanner": "Riavvia Orca per applicare il cambio di runtime.",
-        "restartDisableBanner": "Riavvia Orca per tornare a Electron. Questo interruttore sperimentale verrà nascosto dopo il riavvio.",
-        "hiddenOnCloseBanner": "Questo interruttore sperimentale è in pausa per le nuove attivazioni e verrà nascosto dopo la chiusura delle Impostazioni.",
         "restarting": "Riavvio…",
         "restartNow": "Riavvia ora",
         "dialog": {
           "disableTitle": "Riavvia per ripristinare il runtime standard",
           "readyTitle": "Runtime Bun AOT pronto",
           "downloadTitle": "Download del runtime Bun AOT",
-          "disableDesc": "Al riavvio Orca tornerà al runtime helper Electron standard. Questo interruttore sperimentale è in pausa per le nuove attivazioni e verrà nascosto dopo il riavvio.",
+          "disableDesc": "Al riavvio Orca tornerà al runtime standard di Electron per i processi ausiliari.",
           "readyDesc": "Riavvia Orca per avviare gli helper in background con il runtime Bun AOT compilato.",
           "downloadDesc": "Download del binario helper Bun AOT nativo per il tuo computer. Puoi annullare quando vuoi per restare sul runtime standard."
         },
@@ -3081,6 +3099,10 @@
       "keyboardShortcuts": "Scorciatoie da tastiera",
       "privacySecurity": "Privacy e sicurezza",
       "usageAccounts": "Utilizzo e account"
+    },
+    "openIn": {
+      "labelRequired": "Inserisci un’etichetta per il menu per salvare questa app.",
+      "commandRequired": "Inserisci un comando da terminale per salvare questa app."
     }
   },
   "menu": {
@@ -4330,6 +4352,9 @@
           "antigravityNoQuotaReportedExit": "Utilizzo di Antigravity non disponibile. La CLI di Antigravity non ha comunicato una quota (uscita {{code}}).",
           "antigravitySignedOut": "Utilizzo di Antigravity non disponibile. Accedi con `agy` per vedere la quota di questo account.",
           "antigravityRefreshCancelled": "Aggiornamento dell’utilizzo di Antigravity annullato.",
+          "antigravityCliTooOld": "Per vedere l’utilizzo di Antigravity serve agy {{minVersion}} o successivo (versione rilevata: {{detectedVersion}}). Aggiorna la CLI agy per vedere la quota nella barra di stato.",
+          "antigravityCliVersionUnreadable": "L’utilizzo di Antigravity non è disponibile: impossibile leggere la versione della CLI agy. Aggiorna agy alla versione {{minVersion}} o successiva.",
+          "antigravityUnifiedSessionCliTooOld": "Per vedere l’utilizzo di Antigravity nella sessione unificata attiva serve agy {{minVersion}} o successivo (versione rilevata: {{detectedVersion}}). Esegui `agy update` per vedere la quota corretta.",
           "zcodeAccountChanged": "L’account ZCode Coding Plan è cambiato durante l’aggiornamento"
         }
       },
@@ -5635,7 +5660,10 @@
         },
         "shownCount_one": "{{count}} mostrata",
         "gitlabSearchIssues": "Cerca issue GitLab o #123",
-        "gitlabSearchMrs": "Cerca merge request GitLab"
+        "gitlabSearchMrs": "Cerca merge request GitLab",
+        "blockedBadge": "Bloccata",
+        "blockedByOpenIssues_one": "Bloccata da {{count}} issue aperta",
+        "blockedByOpenIssues_other": "Bloccata da {{count}} issue aperte"
       },
       "Terminal": {
         "5c1d2a32bb": "Caricamento editor...",
@@ -5783,7 +5811,6 @@
             "9c2da6353b": "Copia comando di accesso",
             "b436c586d1": "Copia comando",
             "8a7f6bf5dc": "Impossibile copiare",
-            "224c9d0ae8": "Copiato negli appunti",
             "891a7d4616": "Rimuovi per questa shell",
             "fd17b3019f": "Rimuovi (PowerShell, permanente)",
             "ae43542893": "Trova dove è impostata",
@@ -6271,8 +6298,7 @@
             "TerminalQuickCommandAppendEnterSwitch": {
               "e4e5fed3b3": "Attiva/disattiva Invio finale",
               "c936c2d6d2": "Invia subito invece di inserire solo il testo.",
-              "5fa607d807": "Aggiungi Invio",
-              "767e4be3e3": "Aggiungi Invio — esegui subito"
+              "5fa607d807": "Aggiungi Invio"
             },
             "TerminalQuickCommandDialog": {
               "925b8e0f6e": "Avanzate",
@@ -6297,7 +6323,6 @@
             },
             "TerminalQuickCommandDialogFooter": {
               "2e2b958dfc": "Salva",
-              "8dff838dea": "Salva ({{value0}})",
               "28370f16b9": "Annulla"
             },
             "TerminalQuickCommandLabelField": {
@@ -6613,7 +6638,6 @@
             "liveCapDetail": "Su questo host sono già in esecuzione abbastanza agenti. La sessione è salvata.",
             "pressureDetail": "L’host è sotto carico elevato. La sessione è salvata.",
             "deadlineDetail": "L’host era occupato a ripristinare altri terminali. La sessione è salvata.",
-            "title": "In sospensione — fai clic per riprendere",
             "resume": "Riprendi",
             "resumeAutomaticRestores": "Riprendi i ripristini automatici"
           },
@@ -6892,7 +6916,11 @@
             "7c129b08ff": "Caricamento host…"
           },
           "nativeChatCliFork": {
-            "cannotOpenInCli": "Questa sessione non può essere aperta nella CLI."
+            "cannotOpenInCli": "Questa sessione non può essere aperta nella CLI.",
+            "queuedPromptsTitle": "I prompt in coda restano nella chat",
+            "queuedPromptsDescription_one": "Questa chat ha {{count}} prompt in coda. Le sessioni del terminale non possono trasferire la coda di Orca. Il prompt resta nella chat e potrebbe ancora essere eseguito lì.",
+            "queuedPromptsDescription_other": "Questa chat ha {{count}} prompt in coda. Le sessioni del terminale non possono trasferire la coda di Orca. I prompt restano nella chat e potrebbero ancora essere eseguiti lì.",
+            "queuedPromptsUnknownDescription": "Impossibile verificare se questa chat ha prompt in coda. Le sessioni del terminale non possono trasferire la coda di Orca. Eventuali prompt restano nella chat e potrebbero ancora essere eseguiti lì."
           },
           "tabCreateEntry": {
             "fileNotFound": "File non trovato: {{path}}",
@@ -8010,7 +8038,6 @@
           "publishCancelled": "Caricamento annullato. La copia preparata è ancora disponibile per riprovare.",
           "publishFailed": "Impossibile pubblicare questa skill. La copia preparata è ancora disponibile per riprovare.",
           "nameTaken": "Il nome “{{name}}” è già in uso da un’altra skill. Rinomina la tua skill per condividerla.",
-          "copied": "Link di condivisione copiato",
           "preparing": "Preparazione anteprima…",
           "ready": "Link della skill pronto",
           "title": "Condividi skill",
@@ -9589,7 +9616,6 @@
           "developerToolsBody": "Git richiede gli strumenti per sviluppatori di Apple. Esegui questo comando in Terminale, poi torna a Orca. Verificherà di nuovo in automatico.",
           "affectedOne": "Scansione dei worktree in pausa per {{value0}}",
           "copyCommand": "Copia comando",
-          "copied": "Comando copiato",
           "retry": "Riprova ora",
           "restored": "Git funziona di nuovo. Worktree aggiornati.",
           "affectedProjects_one": "Scansione dei worktree in pausa per {{count}} progetto",
@@ -9900,11 +9926,9 @@
           "codexConfigSyncBlankSource": "Codex usa ancora le impostazioni dell’ultima sincronizzazione perché {{value0}} è vuoto. È normale mentre una cartella sincronizzata finisce di scaricarsi.",
           "codexConfigSyncManagedHomeUnavailable": "Orca non è riuscito a leggere i file Codex di questo account in questo momento, quindi le impostazioni potrebbero non essere sincronizzate. Di solito si risolve da solo: un antivirus o uno strumento di backup li blocca per poco tempo.",
           "codexConfigSyncUnreadableSource": "Codex usa ancora le impostazioni dell’ultima sincronizzazione: impossibile leggere {{value0}}. Controlla i permessi di quel file.",
-          "codexLoginLinkPending": "Codex ha aperto questo link di accesso nel browser. Copialo per completare l’accesso altrove: in una finestra privata o in un altro profilo.",
-          "codexLoginLinkCopied": "Copiato",
+          "codexLoginLinkPending": "Apri questo link nel browser o nel profilo che vuoi usare per accedere a Codex.",
           "codexLoginLinkCopy": "Copia link",
           "codexLoginLinkOpen": "Apri",
-          "codexLoginLinkCopyFailed": "Impossibile copiare il link.",
           "7c5d8a4e1b": "La chiave API di MiniMax non è stata salvata.",
           "4d2c7b9e83": "Chiave API di MiniMax salvata.",
           "f8a4b9d210": "Endpoint MiniMax",
@@ -9965,9 +9989,7 @@
           "hostUnavailable": "Orca non può ancora installare skill sul computer di questa area di lavoro.",
           "replaceWithOrcaCopy": "Sostituisci con quella di Orca",
           "copyCommandAria": "Copia comando",
-          "ed197f59a2": "Copia comando",
           "failedToCopyCommand": "Impossibile copiare il comando.",
-          "copiedCommand": "Comando copiato.",
           "5f818f12ab": "Preparazione...",
           "setupFailed": "Setup non riuscito",
           "runCommandDescription": "Premi Invio per eseguire il comando.",
@@ -10135,14 +10157,12 @@
           "ce4d6f80d8": "Consenti agli agenti di usare il browser"
         },
         "BrowserUseExamples": {
-          "1199258ace": "Copia",
           "1188e56af4": "Copia prompt di esempio",
           "b84807f228": "\"",
           "59722f31b4": "\"",
           "c5325e91f6": "Incolla uno di questi prompt in Claude Code, Codex o un altro agente, in un progetto in cui la skill è installata.",
           "2a180694f7": "Provalo: prompt di esempio",
-          "5ec620ccc4": "Impossibile copiare.",
-          "a602d43069": "Copiato {{value0}}."
+          "5ec620ccc4": "Impossibile copiare."
         },
         "BrowserUsePane": {
           "67d9a53f47": "Gestisci profili",
@@ -10667,14 +10687,12 @@
           "10243e70ff": "Controllo dell’emulatore mobile da parte degli agenti"
         },
         "MobileEmulatorExamples": {
-          "edf13dd03b": "Copia",
           "c12b253997": "Copia prompt di esempio",
           "d151e25078": "\"",
           "b525ff2b12": "\"",
           "4daa95f25a": "Incolla uno di questi prompt in Claude Code, Codex o un altro agente, in un progetto in cui è installata la skill Orca CLI.",
           "0820b3f84f": "Provalo: prompt di esempio",
-          "1f608e7d60": "Impossibile copiare il prompt.",
-          "2b077b5544": "Prompt copiato."
+          "1f608e7d60": "Impossibile copiare il prompt."
         },
         "MobileEmulatorSettingsPane": {
           "19d39113b6": "Lascia che gli agenti di coding controllino l’emulatore mobile attivo con i comandi della CLI di Orca.",
@@ -11188,8 +11206,6 @@
           "ff80904fc4": "Crea un accesso revocabile per client browser o desktop.",
           "f8500e134a": "Condividi questo server Orca",
           "d6c081adf4": "Impossibile copiare l’URL.",
-          "df0aa45a86": "URL di associazione copiato.",
-          "13704d635e": "URL del client web copiato.",
           "e8d83f2b0f": "Impossibile revocare l’accesso condiviso.",
           "9f8e037c4a": "Accesso condiviso revocato.",
           "d797f516b1": "L’accesso condiviso era già stato revocato.",
@@ -14131,8 +14147,7 @@
                   "notInstalled": "Non installata",
                   "recheck": "Ricontrolla",
                   "copyFailed": "Impossibile copiare il comando.",
-                  "copyCommand": "Copia comando",
-                  "copiedCommand": "Comando copiato."
+                  "copyCommand": "Copia comando"
                 }
               },
               "search": {
@@ -14654,7 +14669,6 @@
           "searchDescription": "Condividi le tue skill con un link non elencato. Chiunque lo abbia può installarle.",
           "linksReconnect": "Accedi di nuovo per gestire i link condivisi.",
           "linksUnavailable": "I link condivisi non sono disponibili al momento.",
-          "linkCopied": "Link di condivisione copiato",
           "linkRevoked": "Link revocato",
           "revokeFailed": "Impossibile revocare questo link.",
           "activeLinks": "Link condivisi attivi",
@@ -15179,7 +15193,6 @@
           "route": "Percorso",
           "protocol": "Protocollo",
           "capabilities": "Funzionalità",
-          "copied": "Errore copiato",
           "copyFailed": "Impossibile copiare l’errore.",
           "copyError": "Copia errore",
           "updateMenu": "Aggiorna…",
@@ -15728,6 +15741,7 @@
           },
           "FileExplorerToolbar": {
             "d238264654": "Mostra file ignorati da Git",
+            "compactFolders": "Cartelle compatte",
             "78f133232c": "Mostra dotfile",
             "31b4c3195d": "Altre azioni di Esplora risorse",
             "d95e30fe28": "Aggiorna Esplora risorse",
@@ -18242,9 +18256,7 @@
             "1953e90447": "Premi Invio per installare la skill di orchestrazione della CLI Orca per i tuoi agenti.",
             "84e9576dac": "Setup della skill",
             "43b60ec5c3": "Terminale di installazione della CLI Orca e della skill di orchestrazione",
-            "5c3aee22c0": "Copia comando",
-            "5eca672aac": "Copia il comando di installazione della skill",
-            "b8ad063571": "Comando di installazione della skill copiato."
+            "5eca672aac": "Copia il comando di installazione della skill"
           },
           "feature": {
             "tip": {
@@ -18389,7 +18401,6 @@
           "skippedConflictsExcluded_other": "{{count}} conflitti non risolti sono stati esclusi da questa vista diff.",
           "820ec01f24": "I file in conflitto si rivedono a parte",
           "fd8892b120": "Nessuna modifica da mostrare",
-          "eb5f40e49c": "Questa vista diff esclude i conflitti non risolti perché la normale pipeline di diff a due vie non è sicura con i conflitti.",
           "ec5053c7f5": "Affiancato",
           "f786fd54e1": "In linea",
           "ea08dae15b": "Comprimi tutto",
@@ -19039,7 +19050,6 @@
         },
         "CheckRunCopyButton": {
           "copied": "Copiato",
-          "failed": "Impossibile copiare",
           "empty": "Niente da copiare"
         },
         "HtmlDocPreview": {
@@ -20922,7 +20932,7 @@
           "2fc727c831": "Artefatto aggiornato",
           "fbb5018602": "Questo file è vuoto.",
           "6112db5a1c": "Questo artefatto è troppo grande per essere condiviso.",
-          "e2ed5acd8c": "Impossibile leggere questo file. Aprilo da un’area di lavoro e riprova.",
+          "e2ed5acd8c": "Impossibile leggere questo file. Verifica che esista ancora e che tu possa aprirlo, poi riprova.",
           "visualUnreadable": "Impossibile leggere questo elemento visivo per condividerlo.",
           "6d475e9b25": "Solo i file HTML e Markdown locali possono essere condivisi come artefatti.",
           "29a406be09": "Gli artefatti devono contenere testo."
@@ -21919,6 +21929,9 @@
         "orcaStopReboot": "{{machine}} si è riavviato mentre questa risposta era in corso.",
         "orcaStopRebootUnnamed": "Il server remoto si è riavviato mentre questa risposta era in corso.",
         "harnessSwitched": "Passato da {{from}} a {{to}}",
+        "changedFromCli": "Modifica da riga di comando, {{when}}",
+        "changedInChat": "Modifica in questa chat, {{when}}",
+        "changedAt": "Modifica, {{when}}",
         "compactionTokens": "{{before}} → {{after}} token",
         "compactionTokensBefore": "da {{before}} token",
         "compactionTokensAfter": "ora {{after}} token"
@@ -22091,7 +22104,8 @@
         "sendTemporarilyBlocked": "Impossibile inviare al momento — attendi che l’azione in corso finisca",
         "uploadNotSent": "Non inviato: impossibile raggiungere {{host}}.",
         "uploadHostUnreachable": "Impossibile raggiungere {{host}}.",
-        "uploadIncomplete": "Caricamento di {{name}} non completato. {{reason}}"
+        "uploadIncomplete": "Caricamento di {{name}} non completato. {{reason}}",
+        "searchBotChats": "Cerca chat"
       },
       "tool": {
         "exitCode": "uscita {{value0}}",
@@ -22134,7 +22148,13 @@
           "triedSearchWeb": "Tentativo di ricerca sul web",
           "task": "Attività",
           "scheduling": "Pianificazione",
-          "scheduled": "Pianificato"
+          "scheduled": "Pianificato",
+          "checkingSubagents": "Verifica dei subagenti",
+          "checkedSubagents": "Subagenti verificati",
+          "stoppingSubagent": "Interruzione di un subagente",
+          "stoppedSubagent": "Subagente interrotto",
+          "stoppingSubagents": "Interruzione di tutti i subagenti",
+          "stoppedSubagents": "Tutti i subagenti interrotti"
         },
         "runBrowserOne": "Browser usato",
         "runPlanOne": "Piano aggiornato",
@@ -23687,6 +23707,7 @@
       },
       "harnessSwitch": {
         "pendingNextTurn": "Passa a {{agent}} al prossimo messaggio",
+        "viaCli": "tramite CLI",
         "queuedMessageSwitchesTo": "Il messaggio in coda passa a {{agent}}",
         "thisServer": "questo server",
         "updateHostToSwitchAgents": "Per cambiare serve una versione più recente su {{host}}",
@@ -23783,6 +23804,11 @@
         "closeFailed": "Impossibile aggiungere l’immagine con i segni.",
         "closeTooLarge": "Troppo grande per disegnarci note.",
         "goneNotAdded": "Le note su {{name}} non sono state aggiunte.",
+        "backToChat": "Torna alla chat",
+        "saveAndReturn": "Salva e torna alla chat",
+        "unsavedChanges": "Modifiche non salvate",
+        "draftOnly": "Le note vengono salvate nella bozza. Non viene inviato nulla.",
+        "savedToDraft": "Note del video salvate nella bozza",
         "closeAdds": "Aggiunte al tuo messaggio quando chiudi",
         "closeAndAdd": "Chiudi e aggiungi le note al messaggio",
         "captureFailed": "Impossibile catturare questo fotogramma. Fissa di nuovo per riprovare.",
@@ -24699,6 +24725,9 @@
       "integrations": {
         "hostBadgeShowing": "Integrazioni mostrate da {{value0}}.",
         "hostBadgeLocalUnchanged": "Gli accessi su questo computer non cambiano."
+      },
+      "plugins": {
+        "localOnlyNotice": "Plugin installati su questo computer. {{host}} ha i suoi plugin."
       }
     },
     "agentChildRow": {
@@ -26064,7 +26093,23 @@
       "failed": "Impossibile attivare la sincronizzazione del tema di Claude Code",
       "failedDescription": "Attivala nelle Impostazioni."
     },
-    "inputAriaLabel": "Input del terminale"
+    "inputAriaLabel": "Input del terminale",
+    "close": {
+      "chat": "Chat"
+    },
+    "find": {
+      "tooLong": "Accorcia la ricerca",
+      "invalidRegex": "Espressione regolare non valida"
+    },
+    "sleep": {
+      "title": "Terminale in sospensione",
+      "resumeThis": "Riprendi questo terminale"
+    },
+    "quick": {
+      "runHere": "Esegui subito nel terminale attuale.",
+      "insertHere": "Inserisci nel terminale attuale e attendi che venga premuto Invio.",
+      "newTabRun": "Dalla barra delle schede, il comando viene sempre eseguito in un nuovo terminale."
+    }
   },
   "fileExplorer": {
     "root": {
@@ -26175,7 +26220,10 @@
       "pending": "Prima completa o annulla l’accesso in corso.",
       "busy": "Attendi la fine dell’aggiornamento dell’account.",
       "signInCodex": "Accedi con Codex",
-      "reapply": "Riapplica account"
+      "reapply": "Riapplica account",
+      "openBrowser": "Apri il browser",
+      "approveAccess": "Orca aggiunge l’account dopo che approvi l’accesso.",
+      "googleCode": "Inserisci il codice di Google"
     },
     "automaticSwitchReason": {
       "noOtherAccount": "{{agent}} ha esaurito l’utilizzo. Hai un solo account {{agent}} salvato, quindi non ce n’è un altro a cui passare.",
@@ -26282,7 +26330,6 @@
       "chatCopySignInLink": "Copia il link di accesso",
       "chatFinishInBrowser": "Completa nel browser, poi incolla il codice.",
       "chatOtherWindow": "Accesso in corso in un’altra finestra.",
-      "chatPageDidntOpen": "La pagina non si è aperta?",
       "chatPasteCode": "Incolla il codice",
       "chatPasteCodeLabel": "Il codice che Google mostra dopo l’accesso, o l’indirizzo di quella pagina",
       "launchesUse": "I nuovi avvii di agy usano questo account",
@@ -26437,7 +26484,10 @@
         "about": "Informazioni sui controlli di utilizzo Claude"
       },
       "organizationSuffix": "Organizzazione ···{{suffix}}",
-      "personalOrganization": "Personale"
+      "personalOrganization": "Personale",
+      "signedInAsOther": "Hai effettuato l’accesso come {{value0}}. Accedi di nuovo per usare questo account",
+      "signedInAsOtherInfo": "Intervento richiesto, accesso come {{value0}}",
+      "signedInAsOtherShort": "Accesso come {{value0}}"
     },
     "codex": {
       "signInAgain": "Accedi di nuovo",
@@ -26446,8 +26496,6 @@
       "usageSignInSettingsMessage": "Apri Impostazioni → Account per accedere."
     },
     "hostSignIn": {
-      "copied": "Copiato",
-      "copyFailed": "Impossibile copiare",
       "pasteCodeHelp": "Dopo l’accesso, la pagina mostra un codice. Incollalo qui.",
       "continue": "Continua",
       "starting": "Avvio dell’accesso su {{host}}…",
@@ -26516,8 +26564,7 @@
       "unsupportedSignIn": "L’utilizzo si vede solo per gli accessi con Google",
       "oldAgy": "Aggiorna agy per leggere l’utilizzo di questo account",
       "notReadInactive": "Si aggiorna quando questo account è attivo"
-    },
-    "remoteScopeAccountsAddHere": "Gli account sono salvati su {{value0}}. Completa l’accesso con il browser di questo dispositivo."
+    }
   },
   "fileSearch": {
     "failed": "Ricerca non riuscita. Riprova.",
@@ -26684,6 +26731,9 @@
     "updateFailed": "Impossibile aggiornare il campo del progetto"
   },
   "mediaPreview": {
+    "frameLimit": "Puoi annotare fino a 8 fotogrammi. Rimuovi le note da un fotogramma per annotarne un altro.",
+    "notesCount": "Modifica note ({{count}})",
+    "saveAndSend": "Salva e invia le note",
     "unavailable": "Impossibile riprodurre questo file multimediale. Il file potrebbe non essere disponibile o usare un codec non supportato."
   },
   "workspace": {
@@ -27357,7 +27407,6 @@
       "agentOwnership": "Indizi di proprietà dell’agente",
       "observationTime": "Ora di rilevamento",
       "pid": "PID",
-      "idCopied": "ID sessione Orca copiato",
       "copyFailed": "Impossibile copiare l’ID sessione Orca",
       "goToTerminal": "Vai al terminale",
       "copyId": "Copia ID sessione Orca",
@@ -28194,7 +28243,14 @@
     "webhooksOff": "Non verrà eseguita: Orca Cloud non supporta ancora i webhook",
     "webhooksOffScheduled": "Si esegue solo in base alla pianificazione: Orca Cloud non supporta ancora i webhook",
     "openConnectors": "Apri connettori",
-    "hostUnreachable": "Impossibile raggiungere {{host}}. Riprova quando torna disponibile."
+    "hostUnreachable": "Impossibile raggiungere {{host}}. Riprova quando torna disponibile.",
+    "editor": {
+      "replaceTitle": "Vuoi sostituire questa bozza?",
+      "discardTitle": "Vuoi scartare le modifiche non salvate?",
+      "replaceDetails": "Sostituisce nome, prompt, pianificazione e periodo di tolleranza dell’automazione.",
+      "discardNamed": "Le modifiche a “{{name}}” andranno perse.",
+      "discardDetails": "Se chiudi l’editor, la bozza verrà eliminata."
+    }
   },
   "codeHost": {
     "errors": {
@@ -28677,10 +28733,8 @@
       "wslSettingUp": "Configurazione…",
       "wslSetup": {
         "waiting": "In attesa di {{distro}}…",
-        "starting": "Avvio di {{distro}}",
         "installing": "Installazione del server di Orca in ~/.orca-remote",
         "connecting": "Connessione",
-        "findingAgents": "Ricerca degli agenti in {{distro}}",
         "installingHint": "La prima volta scarica anche il runtime Node per Linux.",
         "failedTitle": "Impossibile configurare {{distro}}",
         "details": "Dettagli",
@@ -28689,7 +28743,9 @@
         "title": "Configurazione di {{distro}} come host",
         "subtitle": "Circa un minuto la prima volta. I tuoi file Windows e le altre distribuzioni non vengono toccati.",
         "cancel": "Annulla",
-        "failedGeneric": "Il server di Orca non si è avviato nella distribuzione. I dettagli indicano cosa l’ha bloccato."
+        "failedGeneric": "Il server di Orca non si è avviato nella distribuzione. I dettagli indicano cosa l’ha bloccato.",
+        "startingDistro": "Avvio della distribuzione",
+        "checkingAgents": "Ricerca degli agenti"
       },
       "wslNoAgent": {
         "field": "Nessun agente in {{distro}}",
@@ -28706,14 +28762,15 @@
       "agentAsked": "{{bot}} ha chiesto {{agent}}.",
       "agentAskedUnavailable": "{{bot}} ha chiesto {{agent}}, che questo computer non può eseguire.",
       "offerUnavailable": "Impossibile accettare l’offerta su {{host}}. Controlla lì il nome, l’agente e l’account.",
-      "staysBehind": "Resta sull’host che propone"
+      "staysBehind": "Resta sull’host che propone",
+      "noProjectsOnHost": "Nessun progetto su questo host",
+      "addOrStandalone": "Aggiungi un progetto o lascia il bot senza progetto."
     },
     "section": {
       "scrollLeft": "Scorri a sinistra · {{amount}} nascosti",
       "scrollRight": "Scorri a destra · {{amount}} nascosti",
       "title": "Bot",
       "newBot": "Nuovo bot",
-      "startFromScratch": "Parti da zero",
       "emptyCardTitle": "Il tuo collega IA",
       "emptySkip": "Salta",
       "expand": "Espandi Bot",
@@ -28721,7 +28778,9 @@
       "summary": "{{action}}, {{total}} bot, {{attention}} richiedono il tuo intervento, {{unread}} non letti, {{working}} al lavoro",
       "new": "Nuovo bot o gruppo",
       "expandAll": "Espandi tutti i bot",
-      "collapseAll": "Comprimi tutti i bot"
+      "collapseAll": "Comprimi tutti i bot",
+      "emptyCardDetail": "Assegna attività o pianifica il lavoro.",
+      "skipHint": "Disattiva i bot su questo computer"
     },
     "errors": {
       "nameTaken": "Un altro bot ha già questo nome.",
@@ -28934,7 +28993,6 @@
         "signedOut": "{{agent}} non ha effettuato l’accesso. Accedi, poi riprova.",
         "signIn": "Accedi",
         "signInAgent": "Accedi a {{agent}}",
-        "signInToGenerate": "Accedi per generare…",
         "usageLimit": "{{agent}} ha raggiunto il limite di utilizzo. Riprova più tardi.",
         "noImage": "{{agent}} non ha creato un’immagine. Prova a riformulare la descrizione.",
         "timedOut": "{{agent}} ci ha messo troppo. Riprova.",
@@ -28942,7 +29000,8 @@
         "failed": "Impossibile creare un’immagine con {{agent}}. Riprova.",
         "face": "Genera un’immagine",
         "agent": "Genera con {{agent}}",
-        "needsAgent": "Serve aver effettuato l’accesso a Codex o Grok."
+        "setupAgents": "Configura Codex, Grok o Antigravity per generare immagini.",
+        "signInForPicture": "Accedi per generare un’immagine"
       }
     },
     "linear": {
@@ -29341,7 +29400,10 @@
       "tryAgain": "Riprova",
       "subtitle": "Il tuo nuovo bot · usa {{agent}}",
       "reading": "Analisi della tua configurazione…",
-      "read": "Analisi della tua configurazione"
+      "read": "Analisi della tua configurazione",
+      "copied": "Copiato",
+      "copyFailed": "Copia non riuscita",
+      "copyDetails": "Copia dettagli"
     },
     "lookSteps": {
       "slackThread": "un thread Slack",
@@ -29389,7 +29451,7 @@
       "startAConversationWithThisGroupMentionBots": "Inizia una conversazione con questo gruppo. Menziona i bot con @Nome o @everyone.",
       "repliesValue": "Risposte: {{value0}}",
       "repliesPrefix": "Risposte:",
-      "whoAnswers": "Chi risponde ai tuoi messaggi",
+      "whoAnswers": "Chi risponde per impostazione predefinita",
       "peerAsked": "{{from}} ha chiesto a {{to}}",
       "peerTold": "{{from}} ha detto a {{to}}",
       "peerFollowedUp": "{{bot}} ha scritto di nuovo",
@@ -29465,7 +29527,8 @@
       "notStarted": "Non avviato",
       "continuedInNextMessage": "Continuata con il tuo messaggio successivo",
       "renameThreadNeedsHostUpdate": "Aggiorna Orca su {{host}} per rinominare i thread.",
-      "claimWindowFailed": "Impossibile aggiungere questo gruppo a questa finestra."
+      "claimWindowFailed": "Impossibile aggiungere questo gruppo a questa finestra.",
+      "needsTwo": "Crea almeno due bot per avviare un gruppo."
     },
     "google": {
       "file": {
@@ -29691,7 +29754,6 @@
       "removePath": "Rimuovi {{name}}",
       "sendStep": "Invia questo messaggio al tuo vecchio bot",
       "copied": "Copiato",
-      "seeMessage": "Vedi il messaggio",
       "addStep": "Aggiungi la cartella che ha creato",
       "replyLabel": "La sua risposta",
       "rowDetail": "{{kind}} di {{app}}",
@@ -29700,7 +29762,8 @@
       "importing": "Importazione…",
       "fromExport": "Da un’esportazione",
       "back": "Indietro",
-      "chooseExport": "Scegli una cartella o trascina qui i file esportati."
+      "chooseExport": "Scegli una cartella o trascina qui i file esportati.",
+      "preview": "Anteprima"
     },
     "composio": {
       "connectedAs": "Connesso come {{label}}",
@@ -30317,7 +30380,6 @@
       "flagOnLine": "{{flag}} alla riga {{line}}",
       "all": "Tutti",
       "memoryLimit": "Fino a {{count}} file",
-      "linkCopied": "Link copiato",
       "webhookNotShared": "Webhook · non condiviso",
       "commandNotShared": "Comando · non condiviso",
       "fileLinkNotShared": "Contiene un link simbolico o un hard link · non condiviso",
@@ -30723,7 +30785,6 @@
       "createBotToConnect": "Crea un bot su {{host}} per connettere questo.",
       "botWorkspaceUnavailable": "L’area di lavoro di questo agente al momento non è disponibile qui, quindi la pagina non può aprirsi al suo interno.",
       "signIn": {
-        "copied": "Link copiato.",
         "copyLink": "Copia link",
         "cancel": "Annulla",
         "again": "Accedi di nuovo su {{host}}",
@@ -30781,7 +30842,6 @@
       "onHost": "su {{host}}",
       "title": "Chat",
       "search": "Cerca chat e worker",
-      "empty": "Qui compaiono chat parallele, thread di Slack e Linear ed esecuzioni di automazioni, ciascuna con i worker che avvia.",
       "home": "Chat principale",
       "handedOverInline": "passata",
       "fromClosedChatInline": "da chat chiusa",
@@ -30815,7 +30875,8 @@
         "you": "Tu",
         "everyone": "Tutti"
       },
-      "kindConnector": "Chat {{source}}"
+      "kindConnector": "Chat {{source}}",
+      "emptyHint": "Qui appariranno le nuove chat, le esecuzioni delle automazioni e i relativi worker."
     },
     "cloudSignIn": {
       "automationScheduledOnly": "Viene eseguita solo secondo la pianificazione: i suoi eventi sono in pausa finché sei disconnesso da Orca",
@@ -30848,7 +30909,6 @@
       "homeTitle": "Home"
     },
     "settingsView": {
-      "pathCopied": "Percorso copiato",
       "computerOnHostFoot": "I suoi connettori, strumenti e file si trovano su {{host}}. Le impostazioni di tutti i bot di {{host}} sono in Impostazioni › Bot.",
       "computerFoot": "I suoi connettori, strumenti e file si trovano su questo computer.",
       "pairedServer": "Server associato · esegue chat, strumenti e automazioni di questo bot",
@@ -30877,12 +30937,10 @@
       "accountChecking": "Verifica…",
       "noHome": "Impossibile aprire qui l’anima e la memoria di {{name}}. Restano nella sua cartella in {{path}}.",
       "unreadOffline": "{{file}} si apre quando {{host}} torna disponibile.",
-      "items": "Elementi",
       "itemsStale": {
         "days": "{{days}} giorni",
         "never": "Mai",
-        "title": "Segna gli elementi come fermi dopo",
-        "shortTitle": "Fermi dopo"
+        "title": "Segna gli elementi come fermi dopo"
       },
       "memoryFiles_one": "{{count}} file",
       "memoryFiles_other": "{{count}} file",
@@ -30901,8 +30959,6 @@
       "shareAction": "Condividi",
       "sharingOn": "Attivo",
       "project": "Progetto",
-      "boundProject": "Progetto associato",
-      "boundProjectDetail": "Facoltativo. Lascia vuoto per mantenere questo bot come bot di una cartella autonoma.",
       "standaloneBot": "Nessuno (autonomo)",
       "secretGrantDetail": "Consenti a questo bot di usare questo segreto del progetto durante le esecuzioni approvate dal proprietario."
     },
@@ -31015,13 +31071,13 @@
         "needsYou": "Niente ti aspetta.",
         "title": "Ancora nessun elemento",
         "short": "Ancora nessun elemento. Quando {{bot}} si occupa di qualcosa, compare qui.",
-        "person": "Nessun elemento da {{name}}."
+        "person": "Nessun elemento da {{name}}.",
+        "openHome": "Apri la Home Chat"
       },
       "field": {
         "chat": "Chat",
         "description": "descrizione",
         "doneMeans": "Criterio di completamento",
-        "doneMeansLower": "criterio di completamento",
         "title": "titolo",
         "assignee": "Assegnatario"
       },
@@ -31180,11 +31236,11 @@
       },
       "readMoreClosedFailed": "Impossibile leggere altri elementi Chiusi",
       "wait": {
-        "titleOne": "Cosa sta aspettando {{title}}?",
         "titleMany": "Cosa stanno aspettando {{count}} elementi?",
         "placeholder": "In attesa di",
         "keep": "Annulla",
-        "confirm": "Imposta In attesa"
+        "confirm": "Imposta In attesa",
+        "title": "Che cosa sta aspettando questo elemento?"
       },
       "chatDeletedFallback": "La chat originale è stata eliminata. Apre la chat principale.",
       "assignee": {
@@ -31202,7 +31258,6 @@
       "pausedMatches_one": "{{count}} risultato in pausa",
       "pausedMatches_other": "{{count}} risultati in pausa",
       "showPaused": "Mostra bot in pausa",
-      "show": "Mostra",
       "matchCount_one": "{{count}} risultato",
       "matchCount_other": "{{count}} risultati",
       "announcement": "{{matches}}. {{paused}}"
@@ -31472,7 +31527,9 @@
       "deleteDescription": "Le loro cartelle restano sul disco, con anima e memoria: {{names}}.",
       "deleteConfirm_one": "Elimina {{count}} bot",
       "deleteConfirm_other": "Elimina {{count}} bot",
-      "andMore": "{{names}} e altri {{count}}"
+      "andMore": "{{names}} e altri {{count}}",
+      "muteCount": "Silenzia le notifiche per {{count}}",
+      "unmuteCount": "Riattiva le notifiche per {{count}}"
     },
     "discord": {
       "connect": {
@@ -31658,9 +31715,57 @@
       "footnote": "I messaggi Slack non cambiano. Puoi modificare l’opzione in Impostazioni › Bot.",
       "usePrevious": "Usa il precedente",
       "keepNew": "Mantieni il nuovo predefinito"
+    },
+    "folders": {
+      "none": "Nessuna cartella",
+      "invalid": "Cartella dei bot non valida",
+      "new": "Nuova cartella",
+      "rename": "Rinomina cartella",
+      "icon": "Cambia icona",
+      "add": "Aggiungi bot o chat di gruppo",
+      "delete": "Elimina cartella",
+      "keep": "Vuoi eliminare “{{name}}”? Bot e chat di gruppo tornano al livello principale. Tutte le conversazioni vengono conservate.",
+      "moveInto": "Sposta gli elementi selezionati in “{{name}}”.",
+      "moveCount": "Sposta la selezione in una nuova cartella ({{count}}).",
+      "explain": "Le cartelle organizzano la barra laterale solo su questo dispositivo.",
+      "name": "Nome cartella",
+      "conflict": "Questo nome è già in uso.",
+      "stale": "Impossibile applicare la modifica. Riapri la cartella e riprova.",
+      "moveSelected": "Sposta ({{count}})",
+      "create": "Crea cartella",
+      "noColor": "Nessun colore",
+      "missing": "La cartella di destinazione non esiste più.",
+      "useColor": "Usa {{color}} come colore della cartella",
+      "chooseColor": "Scegli un colore personalizzato per la cartella",
+      "customColor": "Colore personalizzato della cartella: {{color}}",
+      "dropReplace": "Trascina o fai clic per sostituire l’immagine",
+      "dropImage": "Trascina un’immagine o fai clic per sceglierla",
+      "imageError": "Impossibile caricare questa immagine. Prova un altro file.",
+      "formats": "PNG, JPEG o WebP, fino a 10 MB",
+      "local": "Questo computer",
+      "find": "Cerca bot e chat di gruppo",
+      "noMatches": "Nessun risultato",
+      "noMore": "Nessun altro bot o chat di gruppo disponibile.",
+      "move": "Sposta nella cartella",
+      "up": "Sposta in alto",
+      "down": "Sposta in basso",
+      "one": "1 richiede il tuo intervento",
+      "many": "{{count}} richiedono il tuo intervento",
+      "options": "Opzioni per {{name}}",
+      "newChat": "Nuova chat di gruppo",
+      "createMenu": "Nuovo bot, chat di gruppo o cartella",
+      "saveFailed": "Impossibile salvare le cartelle dei bot su questo dispositivo.",
+      "incomplete": "Impossibile caricare alcune decisioni in sospeso.",
+      "openFailed": "Impossibile aprire questa decisione.",
+      "last": "Ultima decisione in questa cartella",
+      "unavailable": "Nessuna decisione in sospeso disponibile.",
+      "activity": "Mostra attività",
+      "loadFailed": "Impossibile caricare le decisioni in sospeso."
     }
   },
   "plugins": {
+    "catalogWindowsGitMissing": "Orca non trova Git su Windows. Git in WSL da solo non basta. Installa Git for Windows o aggiungi Git al PATH di Windows, poi riavvia Orca e aggiorna.",
+    "catalogGitMissing": "Orca non trova Git. Installa Git su questo computer o aggiungilo al PATH, poi riavvia Orca e aggiorna.",
     "requiredFailures": {
       "toast": "Impossibile installare un plugin obbligatorio",
       "open": "Apri Plugin",
