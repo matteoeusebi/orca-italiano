@@ -1183,7 +1183,8 @@
         "gitBlameToggleDescription": "Mostra chi ha modificato per ultimo la riga corrente e quando. Fai clic per aprire il commit.",
         "antigravityToggleDescription": "Utilizzo dell’abbonamento per l’area di lavoro attiva.",
         "deepseekToggleDescription": "Saldo API prepagato.",
-        "copilotToggleDescription": "Crediti IA rimanenti sul tuo account Copilot CLI."
+        "copilotToggleDescription": "Crediti IA rimanenti sul tuo account Copilot CLI.",
+        "mistralVibeToggleDescription": "Budget mensile dalla CLI di Vibe."
       },
       "menuBarIcon": {
         "description": "Accedi a Orca e controlla le attività dalla barra dei menu di macOS.",
@@ -3016,7 +3017,8 @@
           "downloadTitle": "Download del runtime Bun AOT",
           "disableDesc": "Al riavvio Orca tornerà al runtime standard di Electron per i processi ausiliari.",
           "readyDesc": "Riavvia Orca per avviare gli helper in background con il runtime Bun AOT compilato.",
-          "downloadDesc": "Download del binario helper Bun AOT nativo per il tuo computer. Puoi annullare quando vuoi per restare sul runtime standard."
+          "downloadDesc": "Download del binario helper Bun AOT nativo per il tuo computer. Puoi annullare quando vuoi per restare sul runtime standard.",
+          "pausedTitle": "Runtime Bun AOT in pausa"
         },
         "verifying": "Verifica del checksum…",
         "stalled": "Download bloccato: nessun dato ricevuto da {{seconds}} s.",
@@ -3033,7 +3035,11 @@
           "memory": "memoria",
           "performance": "prestazioni",
           "startup": "avvio"
-        }
+        },
+        "bundledCopy": "Esegui i processi ausiliari in background con il runtime nativo Bun AOT incluso per avviarli più rapidamente e usare meno memoria. Riavvia per applicare la modifica. Disattiva per tornare a Electron.",
+        "killSwitched": "Una regola di sicurezza remota ha messo in pausa il runtime. Orca userà il runtime Electron standard.",
+        "disabledAfterFailure": "Il runtime è in pausa per questa versione perché un processo ausiliario non si è avviato. Riattivalo per riprovare.",
+        "stayOnStandard": "Mantieni il runtime standard"
       },
       "slackQuestionCards": {
         "title": "Schede domanda su Slack per i bot",
@@ -4767,7 +4773,6 @@
         "ba8e329d92": "Segna come non visto",
         "3f79ffc8b7": "Apri i dettagli della PR per vedere i revisori attuali.",
         "5c1c973855": "Rimuovi revisore",
-        "commentTooLarge": "Il commento è troppo lungo per essere inviato in sicurezza.",
         "timeline": {
           "someone": "qualcuno",
           "activity": "Attività",
@@ -4876,7 +4881,6 @@
         "3a051b8ade": "Elemento di lavoro",
         "32f8bef818": "Nessun output nel log.",
         "4168eb2c51": "Risolvi",
-        "commentTooLarge": "Il commento è troppo lungo per essere inviato in sicurezza.",
         "gitlabActionFailed": "Azione GitLab non riuscita.",
         "approvalsRemainingOfRequired_one": "Manca {{count}} approvazione su {{required}} richieste",
         "approvalsRemainingOfRequired_other": "Mancano {{count}} approvazioni su {{required}} richieste",
@@ -4907,8 +4911,7 @@
         "fa132c8aed": "Impossibile aggiungere il commento.",
         "ea21952aa3": "Impossibile aggiornare la issue Jira.",
         "666cfdd835": "Sconosciuto",
-        "ef21405c6d": "Issue Jira",
-        "commentTooLarge": "Il commento è troppo lungo per essere inviato in sicurezza."
+        "ef21405c6d": "Issue Jira"
       },
       "Landing": {
         "f9eaa9e12d": "Aggiungi progetto",
@@ -5030,7 +5033,6 @@
         "39883467f4": "Issue Linear",
         "fda549766e": "{{value0}} per commentare",
         "d71cd3003e": "+ Assegnatario",
-        "commentTooLarge": "Il commento è troppo lungo per essere inviato in sicurezza.",
         "openAttachedWorkspace": "Apri l’area di lavoro collegata alla issue",
         "openWorkspace": "Apri area di lavoro",
         "moreWorkspaceActions": "Altre azioni sull’area di lavoro della issue",
@@ -5252,7 +5254,6 @@
         "19628e058d": "Impossibile aggiungere il commento di revisione.",
         "56ec6eafb7": "Apri i dettagli della PR per vedere i revisori attuali.",
         "7f964a365a": "Rimuovi revisore",
-        "commentTooLarge": "Il commento è troppo lungo per essere inviato in sicurezza.",
         "checkActionRequiredHint": "Richiede un’azione manuale su GitHub (ad es. approvare l’esecuzione) per sbloccare il merge.",
         "6b1d5ee3e4": "Nessun dettaglio in linea disponibile per questo controllo.",
         "e04c027d98": "Impossibile caricare i dettagli del controllo.",
@@ -5922,8 +5923,7 @@
                 "c3e829b4d9": "Salva",
                 "463d030ae4": "Elimina",
                 "8564f58542": "Modifica",
-                "5f104bf855": "Ancora nessun commento.",
-                "commentTooLarge": "Il commento è troppo lungo per essere inviato in sicurezza."
+                "5f104bf855": "Ancora nessun commento."
               },
               "LabelsEditor": {
                 "34dd57d6c8": "Caricamento…",
@@ -7144,7 +7144,8 @@
             "claudeUseMultiKindTooltip_one": "Usa 1 reset su {{count}}",
             "claudeUseMultiKindTooltip_other": "Usa 1 reset su {{count}}",
             "claudeLimitResetsAvailable_one": "{{count}} reset disponibile",
-            "claudeLimitResetsAvailable_other": "{{count}} reset disponibili"
+            "claudeLimitResetsAvailable_other": "{{count}} reset disponibili",
+            "mistralVibeUsageMenu": "Utilizzo di Mistral Vibe"
           },
           "StatusBarUsageEmptyCta": {
             "828c764a79": "Connetti un account",
@@ -7378,7 +7379,13 @@
             },
             "rateLimitResetsAvailable_one": "{{count}} reset disponibile",
             "rateLimitResetsAvailable_other": "{{count}} reset disponibili",
-            "remoteOwnerManagedByDesktop": "Gli account di {{server}} sono gestiti dal suo desktop host."
+            "remoteOwnerManagedByDesktop": "Gli account di {{server}} sono gestiti dal suo desktop host.",
+            "mistralVibe": {
+              "refresh": {
+                "label": "Esegui Vibe per aggiornare",
+                "message": "Esegui vibe in un terminale sul computer su cui gira Orca, attendi che si avvii e riprova ad aggiornare l’utilizzo."
+              }
+            }
           },
           "SshTargetStatusRow": {
             "sshHost": "Host SSH"
@@ -12261,7 +12268,11 @@
                 "github": "github",
                 "aic": "crediti ia"
               }
-            }
+            },
+            "mistralVibeUsage": "Utilizzo di Mistral Vibe",
+            "mistralVibeUsageDescription": "Mostra il budget mensile di Mistral Vibe nella barra di stato.",
+            "mistral": "mistral",
+            "vibe": "vibe"
           }
         },
         "auto": {
@@ -19214,7 +19225,6 @@
             "2b3ce6d394": "Annulla",
             "e05063cfc1": "Riga {{value0}}",
             "c845170b3b": "Righe {{value0}}-{{value1}}",
-            "commentTooLarge": "Il commento è troppo lungo per essere inviato in sicurezza.",
             "f6c449191e": "Aggiungi una nota per l’IA",
             "5fa4bfebaa": "Aggiungi nota",
             "5e9b3d0c2e": "Aggiunta..."
@@ -22347,7 +22357,8 @@
         "notSavedYet": "{{agent}} non ha ancora salvato questa conversazione. Riprova dopo la sua risposta.",
         "terminalChanged": "Il terminale in cui è in esecuzione {{agent}} è cambiato prima della chiusura, quindi Orca lo ha lasciato aperto. Riprova.",
         "terminalExitUnproven": "Orca ha chiuso il terminale di {{agent}} ma non ha potuto confermarne l’arresto, quindi la chat non si è aperta. Controlla la connessione all’host, poi apri la conversazione da Cronologia sessioni.",
-        "resumeFailed": "{{agent}} non è riuscito a continuare nella chat. Controlla questo terminale e la connessione all’host, poi riprova."
+        "resumeFailed": "{{agent}} non è riuscito a continuare nella chat. Controlla questo terminale e la connessione all’host, poi riprova.",
+        "workerTaskOpen": "Questo terminale ha ancora un’attività del worker aperta. Riprova quando l’attività è conclusa."
       },
       "state": {
         "loading": {
@@ -23915,6 +23926,9 @@
           "hostUnreachable": "Orca non è riuscito a confermare che l’host di questa chat possa salvare i nomi. Riprova quando è connesso.",
           "windowOnly": "Rinominata solo in questa finestra",
           "windowOnlyUnavailable": "Il salvataggio dei nomi delle chat non è disponibile su questo host o le versioni di Orca sono incompatibili, quindi le altre finestre e gli altri dispositivi mantengono il vecchio nome."
+        },
+        "chatTab": {
+          "newChat": "Nuova chat"
         }
       }
     },
@@ -23955,7 +23969,8 @@
           "botWorkActiveBlocker": "Lavoro del bot attivo",
           "botWorkspaceSharedBlocker": "Serve a un bot",
           "botStorageUnverifiedBlocker": "Stato del bot non verificato",
-          "openPrBlocker": "Pull request aperta"
+          "openPrBlocker": "Pull request aperta",
+          "wslStoppedBlocker": "Distribuzione WSL non disponibile"
         },
         "review": {
           "title": "Rivedi aree di lavoro",
@@ -23980,7 +23995,8 @@
           "mainCheckout": "Impossibile eliminare il checkout principale del progetto.",
           "uncommittedFiles_one": "{{count}} file senza commit",
           "uncommittedFiles_other": "{{count}} file senza commit",
-          "couldntCheck": "Impossibile verificare le modifiche"
+          "couldntCheck": "Impossibile verificare le modifiche",
+          "wslStopped": "Impossibile verificare lo stato Git finché la distribuzione WSL non è disponibile."
         },
         "selectAll": {
           "all": "Seleziona tutte ({{count}})"
@@ -24419,7 +24435,9 @@
             "save": "Salva"
           },
           "saveFailed": "Impossibile salvare la pulizia con IA.",
-          "noAgent": "Nessun agente può eseguire la pulizia con IA. Scegline uno qui sotto.",
+          "noAgent": "Scegli un agente disponibile qui sotto.",
+          "defaultUnavailable": "L’agente predefinito non è disponibile. La tua selezione resta invariata.",
+          "missingCommand": "Inserisci un comando personalizzato o scegli un altro agente.",
           "title": "Pulizia",
           "label": "Pulizia con IA",
           "description": "Invia testo, mai audio, a {{agent}} per correggere punteggiatura, numeri e correzioni vocali.",
@@ -25416,6 +25434,9 @@
     },
     "pull": {
       "pending": "Pull…"
+    },
+    "summaryOnly": {
+      "viewOnProvider": "I dettagli dei controlli e i commenti sono disponibili su {{provider}}."
     }
   },
   "newWorkspace": {
@@ -25429,7 +25450,8 @@
       "selected_other": "{{count}} di {{total}}",
       "selected_one": "{{count}} di {{total}}",
       "selected": "{{count}} di {{total}}"
-    }
+    },
+    "memberOnOtherFilesystem": "“{{member}}” è su {{memberPlace}}, mentre la cartella di quest’area di lavoro è su {{rootPlace}}, dove il checkout non funzionerebbe. Nelle impostazioni del progetto scegli una cartella dell’area di lavoro su {{memberPlace}} oppure escludi “{{member}}”, poi riprova."
   },
   "sourceControl": {
     "sectionAgentStarted": "Avviato in {{value0}}",
@@ -25609,6 +25631,8 @@
       },
       "enableSourceControlAi": "Attiva l’IA per il controllo del codice sorgente in Impostazioni -> Git.",
       "chooseBaseBranch": "Scegli un branch base prima di generare.",
+      "savedDraftRepo": "Bozza precedente salvata per questo repository.",
+      "savedDraftGlobal": "Bozza precedente salvata come impostazione predefinita globale.",
       "savedCommitRecipeRepo": "Ricetta per i messaggi di commit salvata per questo repository.",
       "savedCommitRecipeGlobal": "Ricetta per i messaggi di commit salvata come predefinita globale.",
       "savedReviewRecipeRepo": "Ricetta per le revisioni ospitate salvata per questo repository.",
@@ -26580,6 +26604,27 @@
       "unsupportedSignIn": "L’utilizzo si vede solo per gli accessi con Google",
       "oldAgy": "Aggiorna agy per leggere l’utilizzo di questo account",
       "notReadInactive": "Si aggiorna quando questo account è attivo"
+    },
+    "mistralVibe": {
+      "title": "Mistral Vibe",
+      "description": "Mostra il budget mensile di Vibe Code usando lo stesso accesso della CLI di Vibe.",
+      "docs": "Documentazione della CLI di Vibe",
+      "loading": "Caricamento…",
+      "signedIn": "Accesso effettuato",
+      "disabled": "Il monitoraggio dell’utilizzo è disattivato. Attiva Mistral Vibe e la relativa voce nella barra di stato per vedere l’utilizzo.",
+      "notSignedIn": "Accesso a Mistral Vibe non effettuato",
+      "signInHint": "Esegui vibe e accedi oppure imposta MISTRAL_API_KEY sull’host, poi aggiorna l’utilizzo.",
+      "refresh": "Aggiorna utilizzo",
+      "monthlyTitle": "Budget mensile usato",
+      "resets": "Si azzera {{when}}",
+      "searchTitle": "Utilizzo di Mistral Vibe",
+      "searchDescription": "Budget mensile di Vibe Code rilevato tramite l’accesso alla CLI di Vibe o MISTRAL_API_KEY.",
+      "source": {
+        "env": "Chiave API da MISTRAL_API_KEY",
+        "dotenv": "Chiave API dal file .env di Vibe",
+        "keyring": "Chiave API salvata da Vibe nel portachiavi di sistema",
+        "oidc": "Accesso a Vibe dal browser"
+      }
     }
   },
   "fileSearch": {
@@ -27391,6 +27436,10 @@
       "remove": "Rimuovi da Orca…",
       "refusal": "I progetti in {{distro}} aperti da Windows sono offline. Spostali sull’host {{distro}}, oppure rimuovili da Orca.",
       "driveRefusal": "I progetti su unità Windows aperti tramite {{distro}} sono offline. Aprili dal loro percorso sull’unità Windows oppure rimuovili da Orca.",
+      "driveProjectRefusal": "Quest’area di lavoro si trova in {{distro}}, che Orca non apre più da Windows. Rimuovila da Orca (i file restano in {{distro}}) oppure aprila da un terminale WSL.",
+      "hostRefusal": "Orca non può aprire quest’area di lavoro sul computer host finché {{distro}} è offline su quel computer. Rimuovila da Orca su quel computer.",
+      "workspaceTitle": "Offline: in {{distro}}",
+      "workspaceWhy": "Orca non apre più da Windows le cartelle in WSL. Rimuovi l’area di lavoro da Orca (i file restano in WSL) oppure aprila da un terminale WSL.",
       "folderRestartWhy": "Gli host WSL sono disattivati. Riavvia Orca per riaprire le aree di lavoro di queste cartelle da Windows oppure rimuovile da Orca. I tuoi file restano dove sono.",
       "restartWhy": "Gli host WSL sono disattivati. Riavvia Orca per riaprire questo progetto da Windows oppure rimuovilo da Orca. I tuoi file restano dove sono.",
       "folderWsl1": "{{distro}} usa WSL 1, che non può eseguire un host Orca. Convertilo con {{command}}, poi sposta queste aree di lavoro di cartella sul suo host, o rimuovile da Orca.",
@@ -27821,7 +27870,8 @@
     },
     "offline": {
       "wslWorktrees": "Git in WSL ha creato queste aree di lavoro fuori da un’unità Windows, quindi Git per Windows non può usarle: {{paths}}. Puoi rimuovere questo progetto da Orca. I tuoi file restano dove sono.",
-      "projectSplit": "Il progetto include anche un repository che non si trova su un’unità Windows, quindi Orca non può aprirlo da {{drivePath}}. Puoi rimuoverlo da Orca. I tuoi file restano dove sono.",
+      "projectSplit": "Questo progetto include un altro repository che Orca non può aprire insieme al resto da {{drivePath}}. Puoi rimuovere il progetto da Orca. I tuoi file restano dove sono.",
+      "projectSplitNamed": "Orca non può aprire l’intero progetto da {{drivePath}}. Il progetto include anche {{paths}}, che Orca non apre tramite {{distro}}. Rimuovi da Orca i repository elencati per aprire il resto da {{drivePath}}, oppure rimuovi il progetto. I tuoi file restano dove sono.",
       "mixed": "Alcune cartelle del progetto si trovano in WSL anziché su un’unità Windows, quindi Orca non può aprirlo da {{drivePath}}. Puoi rimuoverlo da Orca. I tuoi file restano dove sono.",
       "notDriveMount": "In {{distro}}, questa cartella non è montata da {{drivePath}}, quindi Orca non può aprirla da quel percorso. Puoi rimuoverla da Orca. I tuoi file restano dove sono."
     },
@@ -31212,7 +31262,6 @@
         "links": "Link",
         "showLess": "Mostra meno",
         "showMore": "Mostra di più",
-        "subWhere": "Elemento {{number}} · {{chat}}",
         "showEarlier": "Mostra precedenti",
         "next": "Elemento successivo",
         "previous": "Elemento precedente",
@@ -31288,7 +31337,12 @@
         "pick": "Assegnatario: {{name}}",
         "paused": "In pausa"
       },
-      "commentTextLimit": "Un commento può contenere fino a {{max}} caratteri. Accorcialo e riprova."
+      "commentTextLimit": "Un commento può contenere fino a {{max}} caratteri. Accorcialo e riprova.",
+      "search": {
+        "label": "Cerca elementi",
+        "placeholder": "Cerca elementi…",
+        "noMatches": "Nessun elemento corrisponde a “{{query}}”."
+      }
     },
     "search": {
       "open": "Cerca bot",
@@ -32627,6 +32681,8 @@
     "folderLinkUpdateRequired": "Aggiorna Orca su questo host per collegare progetti basati su cartelle."
   },
   "forms": {
+    "commentLeadingWhitespace": "Rimuovi gli spazi in eccesso o le righe vuote all’inizio del commento.",
+    "positiveInteger": "Inserisci un numero intero maggiore di zero.",
     "required": "Questo campo è obbligatorio.",
     "port": "Inserisci una porta da 1 a 65535."
   },
@@ -32675,5 +32731,9 @@
     "agentIcon": "Icona dell’agente",
     "timestamp": "Ora dell’ultima attività",
     "status": "Indicatore di stato"
+  },
+  "repoBaseRefPicker": {
+    "wslDistroStopped": "La distribuzione WSL '{{distro}}' non è in esecuzione.",
+    "startAndRetry": "Avvia e riprova"
   }
 }
