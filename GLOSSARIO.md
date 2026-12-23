@@ -80,6 +80,7 @@ Queste regole valgono per ogni stringa di `locales/it.json`. Chi traduce o corre
 | task / Tasks | attività / Attività |
 | board | bacheca |
 | terminal | terminale |
+| lid (portatile) | schermo («chiudere lo schermo»), mai «coperchio» |
 | clipboard | appunti |
 | profile | profilo |
 | device | dispositivo |

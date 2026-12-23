@@ -12038,7 +12038,7 @@
             "845ad9128a": "alimentazione",
             "48f84d10f1": "in esecuzione",
             "affbf130f6": "al lavoro",
-            "0d1c334987": "coperchio",
+            "0d1c334987": "schermo",
             "ff8de8a2ad": "schermo",
             "6984d4291a": "stato",
             "13b20636a6": "in attesa",
@@ -13767,12 +13767,12 @@
         },
         "agent-awake-copy": {
           "modeTitle": "Mantieni il computer attivo",
-          "modeDescriptionWindows": "La modalità Agente impedisce la sospensione mentre gli agenti lavorano. Le impostazioni di alimentazione decidono cosa succede quando chiudi il coperchio.",
-          "modeDescriptionMac": "La modalità Agente impedisce la sospensione per inattività mentre gli agenti lavorano. Tieni aperto il coperchio.",
-          "modeDescriptionDefault": "La modalità Agente impedisce la sospensione mentre gli agenti lavorano, anche con il coperchio chiuso se le impostazioni di alimentazione lo consentono.",
-          "lidNoteWindows": "La chiusura del coperchio segue le impostazioni di alimentazione del dispositivo.",
-          "lidNoteMac": "Chiudere il coperchio mette comunque questo Mac in sospensione.",
-          "lidNoteDefault": "Orca richiede che questo dispositivo rimanga attivo con il coperchio chiuso, se le impostazioni di alimentazione lo consentono."
+          "modeDescriptionWindows": "La modalità Agente impedisce la sospensione mentre gli agenti lavorano. Le impostazioni energetiche decidono cosa succede quando chiudi lo schermo.",
+          "modeDescriptionMac": "La modalità Agente impedisce la sospensione per inattività mentre gli agenti lavorano. Tieni aperto lo schermo.",
+          "modeDescriptionDefault": "La modalità Agente impedisce la sospensione mentre gli agenti lavorano, anche a schermo chiuso se le impostazioni energetiche lo consentono.",
+          "lidNoteWindows": "La chiusura dello schermo segue le impostazioni di alimentazione del dispositivo.",
+          "lidNoteMac": "Chiudere lo schermo mette comunque questo Mac in sospensione.",
+          "lidNoteDefault": "Orca richiede che questo dispositivo resti attivo a schermo chiuso se le impostazioni energetiche lo consentono."
         },
         "agent-status-hooks-copy": {
           "7707c15abb": "Hook di stato degli agenti",
