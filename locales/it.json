@@ -278,9 +278,9 @@
         "needsAttention_one": "{{count}} agente richiede attenzione",
         "needsAttention_other": "Tutti i {{count}} agenti richiedono attenzione"
       },
-      "idleChildCount": "Inattivi: {{count}}",
-      "hideIdleChildren": "Nascondi agenti figli inattivi: {{count}}",
-      "showIdleChildren": "Mostra agenti figli inattivi: {{count}}"
+      "idleChildCount": "{{count}} inattivi",
+      "hideIdleChildren": "Nascondi {{count}} agenti figli inattivi",
+      "showIdleChildren": "Mostra {{count}} agenti figli inattivi"
     },
     "cardProperties": {
       "agentModel": "Modello dell’agente",
@@ -338,9 +338,9 @@
       "inAnotherWindow": "In un’altra finestra",
       "inOtherWindows": "In altre finestre",
       "aggregateNeedsYou": "{{count}} in attesa di te",
-      "aggregateFailed": "Non riusciti: {{count}}",
+      "aggregateFailed": "{{count}} non riusciti",
       "aggregateWorking": "{{count}} al lavoro",
-      "aggregateDone": "Completati: {{count}}"
+      "aggregateDone": "{{count}} completati"
     },
     "windowMenu": {
       "openInNewWindow": "Apri in una nuova finestra",
@@ -592,7 +592,7 @@
       "title": "Cronologia",
       "today": "Oggi",
       "yesterday": "Ieri",
-      "showMore": "Mostra altro (rimanenti: {{count}})"
+      "showMore": "Mostra altro ({{count}} rimanenti)"
     },
     "viewport": {
       "mobile-s": "Mobile S — 320 × 568",
@@ -847,8 +847,8 @@
         "cookiesCount_other": "{{count}} cookie importati",
         "historyCount_one": "{{count}} pagina importata",
         "historyCount_other": "{{count}} pagine importate",
-        "extensionsCount": "Installate: {{count}}",
-        "extensionsAlready": "già installate: {{count}}"
+        "extensionsCount": "{{count}} installate",
+        "extensionsAlready": "{{count}} già installate"
       },
       "cookieWarning": {
         "undecryptable": "Impossibile decifrare {{count}} cookie. Prova a chiudere il browser o a importare un file di cookie.",
@@ -966,7 +966,7 @@
         "refreshed_other": "{{count}} siti aggiornati da {{source}}",
         "keptChanged_one": "{{count}} sito modificato in Orca è stato mantenuto: {{sites}}",
         "keptChanged_other": "{{count}} siti modificati in Orca sono stati mantenuti: {{sites}}",
-        "moreSites": "{{sites}} (+{{count}})",
+        "moreSites": "{{sites}} +{{count}} altri",
         "refreshTheseToo": "Aggiorna anche questi",
         "upToDate": "Già aggiornato",
         "sourceMissingTitle": "{{source}} non è stato trovato",
@@ -1387,11 +1387,11 @@
         "removeNever": "Rimuovi",
         "importBlockedByTeam": "L’importazione delle password è disattivata dal tuo team.",
         "importFailed": "Impossibile importare le password",
-        "importDuplicates": "già salvate: {{count}}",
-        "importConflicts": "mantenute perché è salvata una password diversa: {{count}}",
+        "importDuplicates": "{{count}} già salvate",
+        "importConflicts": "{{count}} mantenute perché è salvata una password diversa",
         "importInvalid_one": "{{count}} riga illeggibile",
         "importInvalid_other": "{{count}} righe illeggibili",
-        "importUndecryptable": "protette dal browser: {{count}}; esporta invece un CSV dal browser",
+        "importUndecryptable": "{{count}} protette dal browser; esporta invece un CSV dal browser",
         "imported_one": "{{count}} password importata",
         "imported_other": "{{count}} password importate",
         "deleteAllConfirmDescription": "Tutte le password, le note e i siti esclusi dal salvataggio nel profilo {{profile}} vengono eliminati definitivamente. L’operazione non si può annullare.",
@@ -2036,7 +2036,7 @@
         "wontStart": "Non si avvia",
         "remove": "Rimuovi",
         "fromYoursOpen": "{{count}} dal tuo {{agent}}",
-        "fromYours": "{{count}} in più dal tuo {{agent}}",
+        "fromYours": "Altri {{count}} dal tuo {{agent}}",
         "readOnly": "Qui in sola lettura. Modificali in {{agent}}.",
         "plugin": "Plugin",
         "title": "Strumenti",
@@ -2113,7 +2113,7 @@
         "own": "Skill proprie di {{bot}}",
         "ownNone": "Ancora nessuna skill propria.",
         "ownShort": "Skill proprie",
-        "showMore": "Mostra altro ({{count}})",
+        "showMore": "Mostra altre {{count}}",
         "notLoaded": "Nessun agente la carica",
         "searchList": "Cerca skill",
         "noSkillsMatch": "Nessuna skill corrispondente",
@@ -2310,7 +2310,7 @@
       "clear": "Cancella ricerca",
       "results": "Risultati della ricerca nelle impostazioni",
       "noResults": "Nessuna impostazione corrisponde a “{{value0}}”",
-      "moreResults": "{{value0}} in più · continua a digitare per restringere"
+      "moreResults": "Altri {{value0}} · continua a digitare per restringere"
     },
     "voice": {
       "cleanup": {
@@ -2546,7 +2546,7 @@
         "copyNote": "Copia indirizzi e comandi da {{host}}. Le chiavi e gli accessi salvati non vengono copiati.",
         "copied_one": "Copiato {{count}} server da {{host}}",
         "copied_other": "Copiati {{count}} server da {{host}}",
-        "copiedPartial": "Server copiati: {{copied}} su {{total}}, poi si è verificato un errore: {{reason}}",
+        "copiedPartial": "Copiati {{copied}} server su {{total}} prima di un errore: {{reason}}",
         "copyProgress": "Copia dei server da {{host}} ({{done}} di {{total}})… Le chiavi e gli accessi salvati non vengono copiati."
       },
       "addServer": "Aggiungi un server",
@@ -2612,7 +2612,7 @@
         "moved": "{{name}} spostato in Orca",
         "movedMany_one": "Spostato {{count}} server in Orca",
         "movedMany_other": "Spostati {{count}} server in Orca",
-        "movedPartial": "Server spostati: {{moved}} su {{total}}, poi si è verificato un errore: {{reason}}",
+        "movedPartial": "Spostati {{moved}} server su {{total}} prima di un errore: {{reason}}",
         "summary_one": "Trovato {{count}} server in {{agents}}",
         "summary_other": "Trovati {{count}} server in {{agents}}"
       },
@@ -2696,10 +2696,10 @@
         "starred": "Stella aggiunta"
       },
       "servers": {
-        "readyCount": "Pronti: {{value0}}",
+        "readyCount": "{{value0}} pronti",
         "updateAll": "Aggiorna tutti",
         "title": "Server",
-        "otherCount": "Altri: {{value0}}",
+        "otherCount": "{{value0}} altri",
         "confirmOne": "Riavviare {{name}}?",
         "confirmMany": "Riavviare {{count}} server?",
         "liveMayDrop": "Le sessioni attive potrebbero interrompersi.",
@@ -2714,7 +2714,7 @@
         "manualHelpIcon": "Informazioni sull’aggiornamento manuale",
         "howToUpdate": "Come aggiornare",
         "updatingCount": "{{value0}} in aggiornamento",
-        "failedCount": "Non riusciti: {{value0}}",
+        "failedCount": "{{value0}} non riusciti",
         "failed": "Non riuscito"
       },
       "action": {
@@ -3208,7 +3208,7 @@
       "createHint": "Crea worktree da una issue Linear",
       "loadingHint": "Caricamento issue Linear…"
     },
-    "renderCapOverflow": "{{value0}} in più",
+    "renderCapOverflow": "altri {{value0}}",
     "seeMore": "Mostra altro",
     "filter": {
       "emptyTitle": "Nessun risultato corrisponde al filtro attivo",
@@ -3513,7 +3513,7 @@
           "3be0f7df04": "Impossibile aprire la cartella sul runtime selezionato",
           "15cf5319ec": "{{path}} è stato controllato su {{hostName}}, ma quell’host non ha restituito una cartella utilizzabile.",
           "2dcd706774": "Il progetto esiste anche in un altro profilo",
-          "presenceProfileOverflow": "{{names}} (+{{count}})",
+          "presenceProfileOverflow": "{{names}} e altri {{count}}",
           "removeProjectFailed": "Impossibile rimuovere il progetto",
           "wslFilesystemBoundaryTitle": "Questo progetto si trova su un’unità Windows",
           "wslFilesystemBoundaryDescription": "Git per questo progetto viene eseguito in {{distro}}, che accede alle unità Windows tramite il bridge del file system di WSL. Aspettati un git circa 20 volte più lento rispetto a una copia salvata dentro {{distro}}.",
@@ -3898,7 +3898,7 @@
             "openedIpv4Reason": "Un’altra app su questo computer usa localhost:{{port}}."
           }
         },
-        "duplicateProjectMore": "{{firstDetail}} (+{{count}})"
+        "duplicateProjectMore": "{{firstDetail}} (+{{count}} altri)"
       },
       "worktree": {
         "activation": {
@@ -3996,15 +3996,15 @@
         "cookie": {
           "import": {
             "toast": {
-              "undecryptableAppBound": "Impossibile decifrare {{value0}} cookie di questo browser a causa della crittografia legata all’app. Puoi importare i cookie da un file con “Da file…”.",
-              "undecryptableAppBoundMixed": "Impossibile decifrare {{value0}} cookie di questo browser a causa della crittografia legata all’app; non decifrati per un altro motivo: {{value1}}. Puoi importare i cookie da un file con “Da file…”.",
+              "undecryptableAppBound": "Impossibile decifrare {{value0}} cookie di questo browser perché usano la crittografia legata all’app. Puoi importare i cookie da un file con “Da file…”.",
+              "undecryptableAppBoundMixed": "Impossibile decifrare {{value0}} cookie di questo browser perché usano la crittografia legata all’app; altri {{value1}} non sono stati decifrati per un altro motivo. Puoi importare i cookie da un file con “Da file…”.",
               "undecryptableKeyring_one": "Impossibile decifrare {{value0}} cookie perché il portachiavi di sistema non era disponibile. Sblocca il portachiavi di accesso (o installa un provider Secret Service come gnome-keyring) e ripeti l’importazione.",
               "undecryptableKeyring_other": "Impossibile decifrare {{value0}} cookie perché il portachiavi di sistema non era disponibile. Sblocca il portachiavi di accesso (o installa un provider Secret Service come gnome-keyring) e ripeti l’importazione.",
-              "undecryptableKeyringMixed_one": "Impossibile decifrare {{value0}} cookie perché il portachiavi di sistema non era disponibile; non decifrati per un altro motivo: {{value1}}. Sblocca il portachiavi di accesso (o installa un provider Secret Service come gnome-keyring) e ripeti l’importazione.",
-              "undecryptableKeyringMixed_other": "Impossibile decifrare {{value0}} cookie perché il portachiavi di sistema non era disponibile; non decifrati per un altro motivo: {{value1}}. Sblocca il portachiavi di accesso (o installa un provider Secret Service come gnome-keyring) e ripeti l’importazione.",
-              "secretToolMissing": "Impossibile leggere alcuni cookie cifrati di {{browser}} ({{count}}) perché secret-tool non è installato. Installa libsecret-tools (o l’equivalente della tua distribuzione) e ripeti l’importazione.",
-              "cookieKeyLocked": "Impossibile leggere alcuni cookie cifrati di {{browser}} ({{count}}) perché l’accesso al portachiavi di sistema è bloccato o negato. Sblocca il portachiavi di accesso, consenti l’accesso se richiesto e ripeti l’importazione.",
-              "cookieKeyUnavailable": "Impossibile leggere alcuni cookie cifrati di {{browser}} ({{count}}): impossibile leggere la chiave di crittografia dei cookie. Riprova l’importazione, importa i cookie con “Da file…” o accedi direttamente in Orca.",
+              "undecryptableKeyringMixed_one": "Impossibile decifrare {{value0}} cookie perché il portachiavi di sistema non era disponibile; altri {{value1}} non sono stati decifrati per un altro motivo. Sblocca il portachiavi di accesso (o installa un provider Secret Service come gnome-keyring) e ripeti l’importazione.",
+              "undecryptableKeyringMixed_other": "Impossibile decifrare {{value0}} cookie perché il portachiavi di sistema non era disponibile; altri {{value1}} non sono stati decifrati per un altro motivo. Sblocca il portachiavi di accesso (o installa un provider Secret Service come gnome-keyring) e ripeti l’importazione.",
+              "secretToolMissing": "Impossibile leggere {{count}} cookie cifrati di {{browser}} perché secret-tool non è installato. Installa libsecret-tools (o l’equivalente della tua distribuzione) e ripeti l’importazione.",
+              "cookieKeyLocked": "Impossibile leggere {{count}} cookie cifrati di {{browser}} perché l’accesso al portachiavi di sistema è bloccato o negato. Sblocca il portachiavi di accesso, consenti l’accesso se richiesto e ripeti l’importazione.",
+              "cookieKeyUnavailable": "Impossibile leggere {{count}} cookie cifrati di {{browser}}: impossibile leggere la chiave di crittografia dei cookie. Riprova l’importazione, importa i cookie con “Da file…” o accedi direttamente in Orca.",
               "otherUndecryptableCookies_one": "{{count}} altro cookie non è stato decifrato per un altro motivo.",
               "otherUndecryptableCookies_other": "Altri {{count}} cookie non sono stati decifrati per un altro motivo.",
               "undecryptableUnknown_one": "{{value0}} cookie non è stato decifrato ed è stato saltato. Chiudi completamente il browser di origine e riprova l’importazione.",
@@ -5855,7 +5855,7 @@
             "2e26a06c70": "Aggiungi etichetta",
             "36341ffc66": "Assegna",
             "e369bf4fec": "Seleziona",
-            "linkedPullRequestsOverflow": "+{{count}} in più"
+            "linkedPullRequestsOverflow": "+{{count}} altre"
           },
           "ProjectGroupHeader": {
             "82a22d2079": "Attuale",
@@ -6991,7 +6991,7 @@
             "c22ea609fd": "Porte",
             "3a87d54dfb": "Nessuna porta dell’area di lavoro rilevata",
             "c174bbbfed": "Ricerca delle porte dell’area di lavoro...",
-            "2b84c4d11f": "{{value0}} dell’area di lavoro · esterne: {{value1}}",
+            "2b84c4d11f": "{{value0}} dell’area di lavoro · {{value1}} esterne",
             "portsAria_one": "Porte, {{count}} porta dell’area di lavoro",
             "portsAria_other": "Porte, {{count}} porte dell’area di lavoro",
             "portsTooltipWithExternal_one": "Porte — {{count}} porta dell’area di lavoro · {{externalCount}} esterne",
@@ -7129,8 +7129,8 @@
             "claudeResetEffectWeekly": "ricarica subito il suo limite settimanale",
             "claudeResetEffectFable": "riporta al limite settimanale quanto usato in Fable",
             "claudeResetEffectFull": "ricarica subito il suo limite di 5 ore e settimanale",
-            "claudeResetOptionLeft": "Rimasti: {{count}}",
-            "claudeResetOptionLeftUntil": "Rimasti: {{count}} · da usare entro {{date}}",
+            "claudeResetOptionLeft": "{{count}} rimasti",
+            "claudeResetOptionLeftUntil": "{{count}} rimasti · da usare entro {{date}}",
             "claudeConfirmHostReset": "Questo usa un {{kind}} per {{account}} su {{host}} e {{effect}}.",
             "claudeConfirmHostResetCount": "Questo usa uno di {{count}} {{kind}} per {{account}} su {{host}} e {{effect}}.",
             "claudeConfirmAccountReset": "Questo usa un {{kind}} per {{account}} e {{effect}}.",
@@ -7837,7 +7837,7 @@
           "55c910f4f1": "- alcuni prezzi dei modelli non sono disponibili",
           "enableMuse": "Attiva Muse",
           "noLocalUsageYet": "Ancora nessun utilizzo locale di Claude, Codex, OpenCode o Muse. La panoramica si popolerà dopo che la prossima sessione di un agente avrà scritto i log dei token.",
-          "providersEnabledWithData": "Attivi: {{enabled}} - con dati: {{withData}}",
+          "providersEnabledWithData": "{{enabled}} attivi - {{withData}} con dati",
           "sessionCount_one": "{{formatted}} sessione",
           "sessionCount_other": "{{formatted}} sessioni"
         },
@@ -8026,7 +8026,7 @@
           "hideFolders": "Nascondi cartelle",
           "showFolders": "Mostra cartelle",
           "upToDateOne": "{{value0}} è aggiornata.",
-          "updatedSkipped": "{{value0}} · saltate: {{value1}}",
+          "updatedSkipped": "{{value0}} · {{value1}} saltate",
           "noUpdates": "Nessun aggiornamento disponibile",
           "updateServer": "Aggiorna Orca sul server per aggiornarne le skill di Orca.",
           "connectHost": "Connettiti a questo host SSH per controllarne le skill di Orca.",
@@ -8094,7 +8094,7 @@
           "6cb1fbe039": "Questo computer",
           "3677ae58e7": "Skill installate da Orca tramite link. Reinstallale, torna a una versione precedente o rimuovile.",
           "44d118a8f7": "Installate da Orca",
-          "dab29e4b54": "Installate: {{installed}} · aggiornate: {{updated}} · mantenute locali: {{keptLocal}}"
+          "dab29e4b54": "{{installed}} installate · {{updated}} aggiornate · {{keptLocal}} mantenute locali"
         },
         "SkillInstallReviewContent": {
           "157de228b4": "Esamina skill",
@@ -8196,7 +8196,7 @@
           "plugin": "Plugin"
         },
         "count": {
-          "selected": "Selezionate: {{count}}",
+          "selected": "{{count}} selezionate",
           "delete_one": "Elimina {{count}} skill",
           "delete_other": "Elimina {{count}} skill",
           "deleteFolder_one": "{{count}} cartella",
@@ -8273,7 +8273,7 @@
           "rowUpdate": "Aggiornamento",
           "rowNew": "Nuova",
           "chooseSkills": "Scegli cosa installare da questo link.",
-          "agentsCountBadge": "Selezionati: {{count}}",
+          "agentsCountBadge": "{{count}} selezionati",
           "targetAgentsHeader": "Agenti di destinazione",
           "deselectAll": "Deseleziona tutto",
           "selectAll": "Seleziona tutto",
@@ -8291,7 +8291,7 @@
           "exit": "Esci dalla selezione",
           "exitTooltip": "Esci dalla selezione · Esc",
           "title": "Seleziona le skill da condividere",
-          "selectAll": "Seleziona tutte le idonee ({{count}})",
+          "selectAll": "Seleziona tutte le {{count}} idonee",
           "clear": "Deseleziona",
           "deleteTitle": "Seleziona le skill da eliminare"
         },
@@ -8611,7 +8611,7 @@
           "9f4f14e821": "Puoi cambiarlo in seguito dal menu del progetto.",
           "b47ba1a9d2": "Anteprima di {{value0}}",
           "2251d41ebb": "Gruppi di worktree nascosti",
-          "5a9688802a": "Mostra altro ({{value0}})",
+          "5a9688802a": "Mostra altri {{value0}}",
           "294de4aeb2": "Mostra meno",
           "collapseAriaLabel": "Comprimi i worktree nascosti di {{repo}}",
           "expandAriaLabel": "Espandi i worktree nascosti di {{repo}}",
@@ -8756,7 +8756,7 @@
           "e5cb32a898": "Nascondi branch predefinito",
           "638a2d221d": "Nascondi sospese",
           "f506a1262a": "Filtra aree di lavoro",
-          "75405270ed": "Modifica filtri (attivi: {{value0}})",
+          "75405270ed": "Modifica filtri ({{value0}} attivi)",
           "489d1c8c9f": "Cerca progetti...",
           "ee240a39eb": "Modifica filtri",
           "automationCreated": "Nascondi create da automazioni",
@@ -9182,7 +9182,7 @@
           "openGlobalSettings": "Impostazioni globali",
           "searchHiddenPlaceholder_one": "Cerca in {{count}} worktree…",
           "searchHiddenPlaceholder_other": "Cerca in {{count}} worktree…",
-          "hiddenCount": "Nascosti: {{count}}",
+          "hiddenCount": "{{count}} nascosti",
           "showAllFrom": "Mostra tutto da {{value0}}",
           "sourceOptions": "{{value0}} opzioni"
         },
@@ -10566,7 +10566,7 @@
           "custom_theme_yaml_hint": "I temi personalizzati e della community devono essere file YAML in una cartella dei temi di Warp perché l’importazione automatica li trovi. Se hai clonato il repo pubblico dei temi di Warp, usa Scegli cartella per importare quella copia.",
           "choose_manually": "Scegli un file YAML di tema o una cartella da importare manualmente.",
           "skipped_files": "File saltati",
-          "more_skipped_files": "Altri file saltati: {{value0}}.",
+          "more_skipped_files": "Altri {{value0}} file saltati.",
           "cancel": "Annulla",
           "import_theme_one": "Importa {{value0}} tema",
           "import_theme_other": "Importa {{value0}} temi",
@@ -10698,8 +10698,8 @@
           "1f3665e35a": "Configurazione MCP creata",
           "82436439eb": "Aggiungi configurazione MCP",
           "0a5c1ead54": "Crea configurazione vuota",
-          "detectedServers_one": "Rilevati: {{detected}} · {{count}} server",
-          "detectedServers_other": "Rilevati: {{detected}} · {{count}} server",
+          "detectedServers_one": "{{detected}} rilevati · {{count}} server",
+          "detectedServers_other": "{{detected}} rilevati · {{count}} server",
           "283bebb198": "Configurazioni MCP"
         },
         "MobileEmulatorAgentControlRow": {
@@ -10880,7 +10880,7 @@
           "fullCoverage_one": "L’unico agente rilevato ha la skill.",
           "fullCoverage_other": "Tutti i {{value0}} agenti rilevati hanno la skill.",
           "noCoverage": "Installa la skill qui sopra, poi ricontrolla.",
-          "partialCoverage": "Agenti rilevati con la skill: {{value0}} su {{value1}}."
+          "partialCoverage": "{{value0}} agenti rilevati su {{value1}} hanno la skill."
         },
         "PrivacyDiagnosticBundleControls": {
           "dc8404a930": "Crea file di diagnostica",
@@ -11428,7 +11428,7 @@
           "fe1f2c6572": "Modifica {{value0}}",
           "88bfbf1a9c": "Nessun preset di sparse checkout salvato per questo repository.",
           "17f8c4ce10": "Gestisci i set di cartelle salvati per creare worktree con sparse checkout.",
-          "8b64731aaf": "+{{value0}} in più",
+          "8b64731aaf": "+{{value0}} altre",
           "755c6a1a0d": "Conferma",
           "a7bcf206b1": "Eliminazione",
           "ba9ad2d4cd": "Data di aggiornamento sconosciuta",
@@ -14083,7 +14083,7 @@
         "EphemeralVmRecipeRow": {
           "useInWorkspace": "Usa nell’area di lavoro",
           "envLimited": "Gli script ricevono solo le variabili elencate in passEnv, più PATH, HOME e simili variabili di base.",
-          "envNamesMore": "{{names}} (+{{count}})",
+          "envNamesMore": "{{names}} e altri {{count}}",
           "envExposedAllowlist": "Gli script vengono eseguiti su questo computer e ricevono da passEnv queste credenziali: {{names}}.",
           "envExposedAll": "Gli script vengono eseguiti su questo computer con il tuo ambiente completo, incluso {{names}}. Imposta passEnv nella ricetta per passare solo ciò che serve."
         },
@@ -14154,7 +14154,7 @@
           "agent": "Agente",
           "agentArgs": "Argomenti della CLI",
           "commandTemplate": "Modello di comando",
-          "more": "+{{count}} in più",
+          "more": "+{{count}} altri",
           "plural": "Il salvataggio globale non cambierà {{count}} repository con ricette proprie.",
           "recipe": "Ricetta",
           "review": "Rivedi",
@@ -14277,14 +14277,14 @@
         },
         "GeneralRemoteServerUpdates": {
           "serverCount": "{{value0}} server associati",
-          "currentCount": "Aggiornati: {{value0}}",
-          "manualCount": "Manuali: {{value0}}",
+          "currentCount": "{{value0}} aggiornati",
+          "manualCount": "{{value0}} manuali",
           "offlineCount": "{{value0}} offline",
           "description": "Controlla e aggiorna da questo client i server Orca associati.",
           "serverCountOne": "1 server associato",
           "fdd271abf0": "Server Orca remoti",
-          "newerCount": "Più recenti di questa app: {{value0}}",
-          "olderCount": "Meno recenti di questa app: {{value0}}"
+          "newerCount": "{{value0}} più recenti di questa app",
+          "olderCount": "{{value0}} meno recenti di questa app"
         },
         "RemoteServerUpdateDialog": {
           "versionUnavailable": "Versione non disponibile",
@@ -15092,7 +15092,7 @@
           "confirm": "Sposta comunque"
         },
         "NotificationHostToggles": {
-          "offCount": "Disattivati: {{count}}",
+          "offCount": "{{count}} disattivati",
           "machines": "Computer",
           "machinesDescription": "Scegli quali computer possono inviarti notifiche qui. Ogni server associato include il lavoro instradato attraverso di esso."
         },
@@ -15189,7 +15189,7 @@
           "restoreRemovedCount": "Ripristina host rimossi ({{count}})…",
           "hostCount_one": "{{count}} host",
           "hostCount_other": "{{count}} host",
-          "selectMatching": "Seleziona tutti i corrispondenti ({{count}})",
+          "selectMatching": "Seleziona tutti i {{count}} corrispondenti",
           "testSelected": "Prova",
           "clearFilter": "Cancella filtro",
           "restoreRemovedLoading": "Ripristina host rimossi",
@@ -16955,8 +16955,8 @@
             "minutesAgo": "{{value0}} min fa",
             "hoursAgo": "{{value0}} h fa",
             "daysAgo": "{{value0}} g fa",
-            "monthsAgo": "{{value0}} mese/i fa",
-            "yearsAgo": "{{value0}} anno/i fa",
+            "monthsAgo": "{{value0}} mesi fa",
+            "yearsAgo": "{{value0}} anni fa",
             "userRole": "Tu",
             "agentRole": "Agente",
             "toolRole": "Strumento",
@@ -19102,7 +19102,7 @@
           "directoryAccessRequest": "Questa anteprima vuole leggere file in {{path}}.",
           "dismissAccessRequest": "Ignora",
           "allowDirectory": "Consenti cartella",
-          "directoryAccessRequestOverflow": "{{folders}} (+{{count}})",
+          "directoryAccessRequestOverflow": "{{folders}} e altre {{count}}",
           "directoryAccessRequestMultiple": "Questa anteprima vuole leggere file in {{folders}}.",
           "allowDirectories": "Consenti {{count}} cartelle",
           "editAddressControl": "Modifica indirizzo"
@@ -20628,7 +20628,7 @@
             "daysAgo": "{{count}} g fa",
             "monthsAgo_one": "{{count}} mese fa",
             "monthsAgo_other": "{{count}} mesi fa",
-            "yearsAgo": "{{count}} anno/i fa"
+            "yearsAgo": "{{count}} anni fa"
           }
         }
       },
@@ -21265,7 +21265,7 @@
           "sortPopular": "Più installati",
           "sortNewest": "Più recenti",
           "sortName": "Nome",
-          "showMore": "Mostra altri · rimanenti: {{value0}}",
+          "showMore": "Mostra altri · {{value0}} rimanenti",
           "showEverything": "Tutti i plugin"
         }
       },
@@ -21885,7 +21885,7 @@
         "partial": "Diff parziale",
         "changedFiles_one": "{{count}} file modificato",
         "changedFiles_other": "{{count}} file modificati",
-        "showMoreFiles": "Mostra altro ({{count}})",
+        "showMoreFiles": "Mostra altri {{count}}",
         "hide": "Nascondi",
         "hidden": "Orca non mostrerà più i diff dei turni",
         "showDiff": "Mostra diff: {{path}}",
@@ -22576,7 +22576,7 @@
         "foldedCount": "{{count}} messaggi",
         "foldedCount_one": "{{count}} messaggi",
         "foldedCount_other": "{{count}} messaggi",
-        "foldedSinglePreview": "{{subject}} (+{{more}})",
+        "foldedSinglePreview": "{{subject}} e altri {{more}}",
         "row": {
           "started": "Avviato",
           "forItems": "per",
@@ -22722,7 +22722,7 @@
         "couldNotSend": "Impossibile inviare",
         "retry": "Riprova",
         "showLessRows": "Mostra meno",
-        "moreRows": "+{{value0}} in più",
+        "moreRows": "+{{value0}} altri",
         "tooLongToSave": "Troppo lungo da salvare. Accorcialo.",
         "tooLongToSaveQuoted": "Troppo lungo da salvare. Accorcialo o rimuovi la citazione.",
         "switchesTo": "Passa a {{agent}}"
@@ -23289,10 +23289,10 @@
         "toggle": "Usa {{name}}",
         "actionFailed": "Impossibile completare l’operazione. Riprova.",
         "summary": {
-          "connected": "Connessi: {{count}}",
+          "connected": "{{count}} connessi",
           "needsAuth_one": "{{count}} richiede l’accesso",
           "needsAuth_other": "{{count}} richiedono l’accesso",
-          "failed": "Non riusciti: {{count}}",
+          "failed": "{{count}} non riusciti",
           "signingIn": "accesso a {{name}} in corso"
         },
         "source": {
@@ -23969,8 +23969,8 @@
           "presetChanged": "Con modifiche",
           "sortOldest": "Prima le meno recenti",
           "sortNewest": "Prima le più recenti",
-          "shown": "Mostrate: {{count}}",
-          "undeletable": "Non eliminabili: {{count}}",
+          "shown": "{{count}} mostrate",
+          "undeletable": "{{count}} non eliminabili",
           "searchLabel": "Cerca aree di lavoro",
           "noWorkspaces": "Nessuna area di lavoro trovata.",
           "noMatches": "Nessuna area di lavoro corrisponde a questi filtri.",
@@ -23982,8 +23982,8 @@
           "noWorkspaces": "Nessuna area di lavoro trovata.",
           "fallbackRepository": "un repository",
           "gitListFailed": "Git non è riuscito a elencare i worktree",
-          "multipleErrorsWithMore_one": "Impossibile verificare {{count}} repository ({{names}}, +{{moreCount}}). Alcune aree di lavoro potrebbero mancare. Aggiorna per riprovare.",
-          "multipleErrorsWithMore_other": "Impossibile verificare {{count}} repository ({{names}}, +{{moreCount}}). Alcune aree di lavoro potrebbero mancare. Aggiorna per riprovare.",
+          "multipleErrorsWithMore_one": "Impossibile verificare {{count}} repository ({{names}} e altri {{moreCount}}). Alcune aree di lavoro potrebbero mancare. Aggiorna per riprovare.",
+          "multipleErrorsWithMore_other": "Impossibile verificare {{count}} repository ({{names}} e altri {{moreCount}}). Alcune aree di lavoro potrebbero mancare. Aggiorna per riprovare.",
           "multipleErrorsCount_one": "Impossibile verificare {{count}} repository ({{names}}). Alcune aree di lavoro potrebbero mancare. Aggiorna per riprovare.",
           "multipleErrorsCount_other": "Impossibile verificare {{count}} repository ({{names}}). Alcune aree di lavoro potrebbero mancare. Aggiorna per riprovare.",
           "readyCount_one": "{{count}} area di lavoro trovata.",
@@ -24553,8 +24553,8 @@
           "workspaceCountWithSize_other": "{{count}} aree di lavoro · {{size}}",
           "workspaceCount_one": "1 area di lavoro",
           "workspaceCount_other": "{{count}} aree di lavoro",
-          "matchingNowWithSize": "Corrispondenti ora: {{count}} · {{size}}",
-          "matchingNow": "Corrispondenti ora: {{count}}",
+          "matchingNowWithSize": "{{count}} corrispondenti ora · {{size}}",
+          "matchingNow": "{{count}} corrispondenti ora",
           "workspaceCountWithSizeHide_one": "1 area di lavoro · {{size}} · Nascondi",
           "workspaceCountWithSizeHide_other": "{{count}} aree di lavoro · {{size}} · Nascondi",
           "workspaceCountHide_one": "1 area di lavoro · Nascondi",
@@ -24574,17 +24574,17 @@
           "empty": "La pulizia non è ancora stata eseguita.",
           "unfinished": "Non completata",
           "nothingRemoved": "Niente da pulire",
-          "removedCount": "Rimosse: {{count}}",
-          "keptCount": "Mantenute: {{count}}",
-          "failedCount": "Non riuscite: {{count}}",
+          "removedCount": "{{count}} rimosse",
+          "keptCount": "{{count}} mantenute",
+          "failedCount": "{{count}} non riuscite",
           "removed": "Rimosse · {{count}}",
           "failed": "Non riuscite · {{count}}",
           "archived": "Archiviata",
           "deleted": "Eliminata",
           "kept": "Mantenute · {{count}}",
-          "showMore": "Mostra altro ({{count}})",
+          "showMore": "Mostra altre {{count}}",
           "showFewer": "Mostra meno",
-          "waiting": "Giorni di inattività: {{elapsed}} su {{after}}",
+          "waiting": "Inattiva da {{elapsed}} giorni su {{after}}",
           "notListed_one": "Un’altra area di lavoro mantenuta non è elencata.",
           "notListed_other": "Altre {{count}} aree di lavoro mantenute non sono elencate.",
           "chatsDeletedCount_one": "1 chat eliminata",
@@ -25471,7 +25471,7 @@
   "newWorkspace": {
     "memberBaseBranches": {
       "title": "Branch di base dei membri ({{count}})",
-      "overrideCount": "Sostituiti: {{count}}",
+      "overrideCount": "{{count}} sostituiti",
       "usingDefaults": "Predefiniti del progetto",
       "memberInputAria": "Branch di base per {{name}}",
       "choose": "Repo",
@@ -25789,9 +25789,9 @@
     },
     "projectSecrets": {
       "checkFailedTitle": "Impossibile verificare i segreti obbligatori su questo host",
-      "missingTitle": "Segreti obbligatori non associati: {{count}}",
-      "failedTitle": "Segreti obbligatori non risolti: {{count}}",
-      "attentionTitle": "Segreti obbligatori che richiedono attenzione: {{count}}",
+      "missingTitle": "{{count}} segreti obbligatori non associati",
+      "failedTitle": "{{count}} segreti obbligatori non risolti",
+      "attentionTitle": "{{count}} segreti obbligatori richiedono attenzione",
       "configure": "Configura"
     }
   },
@@ -25924,7 +25924,7 @@
       "clearedAndTurnedOff": "Ricerca disattivata e dati di ricerca cancellati.",
       "thisComputer": "Questo computer",
       "remoteServers": "Server Orca remoti",
-      "showMore": "Mostra altro ({{count}})",
+      "showMore": "Mostra altri {{count}}",
       "showFewer": "Mostra meno",
       "openInSidebar": "Apri nella barra laterale",
       "openInSidebarCopy": "Scrivi quello che ricordi, oppure chiedi a un agente: “trova la sessione in cui abbiamo risolto il timeout del login.”",
@@ -26622,7 +26622,7 @@
     "failed": "Ricerca non riuscita. Riprova.",
     "filters": {
       "toggle": "Mostra/nascondi dettagli di ricerca",
-      "active": "Filtri attivi: {{count}}",
+      "active": "{{count}} attivi",
       "includeSummary": "Includi: {{patterns}}",
       "excludeSummary": "Escludi: {{patterns}}"
     },
@@ -26856,7 +26856,7 @@
       "lastKnownStatus": "Ultimo stato noto",
       "reviewTarget": "Branch di destinazione: {{branch}}",
       "reviewUrlRequired": "Incolla l’URL della revisione per verificarne il repository e il provider.",
-      "stackSummary": "Collegati ({{count}}): {{references}}",
+      "stackSummary": "{{count}} collegati: {{references}}",
       "sessionsForItem": "Sessioni e terminali per {{label}} · {{count}}",
       "checksFailed": "Non riusciti",
       "checksPending": "In attesa",
@@ -27140,7 +27140,7 @@
       "linkedWorktrees": "Worktree collegati"
     },
     "scan": {
-      "moreErrors": "Altri errori di scansione: {{value0}}"
+      "moreErrors": "Altri {{value0}} errori di scansione"
     },
     "status": {
       "notManaged": "Non gestito"
@@ -27148,7 +27148,7 @@
     "chart": {
       "folderSizes": "Dimensioni cartelle",
       "clickToZoom": "Fai clic su un’area di lavoro per ingrandire",
-      "moreItems": "{{value0}} in più"
+      "moreItems": "altri {{value0}}"
     },
     "window": {
       "errorTitle": "Spazio ha riscontrato un errore.",
@@ -27381,7 +27381,7 @@
       "autoMovedNoticeSkipped_other": "{{count}} progetti sono rimasti su questo computer perché la loro cartella è già un progetto sull’host WSL. Rimuovi la copia che non ti serve. Per tenere invece la copia di questo computer, rimuovi prima il progetto sull’host {{distro}}, poi usa Sposta progetti su quell’host in Impostazioni.",
       "autoMovedNoticeSkippedNamed_one": "{{count}} progetto è rimasto su questo computer perché la sua cartella è già un progetto sull’host WSL: {{names}}. Rimuovi la copia che non ti serve. Per tenere invece la copia di questo computer, rimuovi prima il progetto sull’host {{distro}}, poi usa Sposta progetti su quell’host in Impostazioni.",
       "autoMovedNoticeSkippedNamed_other": "{{count}} progetti sono rimasti su questo computer perché la loro cartella è già un progetto sull’host WSL: {{names}}. Rimuovi la copia che non ti serve. Per tenere invece la copia di questo computer, rimuovi prima il progetto sull’host {{distro}}, poi usa Sposta progetti su quell’host in Impostazioni.",
-      "autoMovedNoticeSkippedNamesMore": "{{names}} (+{{others}})",
+      "autoMovedNoticeSkippedNamesMore": "{{names}} e altri {{others}}",
       "autoMovedNoticeOk": "OK",
       "autoStoppedNotice": "Orca ha smesso di spostare da solo i tuoi progetti {{distro}}.",
       "autoStoppedNoticeDetail": "Controlla l’host {{distro}} in Impostazioni, poi scegli Ricontrolla."
@@ -27504,7 +27504,7 @@
       "checkingProcesses": "Controllo processi…",
       "refreshFailed": "Impossibile aggiornare. Vengono mostrati gli ultimi PTY rilevati.",
       "selected": "Selezionato",
-      "selectedCount": "Selezionati: {{count}}",
+      "selectedCount": "{{count}} selezionati",
       "clearSelection": "Deseleziona",
       "endCount": "Termina {{count}}",
       "notEnded": "Non terminato",
@@ -28284,7 +28284,7 @@
       "onOwnerMessage": "sui tuoi messaggi",
       "slackThread": "in un thread in {{channel}}",
       "slackThreadUnnamed": "in un thread in un canale Slack",
-      "andMore": "{{names}} (+{{count}})",
+      "andMore": "{{names}} e altri {{count}}",
       "orMore_one": "{{names}} o {{count}} altro",
       "orMore_other": "{{names}} o altri {{count}}",
       "orMore": "{{names}} o altri {{count}}",
@@ -28848,15 +28848,15 @@
       "addOrStandalone": "Aggiungi un progetto o lascia il bot senza progetto."
     },
     "section": {
-      "scrollLeft": "Scorri a sinistra · nascosti: {{amount}}",
-      "scrollRight": "Scorri a destra · nascosti: {{amount}}",
+      "scrollLeft": "Scorri a sinistra · {{amount}} nascosti",
+      "scrollRight": "Scorri a destra · {{amount}} nascosti",
       "title": "Bot",
       "newBot": "Nuovo bot",
       "emptyCardTitle": "Il tuo collega IA",
       "emptySkip": "Salta",
       "expand": "Espandi Bot",
       "collapse": "Comprimi Bot",
-      "summary": "{{action}}, {{total}} bot, {{attention}} in attesa di te, non letti: {{unread}}, {{working}} al lavoro",
+      "summary": "{{action}}, {{total}} bot, {{attention}} in attesa di te, {{unread}} non letti, {{working}} al lavoro",
       "new": "Nuovo bot o gruppo",
       "expandAll": "Espandi tutti i bot",
       "collapseAll": "Comprimi tutti i bot",
@@ -28908,11 +28908,11 @@
       "removeAll": "Rimuovi tutti",
       "removeAllPrompt_one": "Rimuovere tutti ({{count}})?",
       "removeAllPrompt_other": "Rimuovere tutti ({{count}})?",
-      "showMore": "Mostra altro ({{count}})",
+      "showMore": "Mostra altre {{count}}",
       "showLess": "Mostra meno",
       "selectedHeading": "Selezionate",
       "canAsk": "Possono chiedere",
-      "selected": "Selezionate: {{count}}",
+      "selected": "{{count}} selezionate",
       "addOne": "Aggiungi 1 persona",
       "addMany": "Aggiungi {{count}} persone",
       "searchIn": "Cerca persone in {{workspace}}",
@@ -28922,7 +28922,7 @@
       "cap": "Qui il massimo è {{count}} persone.",
       "saving": "Salvataggio…",
       "retry": "Riprova",
-      "addedCount": "Aggiunte: {{count}} su {{max}}",
+      "addedCount": "{{count}} su {{max}} aggiunte",
       "addFailed": "Impossibile aggiungere {{names}}.",
       "removeFailed": "Impossibile rimuovere le persone che hai aggiunto.",
       "keptOnlyMe": "Rimossi: {{names}}.",
@@ -28967,7 +28967,7 @@
       "chat": "Chat"
     },
     "workspaces": {
-      "showMore": "Mostra altro ({{count}})",
+      "showMore": "Mostra altre {{count}}",
       "showFewer": "Mostra meno",
       "moreAgents_one": "{{count}} altro agente",
       "moreAgents_other": "Altri {{count}} agenti",
@@ -29209,7 +29209,7 @@
       "ranYesterday": "Eseguita ieri",
       "failed": "Non riuscita",
       "running": "In esecuzione",
-      "all": "Tutte le automazioni ({{count}})",
+      "all": "Tutte le {{count}} automazioni",
       "pausedCount": "{{count}} in pausa",
       "next": "Prossima",
       "runNow": "Esegui ora",
@@ -29436,12 +29436,12 @@
       "startFailed": "Quel suggerimento non è più in elenco.",
       "newSuggestions_one": "{{count}} nuovo suggerimento · fai clic per vederlo",
       "newSuggestions_other": "{{count}} nuovi suggerimenti · fai clic per vederli",
-      "newCount": "nuovi: {{count}}",
+      "newCount": "{{count}} nuovi",
       "newSuggestions": "{{count}} nuovi suggerimenti · fai clic per vederli",
       "lookingShort": "Ricognizione in corso"
     },
     "firstScreen": {
-      "namesMore": "{{names}} (+{{count}})",
+      "namesMore": "{{names}} e altri {{count}}",
       "stepCreate": "Crea bot",
       "stepReply": "Primo messaggio",
       "notSignedInOnHost": "{{agent}} non ha eseguito l’accesso su {{host}}.",
@@ -29521,7 +29521,7 @@
       "removingDefault": "Se rimuovi {{name}}, Risposte passa a Solo se menzionati.",
       "unavailableBot": "Bot non disponibile",
       "allBotsCount": "Tutti i bot · {{count}}",
-      "mentionedCount": "Menzionati: {{count}}",
+      "mentionedCount": "{{count}} menzionati",
       "correctMention": "Correggi menzione",
       "memberRemoved": "Membro rimosso",
       "composerPlaceholder": "Scrivi al gruppo, @ per menzionare un bot",
@@ -29546,7 +29546,7 @@
       "you": "Tu",
       "namePlaceholder": "Dai un nome al gruppo",
       "useSuggestion": "Usa “{{name}}”",
-      "picked": "Scelti: {{count}}",
+      "picked": "{{count}} scelti",
       "filter": "Filtra bot",
       "pickTwo": "Scegli 2 o più bot",
       "sameComputer": "I bot di un gruppo devono essere sullo stesso computer.",
@@ -29592,7 +29592,7 @@
         "sourceBotSettings": "Impostazioni del bot"
       },
       "panel": {
-        "membersMore": "Membri: {{names}} (+{{count}})",
+        "membersMore": "Membri: {{names}} e altri {{count}}",
         "membersNamed": "Membri: {{names}}",
         "settings": "Impostazioni gruppo…",
         "members": "Membri",
@@ -29908,7 +29908,7 @@
       "showMore": "Mostra altro",
       "toolName": "App Composio",
       "toolPitch": "Usa Outlook, Notion, HubSpot e altro tramite il tuo account Composio.",
-      "toolConnected": "Connesse: {{count}} · {{custody}}",
+      "toolConnected": "{{count}} connesse · {{custody}}",
       "keyRejected": "Chiave non accettata",
       "keyRejectedRow": "Tutte le app Composio di {{bot}} sono in pausa finché la chiave non viene sostituita. Le tue connessioni restano su Composio.",
       "events": {
@@ -30669,7 +30669,7 @@
         "miro": "Lavagne, post-it e frame",
         "reddit": "Post, commenti e subreddit"
       },
-      "addedCount": "Aggiunte: {{count}}",
+      "addedCount": "{{count}} aggiunte",
       "addedCaption": "Aggiunte",
       "chip": {
         "all": "Tutte",
@@ -30689,7 +30689,7 @@
       "contextRepos": "Repository",
       "contextNoRepos": "Progetto autonomo (ancora nessun repo)",
       "contextEnvVars": "Variabili d’ambiente",
-      "contextEnvCount": "Ereditate: {{count}}",
+      "contextEnvCount": "{{count}} ereditate",
       "contextNone": "Nessuno",
       "contextSecrets": "Segreti del progetto",
       "contextSecretsGranted": "{{granted}} di {{total}} concessi",
@@ -30842,7 +30842,7 @@
       "lastLooked": "ultima ricognizione {{when}}",
       "lastTidied": "ultimo riordino {{when}}",
       "toolsFrom": "{{count}} da {{agent}}",
-      "toolsMore": "{{count}} in più da {{agent}}",
+      "toolsMore": "altri {{count}} da {{agent}}",
       "onlyYou": "Solo tu"
     },
     "page": {
@@ -30925,7 +30925,7 @@
       "fromClosedChatInline": "da chat chiusa",
       "newTag": "Nuova",
       "olderStep": "Mostra altri 8 · {{count}} meno recenti",
-      "older": "Mostra meno recenti ({{count}})",
+      "older": "Mostra {{count}} meno recenti",
       "moreMatches_one": "Ancora {{count}} risultato. Scrivi più lettere di un nome per restringere la ricerca.",
       "moreMatches_other": "Altri {{count}} risultati. Scrivi più lettere di un nome per restringere la ricerca.",
       "searchFailed": "Impossibile cercare nelle chat di questo bot.",
@@ -30933,7 +30933,7 @@
       "showMoreWorkers_one": "Mostra {{count}} altro worker",
       "showMoreWorkers_other": "Mostra altri {{count}} worker",
       "runningCount": "{{count}} in esecuzione",
-      "showMoreCount": "Mostra altro ({{count}})",
+      "showMoreCount": "Mostra altri {{count}}",
       "workers": "Worker",
       "loading": "Caricamento delle chat…",
       "readFailed": "Impossibile leggere le chat di questo bot.",
@@ -31094,7 +31094,7 @@
         "youMarkedManyDone": "Hai completato {{count}} elementi: {{items}}",
         "youMoved": "Hai spostato {{items}} in {{status}}",
         "youMovedMany": "Hai spostato {{count}} elementi in {{status}}: {{items}}",
-        "moreItems": "+{{count}} in più",
+        "moreItems": "+{{count}} altri",
         "askedYou": "Ti ha chiesto di {{items}}",
         "aWorker": "un worker",
         "commented": "Ha commentato {{items}}",
@@ -31168,8 +31168,8 @@
       },
       "group": {
         "closed": "Chiusi",
-        "new": "nuovi: {{count}}",
-        "showMore": "Mostra altro ({{count}})",
+        "new": "{{count}} nuovi",
+        "showMore": "Mostra altri {{count}}",
         "stale": "Fermi",
         "snoozed": "Posticipati"
       },
@@ -31226,7 +31226,7 @@
         "waitingOnReminderAt": "In attesa di un promemoria · {{when}}",
         "waitingOnEvent": "In attesa di {{what}}"
       },
-      "selected": "Selezionati: {{count}}",
+      "selected": "{{count}} selezionati",
       "stale": {
         "cancelAll": "Annulla tutti",
         "confirm_one": "Vuoi annullare {{count}} elemento fermo?",
@@ -31261,7 +31261,7 @@
         "firstItem": "Primo elemento",
         "lastItem": "Ultimo elemento",
         "deleted": "Questo elemento è stato eliminato.",
-        "moreLinks": "Altri link: {{count}}",
+        "moreLinks": "Altri {{count}} link",
         "loading": "Caricamento elemento…"
       },
       "loading": "Caricamento degli elementi…",
@@ -31297,7 +31297,7 @@
         "sendOther": "Invia risposta",
         "answered": "Risposta data",
         "answeredCount": "Risposte date: {{count}} di {{total}}",
-        "answeredSkippedCount": "Con risposta: {{count}}, saltate: {{skipped}}",
+        "answeredSkippedCount": "{{count}} con risposta, {{skipped}} saltate",
         "skip": "Salta",
         "skipQuestion": "Salta questa domanda",
         "change": "Cambia",
@@ -31358,7 +31358,7 @@
       "resumesDetail": "Riprende {{time}}",
       "resetsDetail": "Si azzera {{time}}",
       "hitShort": "Limite raggiunto",
-      "stoppedCount": "Interrotti: {{count}}"
+      "stoppedCount": "{{count}} interrotti"
     },
     "hover": {
       "asksQuestion": "Aspetta la tua risposta",
@@ -31599,8 +31599,8 @@
       "pauseCount_other": "Metti in pausa {{count}} bot",
       "resumeCount_one": "Riprendi {{count}} bot",
       "resumeCount_other": "Riprendi {{count}} bot",
-      "markCountRead": "Segna come letti ({{count}})",
-      "markCountUnread": "Segna come non letti ({{count}})",
+      "markCountRead": "Segna {{count}} come letti",
+      "markCountUnread": "Segna {{count}} come non letti",
       "deleteDisabled": "Elimina bot…",
       "deleteCount_one": "Elimina {{count}} bot…",
       "deleteCount_other": "Elimina {{count}} bot…",
@@ -31609,7 +31609,7 @@
       "deleteDescription": "Le loro cartelle restano sul disco, con anima e memoria: {{names}}.",
       "deleteConfirm_one": "Elimina {{count}} bot",
       "deleteConfirm_other": "Elimina {{count}} bot",
-      "andMore": "{{names}} (+{{count}})",
+      "andMore": "{{names}} e altri {{count}}",
       "muteCount": "Silenzia le notifiche per {{count}}",
       "unmuteCount": "Riattiva le notifiche per {{count}}"
     },
@@ -32349,7 +32349,7 @@
     "pickNone": "Nessuna",
     "pickRead": "Lette",
     "pickUnread": "Non lette",
-    "pickedCount": "Selezionate: {{count}}",
+    "pickedCount": "{{count}} selezionate",
     "unreads": "Non lette",
     "rowUnread": "Non letta",
     "rowRead": "Letta",
