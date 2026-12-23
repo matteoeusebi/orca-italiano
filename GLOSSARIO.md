@@ -53,7 +53,7 @@ Queste regole valgono per ogni stringa di `locales/it.json`. Chi traduce o corre
 | session | sessione |
 | chat | chat (f., invariato) |
 | model | modello |
-| effort (reasoning) | impegno |
+| effort (reasoning) | livello di ragionamento |
 | pane | riquadro |
 | panel | pannello |
 | tab | scheda |

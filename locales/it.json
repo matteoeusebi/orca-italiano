@@ -278,9 +278,9 @@
         "needsAttention_one": "{{count}} agente richiede attenzione",
         "needsAttention_other": "Tutti i {{count}} agenti richiedono attenzione"
       },
-      "idleChildCount": "{{count}} inattivi",
-      "hideIdleChildren": "Nascondi {{count}} agenti figli inattivi",
-      "showIdleChildren": "Mostra {{count}} agenti figli inattivi"
+      "idleChildCount": "Inattivi: {{count}}",
+      "hideIdleChildren": "Nascondi agenti figli inattivi: {{count}}",
+      "showIdleChildren": "Mostra agenti figli inattivi: {{count}}"
     },
     "cardProperties": {
       "agentModel": "Modello dell’agente",
@@ -337,10 +337,10 @@
     "windowMarker": {
       "inAnotherWindow": "In un’altra finestra",
       "inOtherWindows": "In altre finestre",
-      "aggregateNeedsYou": "{{count}} richiede il tuo intervento",
-      "aggregateFailed": "{{count}} non riusciti",
+      "aggregateNeedsYou": "{{count}} in attesa di te",
+      "aggregateFailed": "Non riusciti: {{count}}",
       "aggregateWorking": "{{count}} al lavoro",
-      "aggregateDone": "{{count}} completati"
+      "aggregateDone": "Completati: {{count}}"
     },
     "windowMenu": {
       "openInNewWindow": "Apri in una nuova finestra",
@@ -592,7 +592,7 @@
       "title": "Cronologia",
       "today": "Oggi",
       "yesterday": "Ieri",
-      "showMore": "Mostra altro ({{count}} rimanenti)"
+      "showMore": "Mostra altro (rimanenti: {{count}})"
     },
     "viewport": {
       "mobile-s": "Mobile S — 320 × 568",
@@ -847,8 +847,8 @@
         "cookiesCount_other": "{{count}} cookie importati",
         "historyCount_one": "{{count}} pagina importata",
         "historyCount_other": "{{count}} pagine importate",
-        "extensionsCount": "{{count}} installate",
-        "extensionsAlready": "{{count}} già installate"
+        "extensionsCount": "Installate: {{count}}",
+        "extensionsAlready": "già installate: {{count}}"
       },
       "cookieWarning": {
         "undecryptable": "Impossibile decifrare {{count}} cookie. Prova a chiudere il browser o a importare un file di cookie.",
@@ -966,7 +966,7 @@
         "refreshed_other": "{{count}} siti aggiornati da {{source}}",
         "keptChanged_one": "{{count}} sito modificato in Orca è stato mantenuto: {{sites}}",
         "keptChanged_other": "{{count}} siti modificati in Orca sono stati mantenuti: {{sites}}",
-        "moreSites": "{{sites}} +{{count}} altri",
+        "moreSites": "{{sites}} (+{{count}})",
         "refreshTheseToo": "Aggiorna anche questi",
         "upToDate": "Già aggiornato",
         "sourceMissingTitle": "{{source}} non è stato trovato",
@@ -1387,11 +1387,11 @@
         "removeNever": "Rimuovi",
         "importBlockedByTeam": "L’importazione delle password è disattivata dal tuo team.",
         "importFailed": "Impossibile importare le password",
-        "importDuplicates": "{{count}} già salvate",
-        "importConflicts": "{{count}} mantenute perché è salvata una password diversa",
+        "importDuplicates": "già salvate: {{count}}",
+        "importConflicts": "mantenute perché è salvata una password diversa: {{count}}",
         "importInvalid_one": "{{count}} riga illeggibile",
         "importInvalid_other": "{{count}} righe illeggibili",
-        "importUndecryptable": "{{count}} protette dal browser; esporta invece un CSV dal browser",
+        "importUndecryptable": "protette dal browser: {{count}}; esporta invece un CSV dal browser",
         "imported_one": "{{count}} password importata",
         "imported_other": "{{count}} password importate",
         "deleteAllConfirmDescription": "Tutte le password, le note e i siti esclusi dal salvataggio nel profilo {{profile}} vengono eliminati definitivamente. L’operazione non si può annullare.",
@@ -1561,7 +1561,7 @@
       "defaultAgentAuto": "Auto",
       "newAgentsTitle": "Nuovi agenti",
       "defaultSurfaceServerDescription": "Gli agenti avviati da {{host}} usano questo valore predefinito, inclusi CLI e worker di orchestrazione. Gli agenti che apri da questo computer usano l’impostazione di questo computer.",
-      "reasoningEffort": "Impegno di ragionamento",
+      "reasoningEffort": "Livello di ragionamento",
       "search": {
         "duration": "durata"
       }
@@ -1587,7 +1587,7 @@
         "on": "Attivo",
         "off": "Disattivato",
         "model": "Modello",
-        "effort": "Impegno",
+        "effort": "Livello di ragionamento",
         "agentDefault": "Predefinito dell’agente",
         "effortDefault": "Predefinito",
         "chatsOnly": "Vale solo per le chat",
@@ -2024,7 +2024,7 @@
         "onDescription": "Leggi app e progetti connessi per suggerire i passi successivi. Nessuna pubblicazione o modifica ai file.",
         "every": "Frequenza",
         "everyDescription": "Ogni ricognizione usa il tuo piano {{agent}}, come una breve chat.",
-        "weekdaysOnly": "Solo giorni feriali",
+        "weekdaysOnly": "Solo dal lunedì al venerdì",
         "focus": "Cosa cercare",
         "focusPlaceholder": "PR che aspettano me, domande in #eng, issue in scadenza questa settimana",
         "focusDescription": "Facoltativo. Lascia vuoto per cercare qualsiasi cosa ti aspetti.",
@@ -2036,7 +2036,7 @@
         "wontStart": "Non si avvia",
         "remove": "Rimuovi",
         "fromYoursOpen": "{{count}} dal tuo {{agent}}",
-        "fromYours": "Altri {{count}} dal tuo {{agent}}",
+        "fromYours": "{{count}} in più dal tuo {{agent}}",
         "readOnly": "Qui in sola lettura. Modificali in {{agent}}.",
         "plugin": "Plugin",
         "title": "Strumenti",
@@ -2113,7 +2113,7 @@
         "own": "Skill proprie di {{bot}}",
         "ownNone": "Ancora nessuna skill propria.",
         "ownShort": "Skill proprie",
-        "showMore": "Mostra altre {{count}}",
+        "showMore": "Mostra altro ({{count}})",
         "notLoaded": "Nessun agente la carica",
         "searchList": "Cerca skill",
         "noSkillsMatch": "Nessuna skill corrispondente",
@@ -2310,7 +2310,7 @@
       "clear": "Cancella ricerca",
       "results": "Risultati della ricerca nelle impostazioni",
       "noResults": "Nessuna impostazione corrisponde a “{{value0}}”",
-      "moreResults": "Altri {{value0}} · continua a digitare per restringere"
+      "moreResults": "{{value0}} in più · continua a digitare per restringere"
     },
     "voice": {
       "cleanup": {
@@ -2546,7 +2546,7 @@
         "copyNote": "Copia indirizzi e comandi da {{host}}. Le chiavi e gli accessi salvati non vengono copiati.",
         "copied_one": "Copiato {{count}} server da {{host}}",
         "copied_other": "Copiati {{count}} server da {{host}}",
-        "copiedPartial": "Copiati {{copied}} server su {{total}} prima di un errore: {{reason}}",
+        "copiedPartial": "Server copiati: {{copied}} su {{total}}, poi si è verificato un errore: {{reason}}",
         "copyProgress": "Copia dei server da {{host}} ({{done}} di {{total}})… Le chiavi e gli accessi salvati non vengono copiati."
       },
       "addServer": "Aggiungi un server",
@@ -2612,7 +2612,7 @@
         "moved": "{{name}} spostato in Orca",
         "movedMany_one": "Spostato {{count}} server in Orca",
         "movedMany_other": "Spostati {{count}} server in Orca",
-        "movedPartial": "Spostati {{moved}} server su {{total}} prima di un errore: {{reason}}",
+        "movedPartial": "Server spostati: {{moved}} su {{total}}, poi si è verificato un errore: {{reason}}",
         "summary_one": "Trovato {{count}} server in {{agents}}",
         "summary_other": "Trovati {{count}} server in {{agents}}"
       },
@@ -2696,10 +2696,10 @@
         "starred": "Stella aggiunta"
       },
       "servers": {
-        "readyCount": "{{value0}} pronti",
+        "readyCount": "Pronti: {{value0}}",
         "updateAll": "Aggiorna tutti",
         "title": "Server",
-        "otherCount": "{{value0}} altri",
+        "otherCount": "Altri: {{value0}}",
         "confirmOne": "Riavviare {{name}}?",
         "confirmMany": "Riavviare {{count}} server?",
         "liveMayDrop": "Le sessioni attive potrebbero interrompersi.",
@@ -2714,7 +2714,7 @@
         "manualHelpIcon": "Informazioni sull’aggiornamento manuale",
         "howToUpdate": "Come aggiornare",
         "updatingCount": "{{value0}} in aggiornamento",
-        "failedCount": "{{value0}} non riusciti",
+        "failedCount": "Non riusciti: {{value0}}",
         "failed": "Non riuscito"
       },
       "action": {
@@ -3208,7 +3208,7 @@
       "createHint": "Crea worktree da una issue Linear",
       "loadingHint": "Caricamento issue Linear…"
     },
-    "renderCapOverflow": "altri {{value0}}",
+    "renderCapOverflow": "{{value0}} in più",
     "seeMore": "Mostra altro",
     "filter": {
       "emptyTitle": "Nessun risultato corrisponde al filtro attivo",
@@ -3513,7 +3513,7 @@
           "3be0f7df04": "Impossibile aprire la cartella sul runtime selezionato",
           "15cf5319ec": "{{path}} è stato controllato su {{hostName}}, ma quell’host non ha restituito una cartella utilizzabile.",
           "2dcd706774": "Il progetto esiste anche in un altro profilo",
-          "presenceProfileOverflow": "{{names}} e altri {{count}}",
+          "presenceProfileOverflow": "{{names}} (+{{count}})",
           "removeProjectFailed": "Impossibile rimuovere il progetto",
           "wslFilesystemBoundaryTitle": "Questo progetto si trova su un’unità Windows",
           "wslFilesystemBoundaryDescription": "Git per questo progetto viene eseguito in {{distro}}, che accede alle unità Windows tramite il bridge del file system di WSL. Aspettati un git circa 20 volte più lento rispetto a una copia salvata dentro {{distro}}.",
@@ -3898,7 +3898,7 @@
             "openedIpv4Reason": "Un’altra app su questo computer usa localhost:{{port}}."
           }
         },
-        "duplicateProjectMore": "{{firstDetail}} (+{{count}} altri)"
+        "duplicateProjectMore": "{{firstDetail}} (+{{count}})"
       },
       "worktree": {
         "activation": {
@@ -3996,15 +3996,15 @@
         "cookie": {
           "import": {
             "toast": {
-              "undecryptableAppBound": "Impossibile decifrare {{value0}} cookie di questo browser perché usano la crittografia legata all’app. Puoi importare i cookie da un file con “Da file…”.",
-              "undecryptableAppBoundMixed": "Impossibile decifrare {{value0}} cookie di questo browser perché usano la crittografia legata all’app; altri {{value1}} non sono stati decifrati per un altro motivo. Puoi importare i cookie da un file con “Da file…”.",
+              "undecryptableAppBound": "Impossibile decifrare {{value0}} cookie di questo browser a causa della crittografia legata all’app. Puoi importare i cookie da un file con “Da file…”.",
+              "undecryptableAppBoundMixed": "Impossibile decifrare {{value0}} cookie di questo browser a causa della crittografia legata all’app; non decifrati per un altro motivo: {{value1}}. Puoi importare i cookie da un file con “Da file…”.",
               "undecryptableKeyring_one": "Impossibile decifrare {{value0}} cookie perché il portachiavi di sistema non era disponibile. Sblocca il portachiavi di accesso (o installa un provider Secret Service come gnome-keyring) e ripeti l’importazione.",
               "undecryptableKeyring_other": "Impossibile decifrare {{value0}} cookie perché il portachiavi di sistema non era disponibile. Sblocca il portachiavi di accesso (o installa un provider Secret Service come gnome-keyring) e ripeti l’importazione.",
-              "undecryptableKeyringMixed_one": "Impossibile decifrare {{value0}} cookie perché il portachiavi di sistema non era disponibile; altri {{value1}} non sono stati decifrati per un altro motivo. Sblocca il portachiavi di accesso (o installa un provider Secret Service come gnome-keyring) e ripeti l’importazione.",
-              "undecryptableKeyringMixed_other": "Impossibile decifrare {{value0}} cookie perché il portachiavi di sistema non era disponibile; altri {{value1}} non sono stati decifrati per un altro motivo. Sblocca il portachiavi di accesso (o installa un provider Secret Service come gnome-keyring) e ripeti l’importazione.",
-              "secretToolMissing": "Impossibile leggere {{count}} cookie cifrati di {{browser}} perché secret-tool non è installato. Installa libsecret-tools (o l’equivalente della tua distribuzione) e ripeti l’importazione.",
-              "cookieKeyLocked": "Impossibile leggere {{count}} cookie cifrati di {{browser}} perché l’accesso al portachiavi di sistema è bloccato o negato. Sblocca il portachiavi di accesso, consenti l’accesso se richiesto e ripeti l’importazione.",
-              "cookieKeyUnavailable": "Impossibile leggere {{count}} cookie cifrati di {{browser}}: impossibile leggere la chiave di crittografia dei cookie. Riprova l’importazione, importa i cookie con “Da file…” o accedi direttamente in Orca.",
+              "undecryptableKeyringMixed_one": "Impossibile decifrare {{value0}} cookie perché il portachiavi di sistema non era disponibile; non decifrati per un altro motivo: {{value1}}. Sblocca il portachiavi di accesso (o installa un provider Secret Service come gnome-keyring) e ripeti l’importazione.",
+              "undecryptableKeyringMixed_other": "Impossibile decifrare {{value0}} cookie perché il portachiavi di sistema non era disponibile; non decifrati per un altro motivo: {{value1}}. Sblocca il portachiavi di accesso (o installa un provider Secret Service come gnome-keyring) e ripeti l’importazione.",
+              "secretToolMissing": "Impossibile leggere alcuni cookie cifrati di {{browser}} ({{count}}) perché secret-tool non è installato. Installa libsecret-tools (o l’equivalente della tua distribuzione) e ripeti l’importazione.",
+              "cookieKeyLocked": "Impossibile leggere alcuni cookie cifrati di {{browser}} ({{count}}) perché l’accesso al portachiavi di sistema è bloccato o negato. Sblocca il portachiavi di accesso, consenti l’accesso se richiesto e ripeti l’importazione.",
+              "cookieKeyUnavailable": "Impossibile leggere alcuni cookie cifrati di {{browser}} ({{count}}): impossibile leggere la chiave di crittografia dei cookie. Riprova l’importazione, importa i cookie con “Da file…” o accedi direttamente in Orca.",
               "otherUndecryptableCookies_one": "{{count}} altro cookie non è stato decifrato per un altro motivo.",
               "otherUndecryptableCookies_other": "Altri {{count}} cookie non sono stati decifrati per un altro motivo.",
               "undecryptableUnknown_one": "{{value0}} cookie non è stato decifrato ed è stato saltato. Chiudi completamente il browser di origine e riprova l’importazione.",
@@ -4365,9 +4365,9 @@
           "antigravityServerError": "Utilizzo di Antigravity non disponibile al momento. L’API di Antigravity ha restituito un errore del server.",
           "antigravityUsageCommandUnsupported": "Utilizzo di Antigravity non disponibile. Questa versione della CLI di Antigravity risponde a `/usage` come a un prompt e non come a un comando, quindi Orca ha smesso di chiederlo per non consumare quota. Aggiorna `agy` e riavvia Orca.",
           "antigravityCliStartFailed": "Utilizzo di Antigravity non disponibile. Impossibile avviare la CLI di Antigravity: {{error}}.",
-          "antigravityUnsupportedSystemProxy": "Utilizzo di Antigravity non disponibile. Il proxy di sistema usa un protocollo (SOCKS4/QUIC) che `agy` non supporta. Configura un proxy HTTP, HTTPS o SOCKS5 in Impostazioni → Avanzate → Network.",
-          "antigravityConflictingSystemProxy": "Utilizzo di Antigravity non disponibile. Il proxy PAC di sistema instrada gli endpoint di quota e OAuth di Antigravity attraverso proxy diversi, che `agy` non può rappresentare insieme. Configura un solo proxy in Impostazioni → Avanzate → Network.",
-          "antigravityProxyAuthRequired": "Utilizzo di Antigravity non disponibile. Il proxy di rete richiede l’autenticazione (HTTP 407). Configura le credenziali del proxy in Impostazioni → Avanzate → Network.",
+          "antigravityUnsupportedSystemProxy": "Utilizzo di Antigravity non disponibile. Il proxy di sistema usa un protocollo (SOCKS4/QUIC) che `agy` non supporta. Configura un proxy HTTP, HTTPS o SOCKS5 in Impostazioni → Avanzate → Rete.",
+          "antigravityConflictingSystemProxy": "Utilizzo di Antigravity non disponibile. Il proxy PAC di sistema instrada gli endpoint di quota e OAuth di Antigravity attraverso proxy diversi, che `agy` non può rappresentare insieme. Configura un solo proxy in Impostazioni → Avanzate → Rete.",
+          "antigravityProxyAuthRequired": "Utilizzo di Antigravity non disponibile. Il proxy di rete richiede l’autenticazione (HTTP 407). Configura le credenziali del proxy in Impostazioni → Avanzate → Rete.",
           "antigravityQuotaUnreadable": "Utilizzo di Antigravity non disponibile. La CLI non è riuscita a leggere la quota di questo account.",
           "antigravityAgyReported": "Utilizzo di Antigravity non disponibile. agy ha segnalato: {{detail}}",
           "antigravityAgyReportedExit": "Utilizzo di Antigravity non disponibile. agy ha segnalato (uscita {{code}}): {{detail}}",
@@ -4523,7 +4523,7 @@
         "c33bfd664c": "Shell, renderer, sessioni e comportamento del terminale.",
         "a9fb10afca": "Terminale",
         "85f4fd7710": "Origini delle attività",
-        "ab4b21b58e": "Nomi dei branch, ref di base e Git AI Author.",
+        "ab4b21b58e": "Nomi dei branch, ref di base e autore IA di Git.",
         "09607cb0fe": "Git e controllo del codice sorgente",
         "33a5e1d597": "Connetti GitHub, GitLab, Linear e servizi di hosting del codice.",
         "2b043783ef": "Integrazioni",
@@ -5855,7 +5855,7 @@
             "2e26a06c70": "Aggiungi etichetta",
             "36341ffc66": "Assegna",
             "e369bf4fec": "Seleziona",
-            "linkedPullRequestsOverflow": "+{{count}} altre"
+            "linkedPullRequestsOverflow": "+{{count}} in più"
           },
           "ProjectGroupHeader": {
             "82a22d2079": "Attuale",
@@ -6991,7 +6991,7 @@
             "c22ea609fd": "Porte",
             "3a87d54dfb": "Nessuna porta dell’area di lavoro rilevata",
             "c174bbbfed": "Ricerca delle porte dell’area di lavoro...",
-            "2b84c4d11f": "{{value0}} dell’area di lavoro · {{value1}} esterne",
+            "2b84c4d11f": "{{value0}} dell’area di lavoro · esterne: {{value1}}",
             "portsAria_one": "Porte, {{count}} porta dell’area di lavoro",
             "portsAria_other": "Porte, {{count}} porte dell’area di lavoro",
             "portsTooltipWithExternal_one": "Porte — {{count}} porta dell’area di lavoro · {{externalCount}} esterne",
@@ -7117,8 +7117,8 @@
             "claudeResetKindWeeklyTitle": "Reset settimanale",
             "claudeResetKindFableTitle": "Reset di Fable",
             "claudeResetKindFullTitle": "Reset completo",
-            "claudeResetKindSession_one": "Reset di 5 ore",
-            "claudeResetKindSession_other": "Reset di 5 ore",
+            "claudeResetKindSession_one": "reset di 5 ore",
+            "claudeResetKindSession_other": "reset di 5 ore",
             "claudeResetKindWeekly_one": "reset settimanale",
             "claudeResetKindWeekly_other": "reset settimanali",
             "claudeResetKindFable_one": "reset di Fable",
@@ -7129,8 +7129,8 @@
             "claudeResetEffectWeekly": "ricarica subito il suo limite settimanale",
             "claudeResetEffectFable": "riporta al limite settimanale quanto usato in Fable",
             "claudeResetEffectFull": "ricarica subito il suo limite di 5 ore e settimanale",
-            "claudeResetOptionLeft": "{{count}} rimasti",
-            "claudeResetOptionLeftUntil": "{{count}} rimasti · da usare entro {{date}}",
+            "claudeResetOptionLeft": "Rimasti: {{count}}",
+            "claudeResetOptionLeftUntil": "Rimasti: {{count}} · da usare entro {{date}}",
             "claudeConfirmHostReset": "Questo usa un {{kind}} per {{account}} su {{host}} e {{effect}}.",
             "claudeConfirmHostResetCount": "Questo usa uno di {{count}} {{kind}} per {{account}} su {{host}} e {{effect}}.",
             "claudeConfirmAccountReset": "Questo usa un {{kind}} per {{account}} e {{effect}}.",
@@ -7837,7 +7837,7 @@
           "55c910f4f1": "- alcuni prezzi dei modelli non sono disponibili",
           "enableMuse": "Attiva Muse",
           "noLocalUsageYet": "Ancora nessun utilizzo locale di Claude, Codex, OpenCode o Muse. La panoramica si popolerà dopo che la prossima sessione di un agente avrà scritto i log dei token.",
-          "providersEnabledWithData": "{{enabled}} attivi - {{withData}} con dati",
+          "providersEnabledWithData": "Attivi: {{enabled}} - con dati: {{withData}}",
           "sessionCount_one": "{{formatted}} sessione",
           "sessionCount_other": "{{formatted}} sessioni"
         },
@@ -8026,7 +8026,7 @@
           "hideFolders": "Nascondi cartelle",
           "showFolders": "Mostra cartelle",
           "upToDateOne": "{{value0}} è aggiornata.",
-          "updatedSkipped": "{{value0}} · {{value1}} saltate",
+          "updatedSkipped": "{{value0}} · saltate: {{value1}}",
           "noUpdates": "Nessun aggiornamento disponibile",
           "updateServer": "Aggiorna Orca sul server per aggiornarne le skill di Orca.",
           "connectHost": "Connettiti a questo host SSH per controllarne le skill di Orca.",
@@ -8094,7 +8094,7 @@
           "6cb1fbe039": "Questo computer",
           "3677ae58e7": "Skill installate da Orca tramite link. Reinstallale, torna a una versione precedente o rimuovile.",
           "44d118a8f7": "Installate da Orca",
-          "dab29e4b54": "{{installed}} installate · {{updated}} aggiornate · {{keptLocal}} mantenute locali"
+          "dab29e4b54": "Installate: {{installed}} · aggiornate: {{updated}} · mantenute locali: {{keptLocal}}"
         },
         "SkillInstallReviewContent": {
           "157de228b4": "Esamina skill",
@@ -8196,7 +8196,7 @@
           "plugin": "Plugin"
         },
         "count": {
-          "selected": "{{count}} selezionate",
+          "selected": "Selezionate: {{count}}",
           "delete_one": "Elimina {{count}} skill",
           "delete_other": "Elimina {{count}} skill",
           "deleteFolder_one": "{{count}} cartella",
@@ -8273,7 +8273,7 @@
           "rowUpdate": "Aggiornamento",
           "rowNew": "Nuova",
           "chooseSkills": "Scegli cosa installare da questo link.",
-          "agentsCountBadge": "{{count}} selezionati",
+          "agentsCountBadge": "Selezionati: {{count}}",
           "targetAgentsHeader": "Agenti di destinazione",
           "deselectAll": "Deseleziona tutto",
           "selectAll": "Seleziona tutto",
@@ -8291,7 +8291,7 @@
           "exit": "Esci dalla selezione",
           "exitTooltip": "Esci dalla selezione · Esc",
           "title": "Seleziona le skill da condividere",
-          "selectAll": "Seleziona tutte le {{count}} idonee",
+          "selectAll": "Seleziona tutte le idonee ({{count}})",
           "clear": "Deseleziona",
           "deleteTitle": "Seleziona le skill da eliminare"
         },
@@ -8611,7 +8611,7 @@
           "9f4f14e821": "Puoi cambiarlo in seguito dal menu del progetto.",
           "b47ba1a9d2": "Anteprima di {{value0}}",
           "2251d41ebb": "Gruppi di worktree nascosti",
-          "5a9688802a": "Mostra altri {{value0}}",
+          "5a9688802a": "Mostra altro ({{value0}})",
           "294de4aeb2": "Mostra meno",
           "collapseAriaLabel": "Comprimi i worktree nascosti di {{repo}}",
           "expandAriaLabel": "Espandi i worktree nascosti di {{repo}}",
@@ -8756,7 +8756,7 @@
           "e5cb32a898": "Nascondi branch predefinito",
           "638a2d221d": "Nascondi sospese",
           "f506a1262a": "Filtra aree di lavoro",
-          "75405270ed": "Modifica filtri ({{value0}} attivi)",
+          "75405270ed": "Modifica filtri (attivi: {{value0}})",
           "489d1c8c9f": "Cerca progetti...",
           "ee240a39eb": "Modifica filtri",
           "automationCreated": "Nascondi create da automazioni",
@@ -9182,7 +9182,7 @@
           "openGlobalSettings": "Impostazioni globali",
           "searchHiddenPlaceholder_one": "Cerca in {{count}} worktree…",
           "searchHiddenPlaceholder_other": "Cerca in {{count}} worktree…",
-          "hiddenCount": "{{count}} nascosti",
+          "hiddenCount": "Nascosti: {{count}}",
           "showAllFrom": "Mostra tutto da {{value0}}",
           "sourceOptions": "{{value0}} opzioni"
         },
@@ -10566,7 +10566,7 @@
           "custom_theme_yaml_hint": "I temi personalizzati e della community devono essere file YAML in una cartella dei temi di Warp perché l’importazione automatica li trovi. Se hai clonato il repo pubblico dei temi di Warp, usa Scegli cartella per importare quella copia.",
           "choose_manually": "Scegli un file YAML di tema o una cartella da importare manualmente.",
           "skipped_files": "File saltati",
-          "more_skipped_files": "Altri {{value0}} file saltati.",
+          "more_skipped_files": "Altri file saltati: {{value0}}.",
           "cancel": "Annulla",
           "import_theme_one": "Importa {{value0}} tema",
           "import_theme_other": "Importa {{value0}} temi",
@@ -10614,9 +10614,9 @@
           "d12c81a103": "Nome utente Git",
           "53a0daed73": "Ordine dei gruppi nel controllo del codice sorgente",
           "7826f35f63": "Prefisso dei branch",
-          "f2765fbbf6": "Budget API di GitLab",
+          "f2765fbbf6": "Quota API di GitLab",
           "8cdbaf4b03": "Maiuscole chiave issue Jira",
-          "fdbcd676b0": "Budget API di GitHub",
+          "fdbcd676b0": "Quota API di GitHub",
           "074f7aa0d6": "Base di confronto predefinita",
           "prAutoRefreshUpdateFailed": "Impossibile modificare l’aggiornamento automatico delle PR su questo host.",
           "prAutoRefreshDefault": "Automatico",
@@ -10698,8 +10698,8 @@
           "1f3665e35a": "Configurazione MCP creata",
           "82436439eb": "Aggiungi configurazione MCP",
           "0a5c1ead54": "Crea configurazione vuota",
-          "detectedServers_one": "{{detected}} rilevati · {{count}} server",
-          "detectedServers_other": "{{detected}} rilevati · {{count}} server",
+          "detectedServers_one": "Rilevati: {{detected}} · {{count}} server",
+          "detectedServers_other": "Rilevati: {{detected}} · {{count}} server",
           "283bebb198": "Configurazioni MCP"
         },
         "MobileEmulatorAgentControlRow": {
@@ -10880,7 +10880,7 @@
           "fullCoverage_one": "L’unico agente rilevato ha la skill.",
           "fullCoverage_other": "Tutti i {{value0}} agenti rilevati hanno la skill.",
           "noCoverage": "Installa la skill qui sopra, poi ricontrolla.",
-          "partialCoverage": "{{value0}} agenti rilevati su {{value1}} hanno la skill."
+          "partialCoverage": "Agenti rilevati con la skill: {{value0}} su {{value1}}."
         },
         "PrivacyDiagnosticBundleControls": {
           "dc8404a930": "Crea file di diagnostica",
@@ -11293,7 +11293,7 @@
           "6742c7932c": "Comandi del terminale salvati, globali o per progetto.",
           "b79b5b31e9": "Shell, renderer, sessioni e comportamento del terminale.",
           "3de4bbb841": "Terminale",
-          "cfa34f4465": "Nomi dei branch, ref di base e Git AI Author.",
+          "cfa34f4465": "Nomi dei branch, ref di base e autore IA di Git.",
           "b07041697f": "Connetti GitHub, GitLab, Linear e servizi di hosting del codice.",
           "c9ca101a3b": "Integrazioni",
           "7807c11c4d": "Generali",
@@ -11428,7 +11428,7 @@
           "fe1f2c6572": "Modifica {{value0}}",
           "88bfbf1a9c": "Nessun preset di sparse checkout salvato per questo repository.",
           "17f8c4ce10": "Gestisci i set di cartelle salvati per creare worktree con sparse checkout.",
-          "8b64731aaf": "+{{value0}} altre",
+          "8b64731aaf": "+{{value0}} in più",
           "755c6a1a0d": "Conferma",
           "a7bcf206b1": "Eliminazione",
           "ba9ad2d4cd": "Data di aggiornamento sconosciuta",
@@ -12798,7 +12798,7 @@
           "search": {
             "16f53f7323": "gh",
             "d088806071": "github",
-            "40f9b815fd": "budget api",
+            "40f9b815fd": "quota api",
             "b7e52124c7": "limite di richieste",
             "ead733645f": "glab",
             "4808f065b3": "gitlab",
@@ -12848,10 +12848,10 @@
             "lowercase": "minuscolo",
             "85983bb4f9": "Ordine dei gruppi nel controllo del codice sorgente",
             "1ad8060ddc": "Base di confronto predefinita",
-            "b7562365cd": "Budget API di GitLab",
+            "b7562365cd": "Quota API di GitLab",
             "410e821889": "Aggiorna il branch base locale",
             "f760fc929e": "Maiuscole chiave issue Jira",
-            "52d52b099d": "Budget API di GitHub",
+            "52d52b099d": "Quota API di GitHub",
             "25eac7e904": "Prefisso dei branch"
           }
         },
@@ -13767,12 +13767,12 @@
         },
         "agent-awake-copy": {
           "modeTitle": "Mantieni il computer attivo",
-          "modeDescriptionWindows": "La modalità Agente impedisce la sospensione mentre gli agenti lavorano. Le impostazioni energetiche decidono cosa succede quando chiudi lo schermo.",
-          "modeDescriptionMac": "La modalità Agente impedisce la sospensione per inattività mentre gli agenti lavorano. Tieni aperto lo schermo.",
-          "modeDescriptionDefault": "La modalità Agente impedisce la sospensione mentre gli agenti lavorano, anche a schermo chiuso se le impostazioni energetiche lo consentono.",
+          "modeDescriptionWindows": "La modalità Agente impedisce la sospensione mentre gli agenti lavorano. Le impostazioni di alimentazione decidono cosa succede quando chiudi il coperchio.",
+          "modeDescriptionMac": "La modalità Agente impedisce la sospensione per inattività mentre gli agenti lavorano. Tieni aperto il coperchio.",
+          "modeDescriptionDefault": "La modalità Agente impedisce la sospensione mentre gli agenti lavorano, anche con il coperchio chiuso se le impostazioni di alimentazione lo consentono.",
           "lidNoteWindows": "La chiusura del coperchio segue le impostazioni di alimentazione del dispositivo.",
-          "lidNoteMac": "Chiudere lo schermo mette comunque questo Mac in sospensione.",
-          "lidNoteDefault": "Orca richiede che questo dispositivo resti attivo a schermo chiuso se le impostazioni energetiche lo consentono."
+          "lidNoteMac": "Chiudere il coperchio mette comunque questo Mac in sospensione.",
+          "lidNoteDefault": "Orca richiede che questo dispositivo rimanga attivo con il coperchio chiuso, se le impostazioni di alimentazione lo consentono."
         },
         "agent-status-hooks-copy": {
           "7707c15abb": "Hook di stato degli agenti",
@@ -14083,7 +14083,7 @@
         "EphemeralVmRecipeRow": {
           "useInWorkspace": "Usa nell’area di lavoro",
           "envLimited": "Gli script ricevono solo le variabili elencate in passEnv, più PATH, HOME e simili variabili di base.",
-          "envNamesMore": "{{names}} e altri {{count}}",
+          "envNamesMore": "{{names}} (+{{count}})",
           "envExposedAllowlist": "Gli script vengono eseguiti su questo computer e ricevono da passEnv queste credenziali: {{names}}.",
           "envExposedAll": "Gli script vengono eseguiti su questo computer con il tuo ambiente completo, incluso {{names}}. Imposta passEnv nella ricetta per passare solo ciò che serve."
         },
@@ -14154,7 +14154,7 @@
           "agent": "Agente",
           "agentArgs": "Argomenti della CLI",
           "commandTemplate": "Modello di comando",
-          "more": "+{{count}} altri",
+          "more": "+{{count}} in più",
           "plural": "Il salvataggio globale non cambierà {{count}} repository con ricette proprie.",
           "recipe": "Ricetta",
           "review": "Rivedi",
@@ -14277,14 +14277,14 @@
         },
         "GeneralRemoteServerUpdates": {
           "serverCount": "{{value0}} server associati",
-          "currentCount": "{{value0}} aggiornati",
-          "manualCount": "{{value0}} manuali",
+          "currentCount": "Aggiornati: {{value0}}",
+          "manualCount": "Manuali: {{value0}}",
           "offlineCount": "{{value0}} offline",
           "description": "Controlla e aggiorna da questo client i server Orca associati.",
           "serverCountOne": "1 server associato",
           "fdd271abf0": "Server Orca remoti",
-          "newerCount": "{{value0}} più recenti di questa app",
-          "olderCount": "{{value0}} meno recenti di questa app"
+          "newerCount": "Più recenti di questa app: {{value0}}",
+          "olderCount": "Meno recenti di questa app: {{value0}}"
         },
         "RemoteServerUpdateDialog": {
           "versionUnavailable": "Versione non disponibile",
@@ -15092,7 +15092,7 @@
           "confirm": "Sposta comunque"
         },
         "NotificationHostToggles": {
-          "offCount": "{{count}} disattivati",
+          "offCount": "Disattivati: {{count}}",
           "machines": "Computer",
           "machinesDescription": "Scegli quali computer possono inviarti notifiche qui. Ogni server associato include il lavoro instradato attraverso di esso."
         },
@@ -15189,7 +15189,7 @@
           "restoreRemovedCount": "Ripristina host rimossi ({{count}})…",
           "hostCount_one": "{{count}} host",
           "hostCount_other": "{{count}} host",
-          "selectMatching": "Seleziona tutti i {{count}} corrispondenti",
+          "selectMatching": "Seleziona tutti i corrispondenti ({{count}})",
           "testSelected": "Prova",
           "clearFilter": "Cancella filtro",
           "restoreRemovedLoading": "Ripristina host rimossi",
@@ -15620,12 +15620,12 @@
         },
         "settingLabels": {
           "claudeCodeThemeSync": "Adatta Claude Code al tema del terminale",
-          "editorFontFamily": "Famiglia di caratteri dell’editor",
+          "editorFontFamily": "Font dell’editor",
           "primarySelectionMiddleClickPaste": "Incolla la selezione con il clic centrale",
           "terminalBackgroundOpacity": "Opacità dello sfondo",
           "terminalBoldBrightColors": "Grassetto con colori brillanti",
-          "terminalColorOverrides": "Sostituzioni dei colori",
-          "terminalColorOverridesLight": "Sostituzioni dei colori (chiaro)",
+          "terminalColorOverrides": "Colori personalizzati",
+          "terminalColorOverridesLight": "Colori personalizzati (chiaro)",
           "terminalCursorBlink": "Lampeggio del cursore",
           "terminalCursorOpacity": "Opacità del cursore",
           "terminalCursorStyle": "Stile del cursore",
@@ -15634,12 +15634,12 @@
           "terminalDividerColorLight": "Colore del divisore (chiaro)",
           "terminalFastScrollSensitivity": "Velocità di scorrimento rapido",
           "terminalFocusFollowsMouse": "Il focus segue il mouse",
-          "terminalFontFamily": "Famiglia di caratteri",
-          "terminalFontSize": "Dimensione del carattere",
-          "terminalFontWeight": "Spessore del carattere",
+          "terminalFontFamily": "Famiglia di font",
+          "terminalFontSize": "Dimensione del font",
+          "terminalFontWeight": "Spessore del font",
           "terminalInactivePaneOpacity": "Opacità dei riquadri inattivi",
           "terminalInlineImages": "Immagini in linea",
-          "terminalLineHeight": "Altezza della riga",
+          "terminalLineHeight": "Interlinea",
           "terminalMinimumContrastRatio": "Contrasto dei colori",
           "terminalMouseHideWhileTyping": "Nascondi il mouse mentre scrivi",
           "terminalPaddingX": "Margine X",
@@ -15767,7 +15767,7 @@
             "1d8e182c32": "Visualizza file",
             "clipboardStagingUnavailable": "Impossibile copiare il file: l’archivio temporaneo di Orca non è disponibile",
             "revealInFinder": "Mostra nel Finder",
-            "openContainingFolder": "Apri cartella contenitore",
+            "openContainingFolder": "Apri la cartella che lo contiene",
             "revealInFileExplorer": "Mostra in Esplora file"
           },
           "FileExplorerToolbar": {
@@ -16955,8 +16955,8 @@
             "minutesAgo": "{{value0}} min fa",
             "hoursAgo": "{{value0}} h fa",
             "daysAgo": "{{value0}} g fa",
-            "monthsAgo": "{{value0}} mesi fa",
-            "yearsAgo": "{{value0}} anni fa",
+            "monthsAgo": "{{value0}} mese/i fa",
+            "yearsAgo": "{{value0}} anno/i fa",
             "userRole": "Tu",
             "agentRole": "Agente",
             "toolRole": "Strumento",
@@ -17671,7 +17671,7 @@
             "2f1a1d10c4": "Desktop",
             "af761a0c0d": "Impostazioni",
             "5d94e8ddcc": "Orca",
-            "dc1f3f5535": "Riprendi da dove eri",
+            "dc1f3f5535": "Riprendi da dove eri rimasto",
             "c2a0215163": "In attesa di input",
             "0c14dac908": "2 min",
             "609517273b": "Al lavoro",
@@ -17801,11 +17801,11 @@
           "rate": {
             "limit": {
               "display": {
-                "ebc0e8ecf1": "Caricamento del budget API di GitLab...",
-                "a2d3d1fdde": "Il budget API di GitLab non è disponibile.",
-                "a2f68645ac": "Aggiorna il budget API di GitLab",
+                "ebc0e8ecf1": "Caricamento della quota API di GitLab...",
+                "a2d3d1fdde": "La quota API di GitLab non è disponibile.",
+                "a2f68645ac": "Aggiorna la quota API di GitLab",
                 "2f9c16d6c3": "Orca usa REST tramite la CLI di GitLab.",
-                "14e144f7a7": "Budget API di GitLab",
+                "14e144f7a7": "Quota API di GitLab",
                 "0a891e8935": "API REST",
                 "953f7c6062": "Questo host GitLab non ha restituito le intestazioni dei limiti di richieste.",
                 "resetUnknown": "sconosciuto",
@@ -19102,7 +19102,7 @@
           "directoryAccessRequest": "Questa anteprima vuole leggere file in {{path}}.",
           "dismissAccessRequest": "Ignora",
           "allowDirectory": "Consenti cartella",
-          "directoryAccessRequestOverflow": "{{folders}} e altre {{count}}",
+          "directoryAccessRequestOverflow": "{{folders}} (+{{count}})",
           "directoryAccessRequestMultiple": "Questa anteprima vuole leggere file in {{folders}}.",
           "allowDirectories": "Consenti {{count}} cartelle",
           "editAddressControl": "Modifica indirizzo"
@@ -19878,7 +19878,7 @@
         "AutomationEditorDialogHeader": {
           "31f9253920": "Usa modello",
           "58f56b73d9": "Nome dell’automazione",
-          "1d9826933e": "Audit del repo nei giorni feriali",
+          "1d9826933e": "Audit del repo dal lunedì al venerdì",
           "4133d33862": "Crea automazione",
           "17086b48ee": "Modifica automazione"
         },
@@ -19921,7 +19921,7 @@
           "233b8c94b6": "Frequenza",
           "55b2ef82a4": "Ogni ora",
           "f0202f3a89": "Ogni giorno",
-          "57e83307d0": "Giorni feriali",
+          "57e83307d0": "Dal lunedì al venerdì",
           "837d902bba": "Ogni settimana",
           "ddba78647e": "Cron personalizzato"
         },
@@ -20034,11 +20034,11 @@
             "6023075b27": "Revisione giornaliera delle modifiche",
             "513401db93": "Prepara un riepilogo settimanale dei rischi di rilascio dallo stato attuale del progetto.",
             "39ed39280a": "Preparazione al rilascio",
-            "a7fbd32ddb": "Controlla dipendenze, test non riusciti e modifiche aperte rischiose ogni giorno feriale.",
-            "b84757677d": "Audit del repo nei giorni feriali",
+            "a7fbd32ddb": "Dal lunedì al venerdì, controlla dipendenze, test non riusciti e modifiche aperte rischiose.",
+            "b84757677d": "Audit del repo dal lunedì al venerdì",
             "repoHealth": {
               "category": "Salute del repo",
-              "name": "Audit del repo nei giorni feriali",
+              "name": "Audit del repo dal lunedì al venerdì",
               "prompt": "Verifica lo stato di salute del repository. Controlla gli aggiornamenti delle dipendenze, i test non riusciti, lo stato di lint/typecheck e le modifiche aperte rischiose. Riassumi i risultati e suggerisci la prossima azione."
             },
             "releasePrep": {
@@ -20072,7 +20072,7 @@
               "ba20c92073": "Pianificazione personalizzata",
               "a95afb7483": "Ogni ora al minuto :{{minute}}",
               "280ccd2701": "Ogni giorno alle {{time}}",
-              "3f1422adc1": "Giorni feriali alle {{time}}",
+              "3f1422adc1": "Dal lunedì al venerdì alle {{time}}",
               "cc71e252ba": "Ogni {{day}} alle {{time}}"
             }
           }
@@ -20628,7 +20628,7 @@
             "daysAgo": "{{count}} g fa",
             "monthsAgo_one": "{{count}} mese fa",
             "monthsAgo_other": "{{count}} mesi fa",
-            "yearsAgo": "{{count}} anni fa"
+            "yearsAgo": "{{count}} anno/i fa"
           }
         }
       },
@@ -20863,7 +20863,7 @@
         "needsActionChip": "Azione richiesta: {{value0}}",
         "unresolvedChip": "Non risolti: {{value0}}",
         "noChecks": "Nessun controllo trovato",
-        "passingSummary": "{{value0}} controlli superati su {{value1}}"
+        "passingSummary": "Controlli superati: {{value0}} su {{value1}}"
       },
       "BrowserPane": {
         "streamConnectionLost": "Connessione al server remoto persa.",
@@ -21265,7 +21265,7 @@
           "sortPopular": "Più installati",
           "sortNewest": "Più recenti",
           "sortName": "Nome",
-          "showMore": "Mostra altri · {{value0}} rimanenti",
+          "showMore": "Mostra altri · rimanenti: {{value0}}",
           "showEverything": "Tutti i plugin"
         }
       },
@@ -21684,7 +21684,7 @@
         "providerExitedRow": "{{agent}} si è fermato mentre questa risposta era in corso. Puoi continuare in questa conversazione.",
         "providerExitedRejection": "{{agent}} si è fermato prima dell’invio di questo messaggio.",
         "providerExitedAnswer": "{{agent}} si è fermato, quindi la tua risposta non è stata inviata. Invia un messaggio per continuare.",
-        "claudeEffortInvalid": "L’impegno di Claude non è valido; scegli low, medium, high, xhigh o max e invia di nuovo.",
+        "claudeEffortInvalid": "Il livello di ragionamento di Claude non è valido; scegli low, medium, high, xhigh o max e invia di nuovo.",
         "modelUnavailable": "{{agent}} non è riuscito a usare {{detail}}. Scegli un altro modello e invia di nuovo.",
         "modelUnavailableUpdate": "{{agent}} non è riuscito a usare {{detail}}. Aggiorna {{agent}} alla versione {{minimumVersion}} o successiva per mantenerlo dopo un riavvio, oppure scegli un altro modello e invia di nuovo.",
         "modelNotSelected": "{{agent}} non ha alcun modello selezionato. Controlla la selezione del modello e l’accesso a {{agent}}, poi invia di nuovo.",
@@ -21885,7 +21885,7 @@
         "partial": "Diff parziale",
         "changedFiles_one": "{{count}} file modificato",
         "changedFiles_other": "{{count}} file modificati",
-        "showMoreFiles": "Mostra altri {{count}}",
+        "showMoreFiles": "Mostra altro ({{count}})",
         "hide": "Nascondi",
         "hidden": "Orca non mostrerà più i diff dei turni",
         "showDiff": "Mostra diff: {{path}}",
@@ -22036,7 +22036,7 @@
         "sessionAttachmentsFailed": "Impossibile aprire la chat di {{agent}}. Usa Riprova nella chat, poi allega di nuovo i file.",
         "pasteUnavailable": "Impossibile incollare — al momento questa chat non accetta input.",
         "model": "Modello",
-        "effort": "Impegno",
+        "effort": "Livello di ragionamento",
         "fastMode": "Modalità veloce",
         "speed": "Velocità",
         "thinking": "Ragionamento",
@@ -22044,7 +22044,7 @@
         "chooseInAgentPicker": "Scegli nel selettore degli agenti…",
         "searchModels": "Cerca modelli…",
         "noModelsMatch": "Nessun modello corrisponde alla ricerca.",
-        "noEffortLevels": "Nessun livello di impegno",
+        "noEffortLevels": "Nessun livello di ragionamento",
         "notSet": "Non impostato",
         "toggleOption": "Attiva/disattiva {{value0}}",
         "sentNotConfirmed": "Inviato all’agente — non confermato",
@@ -22103,7 +22103,7 @@
         "noMatchingChats": "Nessuna chat corrispondente",
         "noOtherChats": "Nessun’altra chat",
         "retryChats": "Riprova",
-        "modelAndEffort": "Modello e impegno",
+        "modelAndEffort": "Modello e livello di ragionamento",
         "modelsLoading": "Caricamento modelli…",
         "signInForModels": "Accedi per vedere i modelli che puoi usare.",
         "convertingImage": "Conversione di {{name}} in JPEG…",
@@ -22576,7 +22576,7 @@
         "foldedCount": "{{count}} messaggi",
         "foldedCount_one": "{{count}} messaggi",
         "foldedCount_other": "{{count}} messaggi",
-        "foldedSinglePreview": "{{subject}} e altri {{more}}",
+        "foldedSinglePreview": "{{subject}} (+{{more}})",
         "row": {
           "started": "Avviato",
           "forItems": "per",
@@ -22722,7 +22722,7 @@
         "couldNotSend": "Impossibile inviare",
         "retry": "Riprova",
         "showLessRows": "Mostra meno",
-        "moreRows": "+{{value0}} altri",
+        "moreRows": "+{{value0}} in più",
         "tooLongToSave": "Troppo lungo da salvare. Accorcialo.",
         "tooLongToSaveQuoted": "Troppo lungo da salvare. Accorcialo o rimuovi la citazione.",
         "switchesTo": "Passa a {{agent}}"
@@ -22797,8 +22797,8 @@
         "annotateUnavailable": "Questa immagine non è più sullo schermo. Chiudi l’anteprima e riaprila per annotare."
       },
       "goalControl": {
-        "settingsRejected": "Codex non è riuscito ad applicare il modello e l’impegno selezionati. Questa modifica all’obiettivo non è stata inviata. Controlla la selezione e riprova.",
-        "settingsUnconfirmed": "Codex non ha confermato il modello e l’impegno selezionati. Questa modifica all’obiettivo non è stata inviata. Controlla la chat e riprova.",
+        "settingsRejected": "Codex non è riuscito ad applicare il modello e il livello di ragionamento selezionati. Questa modifica all’obiettivo non è stata inviata. Controlla la selezione e riprova.",
+        "settingsUnconfirmed": "Codex non ha confermato il modello e il livello di ragionamento selezionati. Questa modifica all’obiettivo non è stata inviata. Controlla la chat e riprova.",
         "pauseUnconfirmed": "Codex si è fermato, ma la pausa dell’obiettivo non è stata confermata. Controlla l’obiettivo prima di continuare.",
         "workloadUnconfirmed": "Codex ha accettato l’interruzione. Impossibile verificare che tutto il lavoro in background sia terminato. Controlla eventuali comandi in esecuzione prima di continuare.",
         "stopUnconfirmed": "Codex non ha potuto confermare l’interruzione. Controlla la chat prima di continuare.",
@@ -22824,10 +22824,10 @@
         "review": "Rivedi le modifiche correnti",
         "contextUsage": "Mostra l’utilizzo del contesto",
         "contextEstimated": "Mostra l’utilizzo stimato del contesto",
-        "modelAndEffort": "Scegli il modello e l’impegno di ragionamento",
+        "modelAndEffort": "Scegli il modello e il livello di ragionamento",
         "modelTerminal": "Apri il selettore del modello nel terminale",
         "model": "Scegli il modello",
-        "effort": "Scegli l’impegno di ragionamento",
+        "effort": "Scegli il livello di ragionamento",
         "ide": "Includi il contesto dell’IDE",
         "permissions": "Scegli cosa può fare Codex",
         "keymap": "Rimappa le scorciatoie della TUI",
@@ -22991,9 +22991,9 @@
         "commandTakesNoArguments": "Usa /{{name}} senza argomenti.",
         "commandUnsupportedByHost": "/{{name}} non è supportato da questo host della chat.",
         "modelPickerFailed": "Impossibile aprire il selettore del modello.",
-        "effortPickerFailed": "Impossibile aprire il selettore dell’impegno.",
+        "effortPickerFailed": "Impossibile aprire il selettore del livello di ragionamento.",
         "modelApplyFailed": "Impossibile applicare il modello {{value}}.",
-        "effortApplyFailed": "Impossibile applicare l’impegno {{value}}."
+        "effortApplyFailed": "Impossibile applicare il livello di ragionamento {{value}}."
       },
       "githubPeek": {
         "updated": "aggiornata {{time}}",
@@ -23289,10 +23289,10 @@
         "toggle": "Usa {{name}}",
         "actionFailed": "Impossibile completare l’operazione. Riprova.",
         "summary": {
-          "connected": "{{count}} connessi",
+          "connected": "Connessi: {{count}}",
           "needsAuth_one": "{{count}} richiede l’accesso",
           "needsAuth_other": "{{count}} richiedono l’accesso",
-          "failed": "{{count}} non riusciti",
+          "failed": "Non riusciti: {{count}}",
           "signingIn": "accesso a {{name}} in corso"
         },
         "source": {
@@ -23704,7 +23704,7 @@
         "subagentCount_one": "{{count}} subagente",
         "subagentCount_other": "{{count}} subagenti",
         "failedCount": "Non riusciti: {{count}}",
-        "needsYouCount": "{{count}} richiede il tuo intervento",
+        "needsYouCount": "{{count}} in attesa di te",
         "runningCount": "In esecuzione: {{count}}",
         "stopAll": "Interrompi tutti",
         "clearFailed": "Rimuovi non riusciti",
@@ -23969,8 +23969,8 @@
           "presetChanged": "Con modifiche",
           "sortOldest": "Prima le meno recenti",
           "sortNewest": "Prima le più recenti",
-          "shown": "{{count}} mostrate",
-          "undeletable": "{{count}} non eliminabili",
+          "shown": "Mostrate: {{count}}",
+          "undeletable": "Non eliminabili: {{count}}",
           "searchLabel": "Cerca aree di lavoro",
           "noWorkspaces": "Nessuna area di lavoro trovata.",
           "noMatches": "Nessuna area di lavoro corrisponde a questi filtri.",
@@ -23982,8 +23982,8 @@
           "noWorkspaces": "Nessuna area di lavoro trovata.",
           "fallbackRepository": "un repository",
           "gitListFailed": "Git non è riuscito a elencare i worktree",
-          "multipleErrorsWithMore_one": "Impossibile verificare {{count}} repository ({{names}} e altri {{moreCount}}). Alcune aree di lavoro potrebbero mancare. Aggiorna per riprovare.",
-          "multipleErrorsWithMore_other": "Impossibile verificare {{count}} repository ({{names}} e altri {{moreCount}}). Alcune aree di lavoro potrebbero mancare. Aggiorna per riprovare.",
+          "multipleErrorsWithMore_one": "Impossibile verificare {{count}} repository ({{names}}, +{{moreCount}}). Alcune aree di lavoro potrebbero mancare. Aggiorna per riprovare.",
+          "multipleErrorsWithMore_other": "Impossibile verificare {{count}} repository ({{names}}, +{{moreCount}}). Alcune aree di lavoro potrebbero mancare. Aggiorna per riprovare.",
           "multipleErrorsCount_one": "Impossibile verificare {{count}} repository ({{names}}). Alcune aree di lavoro potrebbero mancare. Aggiorna per riprovare.",
           "multipleErrorsCount_other": "Impossibile verificare {{count}} repository ({{names}}). Alcune aree di lavoro potrebbero mancare. Aggiorna per riprovare.",
           "readyCount_one": "{{count}} area di lavoro trovata.",
@@ -24553,8 +24553,8 @@
           "workspaceCountWithSize_other": "{{count}} aree di lavoro · {{size}}",
           "workspaceCount_one": "1 area di lavoro",
           "workspaceCount_other": "{{count}} aree di lavoro",
-          "matchingNowWithSize": "{{count}} corrispondenti ora · {{size}}",
-          "matchingNow": "{{count}} corrispondenti ora",
+          "matchingNowWithSize": "Corrispondenti ora: {{count}} · {{size}}",
+          "matchingNow": "Corrispondenti ora: {{count}}",
           "workspaceCountWithSizeHide_one": "1 area di lavoro · {{size}} · Nascondi",
           "workspaceCountWithSizeHide_other": "{{count}} aree di lavoro · {{size}} · Nascondi",
           "workspaceCountHide_one": "1 area di lavoro · Nascondi",
@@ -24574,17 +24574,17 @@
           "empty": "La pulizia non è ancora stata eseguita.",
           "unfinished": "Non completata",
           "nothingRemoved": "Niente da pulire",
-          "removedCount": "{{count}} rimosse",
-          "keptCount": "{{count}} mantenute",
-          "failedCount": "{{count}} non riuscite",
+          "removedCount": "Rimosse: {{count}}",
+          "keptCount": "Mantenute: {{count}}",
+          "failedCount": "Non riuscite: {{count}}",
           "removed": "Rimosse · {{count}}",
           "failed": "Non riuscite · {{count}}",
           "archived": "Archiviata",
           "deleted": "Eliminata",
           "kept": "Mantenute · {{count}}",
-          "showMore": "Mostra altre {{count}}",
+          "showMore": "Mostra altro ({{count}})",
           "showFewer": "Mostra meno",
-          "waiting": "Inattiva da {{elapsed}} giorni su {{after}}",
+          "waiting": "Giorni di inattività: {{elapsed}} su {{after}}",
           "notListed_one": "Un’altra area di lavoro mantenuta non è elencata.",
           "notListed_other": "Altre {{count}} aree di lavoro mantenute non sono elencate.",
           "chatsDeletedCount_one": "1 chat eliminata",
@@ -25378,7 +25378,7 @@
       "itemDocs": "Aggiorna la documentazione",
       "idle": "Inattivo",
       "inProgressCount": "{{count}} in corso",
-      "needsYouCount": "{{count}} richiede il tuo intervento",
+      "needsYouCount": "{{count}} in attesa di te",
       "itemsAsk": "Correggi l’esportazione CSV e il bug di accesso su Safari, e aggiorna la documentazione.",
       "itemsReply": "Me ne occupo. Seguo ognuna come elemento.",
       "askAnything": "Chiedi qualsiasi cosa",
@@ -25471,7 +25471,7 @@
   "newWorkspace": {
     "memberBaseBranches": {
       "title": "Branch di base dei membri ({{count}})",
-      "overrideCount": "{{count}} sostituiti",
+      "overrideCount": "Sostituiti: {{count}}",
       "usingDefaults": "Predefiniti del progetto",
       "memberInputAria": "Branch di base per {{name}}",
       "choose": "Repo",
@@ -25616,7 +25616,7 @@
         "planCustomCommandEmpty": "Il comando personalizzato è vuoto. Aggiungine uno in Impostazioni → Git → Messaggi di commit con IA.",
         "planAgentUnsupported": "L’agente \"{{agent}}\" non supporta i messaggi di commit con IA.",
         "planModelUnavailable": "Il modello \"{{model}}\" non è disponibile per {{label}}.",
-        "planModelWithoutThinking": "Il modello \"{{model}}\" non supporta un livello di impegno di ragionamento.",
+        "planModelWithoutThinking": "Il modello \"{{model}}\" non supporta un livello di ragionamento.",
         "planThinkingLevelInvalid": "Il livello di ragionamento \"{{level}}\" non è valido per {{model}}.",
         "openCodeInvalidEvents": "OpenCode ha restituito eventi JSON non validi.",
         "antigravityInvalidEvents": "Antigravity ha restituito eventi JSON non validi.",
@@ -25789,9 +25789,9 @@
     },
     "projectSecrets": {
       "checkFailedTitle": "Impossibile verificare i segreti obbligatori su questo host",
-      "missingTitle": "{{count}} segreti obbligatori non associati",
-      "failedTitle": "{{count}} segreti obbligatori non risolti",
-      "attentionTitle": "{{count}} segreti obbligatori richiedono attenzione",
+      "missingTitle": "Segreti obbligatori non associati: {{count}}",
+      "failedTitle": "Segreti obbligatori non risolti: {{count}}",
+      "attentionTitle": "Segreti obbligatori che richiedono attenzione: {{count}}",
       "configure": "Configura"
     }
   },
@@ -25924,7 +25924,7 @@
       "clearedAndTurnedOff": "Ricerca disattivata e dati di ricerca cancellati.",
       "thisComputer": "Questo computer",
       "remoteServers": "Server Orca remoti",
-      "showMore": "Mostra altri {{count}}",
+      "showMore": "Mostra altro ({{count}})",
       "showFewer": "Mostra meno",
       "openInSidebar": "Apri nella barra laterale",
       "openInSidebarCopy": "Scrivi quello che ricordi, oppure chiedi a un agente: “trova la sessione in cui abbiamo risolto il timeout del login.”",
@@ -26257,14 +26257,14 @@
       "googleCode": "Inserisci il codice di Google"
     },
     "automaticSwitchReason": {
-      "noOtherAccount": "{{agent}} ha esaurito l’utilizzo. Hai un solo account {{agent}} salvato, quindi non ce n’è un altro a cui passare.",
-      "allCoolingDown": "Tutti gli account {{agent}} salvati hanno esaurito l’utilizzo. Questa chat continuerà quando uno si azzera.",
-      "allCoolingDownModel": "Tutti gli account {{agent}} salvati hanno esaurito l’utilizzo di {{model}}. La chat continuerà quando uno si ripristina.",
-      "allCoolingDownUnnamedModel": "Tutti gli account {{agent}} salvati hanno esaurito l’utilizzo di questo modello. La chat continuerà quando uno si ripristina.",
-      "allPaused": "{{agent}} ha esaurito l’utilizzo e gli altri tuoi account sono in pausa. Riprendine uno nelle Impostazioni per cambiare.",
-      "notSignedIn": "{{agent}} ha esaurito l’utilizzo. Devi accedere di nuovo agli altri account prima che Orca possa cambiare.",
+      "noOtherAccount": "{{agent}} ha raggiunto il limite di utilizzo. Hai salvato un solo account {{agent}}, quindi non puoi passare a un altro.",
+      "allCoolingDown": "Tutti gli account {{agent}} salvati hanno raggiunto il limite di utilizzo. Questa chat continuerà quando uno dei limiti si azzera.",
+      "allCoolingDownModel": "Tutti gli account {{agent}} salvati hanno raggiunto il limite di utilizzo di {{model}}. Questa chat continuerà quando uno dei limiti si azzera.",
+      "allCoolingDownUnnamedModel": "Tutti gli account {{agent}} salvati hanno raggiunto il limite di utilizzo di questo modello. Questa chat continuerà quando uno dei limiti si azzera.",
+      "allPaused": "{{agent}} ha raggiunto il limite di utilizzo e gli altri tuoi account sono in pausa. Riattivane uno nelle Impostazioni per cambiare account.",
+      "notSignedIn": "{{agent}} ha raggiunto il limite di utilizzo. Devi accedere di nuovo agli altri account prima che Orca possa cambiare account.",
       "couldNotCheck": "Impossibile controllare gli altri account {{agent}}, quindi questa chat resta su questo.",
-      "historyCannotMove": "{{agent}} ha esaurito l’utilizzo, ma questa chat non può continuare su un altro account. Avvia una nuova chat per usarne uno.",
+      "historyCannotMove": "{{agent}} ha raggiunto il limite di utilizzo, ma questa chat non può continuare su un altro account. Avvia una nuova chat per usarne uno.",
       "staysOnProfile": "Questa chat resta su {{from}}. Le nuove chat usano {{to}}.",
       "onwardMoved": "{{from}} non ha effettuato l’accesso. Passato a {{to}}.",
       "onwardStopped": "{{from}} non ha effettuato l’accesso e nessun altro account {{agent}} è pronto. Accedi a {{from}} per continuare."
@@ -26622,7 +26622,7 @@
     "failed": "Ricerca non riuscita. Riprova.",
     "filters": {
       "toggle": "Mostra/nascondi dettagli di ricerca",
-      "active": "{{count}} attivi",
+      "active": "Filtri attivi: {{count}}",
       "includeSummary": "Includi: {{patterns}}",
       "excludeSummary": "Escludi: {{patterns}}"
     },
@@ -26637,7 +26637,7 @@
       "batchNoneDeleted_one": "Impossibile eliminare {{count}} branch",
       "batchNoneDeleted_other": "Impossibile eliminare {{count}} branch",
       "batchRow": "<branch/>: <reason/>",
-      "moreCount_one": "+ altri {{count}}",
+      "moreCount_one": "+{{count}} altro",
       "moreCount_other": "+ altri {{count}}",
       "notPending": "Non è più in attesa di eliminazione.",
       "checkedOut": "Con checkout in un altro worktree.",
@@ -26856,7 +26856,7 @@
       "lastKnownStatus": "Ultimo stato noto",
       "reviewTarget": "Branch di destinazione: {{branch}}",
       "reviewUrlRequired": "Incolla l’URL della revisione per verificarne il repository e il provider.",
-      "stackSummary": "{{count}} collegati: {{references}}",
+      "stackSummary": "Collegati ({{count}}): {{references}}",
       "sessionsForItem": "Sessioni e terminali per {{label}} · {{count}}",
       "checksFailed": "Non riusciti",
       "checksPending": "In attesa",
@@ -27140,7 +27140,7 @@
       "linkedWorktrees": "Worktree collegati"
     },
     "scan": {
-      "moreErrors": "Altri {{value0}} errori di scansione"
+      "moreErrors": "Altri errori di scansione: {{value0}}"
     },
     "status": {
       "notManaged": "Non gestito"
@@ -27148,7 +27148,7 @@
     "chart": {
       "folderSizes": "Dimensioni cartelle",
       "clickToZoom": "Fai clic su un’area di lavoro per ingrandire",
-      "moreItems": "altri {{value0}}"
+      "moreItems": "{{value0}} in più"
     },
     "window": {
       "errorTitle": "Spazio ha riscontrato un errore.",
@@ -27381,7 +27381,7 @@
       "autoMovedNoticeSkipped_other": "{{count}} progetti sono rimasti su questo computer perché la loro cartella è già un progetto sull’host WSL. Rimuovi la copia che non ti serve. Per tenere invece la copia di questo computer, rimuovi prima il progetto sull’host {{distro}}, poi usa Sposta progetti su quell’host in Impostazioni.",
       "autoMovedNoticeSkippedNamed_one": "{{count}} progetto è rimasto su questo computer perché la sua cartella è già un progetto sull’host WSL: {{names}}. Rimuovi la copia che non ti serve. Per tenere invece la copia di questo computer, rimuovi prima il progetto sull’host {{distro}}, poi usa Sposta progetti su quell’host in Impostazioni.",
       "autoMovedNoticeSkippedNamed_other": "{{count}} progetti sono rimasti su questo computer perché la loro cartella è già un progetto sull’host WSL: {{names}}. Rimuovi la copia che non ti serve. Per tenere invece la copia di questo computer, rimuovi prima il progetto sull’host {{distro}}, poi usa Sposta progetti su quell’host in Impostazioni.",
-      "autoMovedNoticeSkippedNamesMore": "{{names}} e altri {{others}}",
+      "autoMovedNoticeSkippedNamesMore": "{{names}} (+{{others}})",
       "autoMovedNoticeOk": "OK",
       "autoStoppedNotice": "Orca ha smesso di spostare da solo i tuoi progetti {{distro}}.",
       "autoStoppedNoticeDetail": "Controlla l’host {{distro}} in Impostazioni, poi scegli Ricontrolla."
@@ -27504,7 +27504,7 @@
       "checkingProcesses": "Controllo processi…",
       "refreshFailed": "Impossibile aggiornare. Vengono mostrati gli ultimi PTY rilevati.",
       "selected": "Selezionato",
-      "selectedCount": "{{count}} selezionati",
+      "selectedCount": "Selezionati: {{count}}",
       "clearSelection": "Deseleziona",
       "endCount": "Termina {{count}}",
       "notEnded": "Non terminato",
@@ -28107,8 +28107,8 @@
     "searchModels": "Cerca modelli",
     "noModels": "Nessun modello corrisponde alla ricerca.",
     "argumentsTerminalHint": "Si applica solo agli avvii nel terminale (CLI)",
-    "chatChoicesNote": "Le scelte di modello o impegno di {{agent}} senza un flag CLI si applicano alle chat.",
-    "composedChoicesNote": "Le scelte di impegno e velocità di {{agent}} sono incluse nell’argomento del modello.",
+    "chatChoicesNote": "Le scelte di modello o livello di ragionamento di {{agent}} senza un flag CLI si applicano alle chat.",
+    "composedChoicesNote": "Le scelte di livello di ragionamento e velocità di {{agent}} sono incluse nell’argomento del modello.",
     "searchAgentModels": "Cerca modelli di {{agent}}…",
     "searchAllModelsAndAgents": "Cerca tra tutti i modelli e gli agenti",
     "searchAllModelsAndAgentsEllipsis": "Cerca tra tutti i modelli e agenti…",
@@ -28218,7 +28218,7 @@
         "missingValue": "\"{{option}}\" richiede un valore.",
         "valueNotAllowed": "\"{{option}} {{value}}\" non è consentito. Gli argomenti aggiuntivi di {{agent}} accettano solo \"{{option}} {{prefix}}<level>\".",
         "modelRepeated": "Gli argomenti aggiuntivi impostano il modello più di una volta.",
-        "effortRepeated": "Gli argomenti aggiuntivi impostano l’impegno più di una volta."
+        "effortRepeated": "Gli argomenti aggiuntivi impostano il livello di ragionamento più di una volta."
       },
       "hostUpdateRequired": "Aggiorna Orca su questo host per usare gli argomenti aggiuntivi."
     },
@@ -28284,7 +28284,7 @@
       "onOwnerMessage": "sui tuoi messaggi",
       "slackThread": "in un thread in {{channel}}",
       "slackThreadUnnamed": "in un thread in un canale Slack",
-      "andMore": "{{names}} e altri {{count}}",
+      "andMore": "{{names}} (+{{count}})",
       "orMore_one": "{{names}} o {{count}} altro",
       "orMore_other": "{{names}} o altri {{count}}",
       "orMore": "{{names}} o altri {{count}}",
@@ -28848,15 +28848,15 @@
       "addOrStandalone": "Aggiungi un progetto o lascia il bot senza progetto."
     },
     "section": {
-      "scrollLeft": "Scorri a sinistra · {{amount}} nascosti",
-      "scrollRight": "Scorri a destra · {{amount}} nascosti",
+      "scrollLeft": "Scorri a sinistra · nascosti: {{amount}}",
+      "scrollRight": "Scorri a destra · nascosti: {{amount}}",
       "title": "Bot",
       "newBot": "Nuovo bot",
       "emptyCardTitle": "Il tuo collega IA",
       "emptySkip": "Salta",
       "expand": "Espandi Bot",
       "collapse": "Comprimi Bot",
-      "summary": "{{action}}, {{total}} bot, {{attention}} richiedono il tuo intervento, {{unread}} non letti, {{working}} al lavoro",
+      "summary": "{{action}}, {{total}} bot, {{attention}} in attesa di te, non letti: {{unread}}, {{working}} al lavoro",
       "new": "Nuovo bot o gruppo",
       "expandAll": "Espandi tutti i bot",
       "collapseAll": "Comprimi tutti i bot",
@@ -28908,11 +28908,11 @@
       "removeAll": "Rimuovi tutti",
       "removeAllPrompt_one": "Rimuovere tutti ({{count}})?",
       "removeAllPrompt_other": "Rimuovere tutti ({{count}})?",
-      "showMore": "Mostra altre {{count}}",
+      "showMore": "Mostra altro ({{count}})",
       "showLess": "Mostra meno",
       "selectedHeading": "Selezionate",
       "canAsk": "Possono chiedere",
-      "selected": "{{count}} selezionate",
+      "selected": "Selezionate: {{count}}",
       "addOne": "Aggiungi 1 persona",
       "addMany": "Aggiungi {{count}} persone",
       "searchIn": "Cerca persone in {{workspace}}",
@@ -28922,7 +28922,7 @@
       "cap": "Qui il massimo è {{count}} persone.",
       "saving": "Salvataggio…",
       "retry": "Riprova",
-      "addedCount": "{{count}} su {{max}} aggiunte",
+      "addedCount": "Aggiunte: {{count}} su {{max}}",
       "addFailed": "Impossibile aggiungere {{names}}.",
       "removeFailed": "Impossibile rimuovere le persone che hai aggiunto.",
       "keptOnlyMe": "Rimossi: {{names}}.",
@@ -28967,7 +28967,7 @@
       "chat": "Chat"
     },
     "workspaces": {
-      "showMore": "Mostra altre {{count}}",
+      "showMore": "Mostra altro ({{count}})",
       "showFewer": "Mostra meno",
       "moreAgents_one": "{{count}} altro agente",
       "moreAgents_other": "Altri {{count}} agenti",
@@ -29209,7 +29209,7 @@
       "ranYesterday": "Eseguita ieri",
       "failed": "Non riuscita",
       "running": "In esecuzione",
-      "all": "Tutte le {{count}} automazioni",
+      "all": "Tutte le automazioni ({{count}})",
       "pausedCount": "{{count}} in pausa",
       "next": "Prossima",
       "runNow": "Esegui ora",
@@ -29436,12 +29436,12 @@
       "startFailed": "Quel suggerimento non è più in elenco.",
       "newSuggestions_one": "{{count}} nuovo suggerimento · fai clic per vederlo",
       "newSuggestions_other": "{{count}} nuovi suggerimenti · fai clic per vederli",
-      "newCount": "{{count}} nuovi",
+      "newCount": "nuovi: {{count}}",
       "newSuggestions": "{{count}} nuovi suggerimenti · fai clic per vederli",
       "lookingShort": "Ricognizione in corso"
     },
     "firstScreen": {
-      "namesMore": "{{names}} e altri {{count}}",
+      "namesMore": "{{names}} (+{{count}})",
       "stepCreate": "Crea bot",
       "stepReply": "Primo messaggio",
       "notSignedInOnHost": "{{agent}} non ha eseguito l’accesso su {{host}}.",
@@ -29521,7 +29521,7 @@
       "removingDefault": "Se rimuovi {{name}}, Risposte passa a Solo se menzionati.",
       "unavailableBot": "Bot non disponibile",
       "allBotsCount": "Tutti i bot · {{count}}",
-      "mentionedCount": "{{count}} menzionati",
+      "mentionedCount": "Menzionati: {{count}}",
       "correctMention": "Correggi menzione",
       "memberRemoved": "Membro rimosso",
       "composerPlaceholder": "Scrivi al gruppo, @ per menzionare un bot",
@@ -29546,7 +29546,7 @@
       "you": "Tu",
       "namePlaceholder": "Dai un nome al gruppo",
       "useSuggestion": "Usa “{{name}}”",
-      "picked": "{{count}} scelti",
+      "picked": "Scelti: {{count}}",
       "filter": "Filtra bot",
       "pickTwo": "Scegli 2 o più bot",
       "sameComputer": "I bot di un gruppo devono essere sullo stesso computer.",
@@ -29592,7 +29592,7 @@
         "sourceBotSettings": "Impostazioni del bot"
       },
       "panel": {
-        "membersMore": "Membri: {{names}} e altri {{count}}",
+        "membersMore": "Membri: {{names}} (+{{count}})",
         "membersNamed": "Membri: {{names}}",
         "settings": "Impostazioni gruppo…",
         "members": "Membri",
@@ -29908,7 +29908,7 @@
       "showMore": "Mostra altro",
       "toolName": "App Composio",
       "toolPitch": "Usa Outlook, Notion, HubSpot e altro tramite il tuo account Composio.",
-      "toolConnected": "{{count}} connesse · {{custody}}",
+      "toolConnected": "Connesse: {{count}} · {{custody}}",
       "keyRejected": "Chiave non accettata",
       "keyRejectedRow": "Tutte le app Composio di {{bot}} sono in pausa finché la chiave non viene sostituita. Le tue connessioni restano su Composio.",
       "events": {
@@ -30066,12 +30066,12 @@
         "firstChat": "Elenca le aree di lavoro in cui l’agente ha finito con modifiche che non hai rivisto né trasformato in una pull request. Orca ti avvisa già quando un agente ti aspetta; questo copre ciò che è finito.",
         "watches": "Le tue aree di lavoro Orca",
         "does": "Elenca le aree di lavoro in cui l’agente ha finito con modifiche che nessuno ha rivisto né trasformato in una pull request.",
-        "reports": "Qui, nei giorni feriali alle 9",
+        "reports": "Qui, dal lunedì al venerdì alle 9",
         "example1": "mobile-pairing ha finito ieri con un diff di 340 righe, senza pull request.",
         "example2": "Altri 2 finiti questa settimana.",
         "schedules": {
           "daily-list": {
-            "when": "Nei giorni feriali alle 9",
+            "when": "Dal lunedì al venerdì alle 9",
             "what": "Lavoro finito in attesa di revisione"
           }
         }
@@ -30120,12 +30120,12 @@
         "firstChat": "Tiene un breve elenco di preparazione: controlli non superati, pull request in attesa di revisione, blocchi aperti.",
         "watches": "Pull request, controlli e aree di lavoro",
         "does": "Tiene un breve elenco di preparazione: controlli non superati, pull request in attesa di revisione, blocchi aperti.",
-        "reports": "Qui, nei giorni feriali al mattino",
+        "reports": "Qui, al mattino dal lunedì al venerdì",
         "example1": "La 1.5 è bloccata da un controllo non superato: typecheck su #4121.",
         "example2": "Due pull request aspettano ancora una revisione: #4108, #4130.",
         "schedules": {
           "readiness-list": {
-            "when": "Nei giorni feriali alle 9",
+            "when": "Dal lunedì al venerdì alle 9",
             "what": "Elenco di preparazione"
           }
         }
@@ -30186,12 +30186,12 @@
         "firstChat": "Elenca le domande senza risposta nei canali Slack che scegli, con i link, e indica quali hanno già una issue.",
         "watches": "Canali Slack che scegli",
         "does": "Elenca le domande senza risposta con i link e indica quali hanno già una issue Linear.",
-        "reports": "Qui, ogni 2 ore nei giorni feriali",
+        "reports": "Qui, ogni 2 ore dal lunedì al venerdì",
         "example1": "3 nuove domande in #help dalle 11. La più vecchia: SSH remoto che continua a disconnettersi, 2 ore.",
         "example2": "“Posso esportare un bot?” ha già SUP-212.",
         "schedules": {
           "unanswered": {
-            "when": "Nei giorni feriali, ogni 2 ore dalle 9 alle 17",
+            "when": "Dal lunedì al venerdì, ogni 2 ore dalle 9 alle 17",
             "what": "Domande senza risposta"
           }
         }
@@ -30357,12 +30357,12 @@
         "firstChat": "Scrive le note di ieri dalle tue aree di lavoro, dalle pull request unite e dalle issue spostate. Le copi dove le legge il tuo team.",
         "watches": "Le tue aree di lavoro, pull request e issue",
         "does": "Scrive le note di ieri e il piano di oggi.",
-        "reports": "Qui, nei giorni feriali alle 9",
+        "reports": "Qui, dal lunedì al venerdì alle 9",
         "example1": "Ieri: unita #4121, nuovi tentativi del relay. Gli agenti hanno finito 2 aree di lavoro.",
         "example2": "Oggi: ORC-702, revisione di #4130.",
         "schedules": {
           "daily-notes": {
-            "when": "Nei giorni feriali alle 9",
+            "when": "Dal lunedì al venerdì alle 9",
             "what": "Note dello standup"
           }
         }
@@ -30373,16 +30373,16 @@
         "firstChat": "Legge la posta in arrivo di oggi ed elenca le email che richiedono una tua risposta, dalla più recente. Non invia mai email.",
         "watches": "La tua posta in arrivo",
         "does": "Elenca le email che richiedono una tua risposta, dalla più recente. Non invia mai email.",
-        "reports": "Qui, nei giorni feriali alle 9 e alle 14",
+        "reports": "Qui, dal lunedì al venerdì alle 9 e alle 14",
         "example1": "2 richiedono una risposta: la data della revisione di sicurezza e una domanda su una fattura.",
         "example2": "14 newsletter saltate.",
         "schedules": {
           "morning": {
-            "when": "Nei giorni feriali alle 9",
+            "when": "Dal lunedì al venerdì alle 9",
             "what": "Email che ti aspettano"
           },
           "afternoon": {
-            "when": "Nei giorni feriali alle 14",
+            "when": "Dal lunedì al venerdì alle 14",
             "what": "Email che ti aspettano"
           }
         }
@@ -30669,7 +30669,7 @@
         "miro": "Lavagne, post-it e frame",
         "reddit": "Post, commenti e subreddit"
       },
-      "addedCount": "{{count}} aggiunte",
+      "addedCount": "Aggiunte: {{count}}",
       "addedCaption": "Aggiunte",
       "chip": {
         "all": "Tutte",
@@ -30689,7 +30689,7 @@
       "contextRepos": "Repository",
       "contextNoRepos": "Progetto autonomo (ancora nessun repo)",
       "contextEnvVars": "Variabili d’ambiente",
-      "contextEnvCount": "{{count}} ereditate",
+      "contextEnvCount": "Ereditate: {{count}}",
       "contextNone": "Nessuno",
       "contextSecrets": "Segreti del progetto",
       "contextSecretsGranted": "{{granted}} di {{total}} concessi",
@@ -30748,7 +30748,7 @@
       "today": "Oggi alle {{time}}",
       "tomorrow": "Domani alle {{time}}",
       "twiceDailyAt": "due volte al giorno, alle {{first}} e alle {{second}}",
-      "weekdays": "nei giorni feriali, {{schedule}}",
+      "weekdays": "dal lunedì al venerdì, {{schedule}}",
       "lastNeededSignIn": "L’ultima esecuzione si è fermata per un accesso",
       "stopped": "Interrotta",
       "lookAroundSettings": "Impostazioni della ricognizione",
@@ -30842,7 +30842,7 @@
       "lastLooked": "ultima ricognizione {{when}}",
       "lastTidied": "ultimo riordino {{when}}",
       "toolsFrom": "{{count}} da {{agent}}",
-      "toolsMore": "altri {{count}} da {{agent}}",
+      "toolsMore": "{{count}} in più da {{agent}}",
       "onlyYou": "Solo tu"
     },
     "page": {
@@ -30925,7 +30925,7 @@
       "fromClosedChatInline": "da chat chiusa",
       "newTag": "Nuova",
       "olderStep": "Mostra altri 8 · {{count}} meno recenti",
-      "older": "Mostra {{count}} meno recenti",
+      "older": "Mostra meno recenti ({{count}})",
       "moreMatches_one": "Ancora {{count}} risultato. Scrivi più lettere di un nome per restringere la ricerca.",
       "moreMatches_other": "Altri {{count}} risultati. Scrivi più lettere di un nome per restringere la ricerca.",
       "searchFailed": "Impossibile cercare nelle chat di questo bot.",
@@ -30933,14 +30933,14 @@
       "showMoreWorkers_one": "Mostra {{count}} altro worker",
       "showMoreWorkers_other": "Mostra altri {{count}} worker",
       "runningCount": "{{count}} in esecuzione",
-      "showMoreCount": "Mostra altri {{count}}",
+      "showMoreCount": "Mostra altro ({{count}})",
       "workers": "Worker",
       "loading": "Caricamento delle chat…",
       "readFailed": "Impossibile leggere le chat di questo bot.",
       "delete": "Elimina chat",
       "open": "Apri",
       "actions": "Azioni chat",
-      "needsYouCount": "{{count}} richiede il tuo intervento",
+      "needsYouCount": "{{count}} in attesa di te",
       "personHome": "Home di {{name}}",
       "hideOlder": "Nascondi le più vecchie",
       "noMessages": "Ancora nessun messaggio",
@@ -31094,7 +31094,7 @@
         "youMarkedManyDone": "Hai completato {{count}} elementi: {{items}}",
         "youMoved": "Hai spostato {{items}} in {{status}}",
         "youMovedMany": "Hai spostato {{count}} elementi in {{status}}: {{items}}",
-        "moreItems": "+{{count}} altri",
+        "moreItems": "+{{count}} in più",
         "askedYou": "Ti ha chiesto di {{items}}",
         "aWorker": "un worker",
         "commented": "Ha commentato {{items}}",
@@ -31168,8 +31168,8 @@
       },
       "group": {
         "closed": "Chiusi",
-        "new": "{{count}} nuovi",
-        "showMore": "Mostra altri {{count}}",
+        "new": "nuovi: {{count}}",
+        "showMore": "Mostra altro ({{count}})",
         "stale": "Fermi",
         "snoozed": "Posticipati"
       },
@@ -31226,7 +31226,7 @@
         "waitingOnReminderAt": "In attesa di un promemoria · {{when}}",
         "waitingOnEvent": "In attesa di {{what}}"
       },
-      "selected": "{{count}} selezionati",
+      "selected": "Selezionati: {{count}}",
       "stale": {
         "cancelAll": "Annulla tutti",
         "confirm_one": "Vuoi annullare {{count}} elemento fermo?",
@@ -31261,7 +31261,7 @@
         "firstItem": "Primo elemento",
         "lastItem": "Ultimo elemento",
         "deleted": "Questo elemento è stato eliminato.",
-        "moreLinks": "Altri {{count}} link",
+        "moreLinks": "Altri link: {{count}}",
         "loading": "Caricamento elemento…"
       },
       "loading": "Caricamento degli elementi…",
@@ -31297,7 +31297,7 @@
         "sendOther": "Invia risposta",
         "answered": "Risposta data",
         "answeredCount": "Risposte date: {{count}} di {{total}}",
-        "answeredSkippedCount": "{{count}} con risposta, {{skipped}} saltate",
+        "answeredSkippedCount": "Con risposta: {{count}}, saltate: {{skipped}}",
         "skip": "Salta",
         "skipQuestion": "Salta questa domanda",
         "change": "Cambia",
@@ -31358,7 +31358,7 @@
       "resumesDetail": "Riprende {{time}}",
       "resetsDetail": "Si azzera {{time}}",
       "hitShort": "Limite raggiunto",
-      "stoppedCount": "{{count}} interrotti"
+      "stoppedCount": "Interrotti: {{count}}"
     },
     "hover": {
       "asksQuestion": "Aspetta la tua risposta",
@@ -31599,8 +31599,8 @@
       "pauseCount_other": "Metti in pausa {{count}} bot",
       "resumeCount_one": "Riprendi {{count}} bot",
       "resumeCount_other": "Riprendi {{count}} bot",
-      "markCountRead": "Segna {{count}} come letti",
-      "markCountUnread": "Segna {{count}} come non letti",
+      "markCountRead": "Segna come letti ({{count}})",
+      "markCountUnread": "Segna come non letti ({{count}})",
       "deleteDisabled": "Elimina bot…",
       "deleteCount_one": "Elimina {{count}} bot…",
       "deleteCount_other": "Elimina {{count}} bot…",
@@ -31609,7 +31609,7 @@
       "deleteDescription": "Le loro cartelle restano sul disco, con anima e memoria: {{names}}.",
       "deleteConfirm_one": "Elimina {{count}} bot",
       "deleteConfirm_other": "Elimina {{count}} bot",
-      "andMore": "{{names}} e altri {{count}}",
+      "andMore": "{{names}} (+{{count}})",
       "muteCount": "Silenzia le notifiche per {{count}}",
       "unmuteCount": "Riattiva le notifiche per {{count}}"
     },
@@ -32349,7 +32349,7 @@
     "pickNone": "Nessuna",
     "pickRead": "Lette",
     "pickUnread": "Non lette",
-    "pickedCount": "{{count}} selezionate",
+    "pickedCount": "Selezionate: {{count}}",
     "unreads": "Non lette",
     "rowUnread": "Non letta",
     "rowRead": "Letta",
